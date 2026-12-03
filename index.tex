@@ -66,6 +66,46 @@
 \fi
 \makeatother
 
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{241,243,245}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.40,0.45,0.13}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\ExtensionTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.28,0.35,0.67}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.46,0.62}{#1}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.07,0.07,0.07}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
 
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}\usepackage{longtable,booktabs,array}
@@ -135,12 +175,15 @@
 \usepackage{float}
 \usepackage{colortbl}
 \usepackage{pdflscape}
-\usepackage{tabu}
+\usepackage{tabularx}
+\usepackage{xltabular}
 \usepackage{threeparttable}
 \usepackage{threeparttablex}
 \usepackage[normalem]{ulem}
 \usepackage{makecell}
 \usepackage{xcolor}
+\usepackage{caption}
+\usepackage{anyfontsize}
 \KOMAoption{captions}{tableheading}
 \makeatletter
 \@ifpackageloaded{tcolorbox}{}{\usepackage[skins,breakable]{tcolorbox}}
@@ -239,14 +282,170 @@
 
 \markboth{Preface}{Preface}
 
-This is a Quarto book.
+This will develop into your course notes for Research Methods and GIS
+for Zoology.
 
-To learn more about Quarto books visit
-\url{https://quarto.org/docs/books}.
+\section*{Test syllabus}\label{test-syllabus}
+\addcontentsline{toc}{section}{Test syllabus}
 
-\bookmarksetup{startatroot}
+\markright{Test syllabus}
+
+The test will cover:
+
+\begin{itemize}
+\tightlist
+\item
+  Data types. Know the difference between
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Categorical
+  \item
+    Ordinal
+  \item
+    Numeric: Constant interval and ratio
+  \end{itemize}
+\item
+  Sampling strategies
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Simple random
+  \item
+    Stratified
+  \end{itemize}
+\item
+  The research method:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    questions
+
+    \begin{itemize}
+    \tightlist
+    \item
+      trend
+    \item
+      difference
+    \end{itemize}
+  \item
+    hypotheses
+  \item
+    predictions
+  \end{itemize}
+\item
+  Study design: pros and cons of
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Correlational design
+  \item
+    Manipulative design
+  \end{itemize}
+\item
+  Visualisation of data: pros and cons of
+
+  \begin{itemize}
+  \tightlist
+  \item
+    bar charts
+  \item
+    histograms
+  \item
+    box plots
+  \item
+    violin plots
+  \end{itemize}
+\item
+  Representing error. Meanings conveyed by:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    standard deviation
+  \item
+    standard error of the mean
+  \item
+    confidence interval
+  \end{itemize}
+\item
+  Choosing the right test in any situation
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Difference between parametric and non-parametric tests
+  \item
+    How to choose between them, using :
+
+    \begin{itemize}
+    \tightlist
+    \item
+      normality of residuals
+    \item
+      constancy of variance as determined by:
+    \item
+      normality test or
+    \item
+      graphical methods
+    \end{itemize}
+  \end{itemize}
+\item
+  Statistical tests: know when each is appropriate
+
+  \begin{itemize}
+  \tightlist
+  \item
+    t-test: 2 sample, 1-sample, paired
+  \item
+    Mann-Whitney U test: 2 sample, 1-sample, paired
+  \item
+    Correlation: Pearson and Spearman's Rank
+  \item
+    Linear regression
+  \item
+    Chi-squared tests
+
+    \begin{itemize}
+    \tightlist
+    \item
+      Goodness of fit
+    \item
+      Test of independence
+    \end{itemize}
+  \end{itemize}
+\item
+  Interpret output of tests:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    significance level
+  \item
+    p-value
+  \item
+    confidence interval
+  \item
+    estimate
+  \item
+    Reporting of tests in plain English
+  \end{itemize}
+\item
+  Type 1 and Type II error: what they are and how their likelihood can
+  be manipulated.
+\item
+  Power of a study - what this means and what factors affect it.
+\end{itemize}
+
+\part{Main chapters}
 
 \chapter{Visualising data}\label{visualising-data}
+
+\vspace{-10mm}
 
 When we have got our data safely tucked into a spreadsheet. Now we need
 to tease out of it the answers to our question(s) and to decide whether
@@ -257,15 +456,18 @@ Let's take the example of the Palmer penguins dataset. This set contains
 measurements of bill depth, bill length, flipper length and body mass of
 males and females of three species of penguins: Adelie, Chinstrap and
 Gentoo observed on any one of three islands in the Palmer Archipelago,
-Antarctica.
+Antarctica. The data set is included as a package in R maintained by
+Allison Horst.
 
-\begin{figure}[H]
+\begin{figure}
 
-{\centering \pandocbounded{\includegraphics[keepaspectratio]{figures/penguins.png}}
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{figures/penguins.png}
 
 }
 
-\caption{Meet the penguins. Artwork by
+\caption{\label{fig-meet-the-penguins}Meet the penguins. Artwork by
 \href{https://allisonhorst.com}{Allison Horst}}
 
 \end{figure}%
@@ -300,15 +502,15 @@ of those means.
 \hline
 Species & N & Mean body mass (g) & Standard error (g)\\
 \hline
-Chinstrap & 34 & 3527.21 & 48.93\\
+Chinstrap & 34 & 3527 & 48.9\\
 \hline
-Gentoo & 58 & 4679.74 & 36.97\\
+Gentoo & 58 & 4680 & 37.0\\
 \hline
-Adelie & 73 & 3368.84 & 31.53\\
+Adelie & 73 & 3369 & 31.5\\
 \hline
 \end{tabular}
 
-\begin{tcolorbox}[enhanced jigsaw, toptitle=1mm, left=2mm, colback=white, colframe=quarto-callout-note-color-frame, coltitle=black, breakable, leftrule=.75mm, bottomtitle=1mm, opacityback=0, titlerule=0mm, opacitybacktitle=0.6, arc=.35mm, rightrule=.15mm, toprule=.15mm, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Types of error bar}, colbacktitle=quarto-callout-note-color!10!white]
+\begin{tcolorbox}[enhanced jigsaw, rightrule=.15mm, opacityback=0, arc=.35mm, opacitybacktitle=0.6, colback=white, bottomtitle=1mm, toprule=.15mm, colbacktitle=quarto-callout-note-color!10!white, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Types of error bar}, colframe=quarto-callout-note-color-frame, toptitle=1mm, titlerule=0mm, bottomrule=.15mm, leftrule=.75mm, breakable, left=2mm]
 
 \textbf{standard deviations}: These tell us about the spread of values
 in a sample or a population. They do not systematically get bigger or
@@ -375,7 +577,7 @@ run through a few of them.
 
 \centering{
 
-\pandocbounded{\includegraphics[keepaspectratio]{visualising_data_files/figure-pdf/fig-bar-charts-1.pdf}}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-bar-charts-1.pdf}
 
 }
 
@@ -387,7 +589,7 @@ run through a few of them.
 
 \centering{
 
-\pandocbounded{\includegraphics[keepaspectratio]{visualising_data_files/figure-pdf/fig-bar-charts-2.pdf}}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-bar-charts-2.pdf}
 
 }
 
@@ -399,7 +601,7 @@ run through a few of them.
 
 \centering{
 
-\pandocbounded{\includegraphics[keepaspectratio]{visualising_data_files/figure-pdf/fig-bar-charts-3.pdf}}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-bar-charts-3.pdf}
 
 }
 
@@ -411,7 +613,7 @@ run through a few of them.
 
 \centering{
 
-\pandocbounded{\includegraphics[keepaspectratio]{visualising_data_files/figure-pdf/fig-bar-charts-4.pdf}}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-bar-charts-4.pdf}
 
 }
 
@@ -454,7 +656,7 @@ with bins that are too narrow (50g), one where they are about right
 
 \centering{
 
-\pandocbounded{\includegraphics[keepaspectratio]{visualising_data_files/figure-pdf/fig-histograms-1.pdf}}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-histograms-1.pdf}
 
 }
 
@@ -466,7 +668,7 @@ with bins that are too narrow (50g), one where they are about right
 
 \centering{
 
-\pandocbounded{\includegraphics[keepaspectratio]{visualising_data_files/figure-pdf/fig-histograms-2.pdf}}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-histograms-2.pdf}
 
 }
 
@@ -478,7 +680,7 @@ with bins that are too narrow (50g), one where they are about right
 
 \centering{
 
-\pandocbounded{\includegraphics[keepaspectratio]{visualising_data_files/figure-pdf/fig-histograms-3.pdf}}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-histograms-3.pdf}
 
 }
 
@@ -495,7 +697,7 @@ females, one for each species, and put display them in a column, one on
 top of the other, we get some insight as to whether we are likely to
 reject our null hypothesis, or fail to reject it.
 
-\pandocbounded{\includegraphics[keepaspectratio]{visualising_data_files/figure-pdf/unnamed-chunk-13-1.pdf}}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/unnamed-chunk-14-1.pdf}
 
 Unlike the bar charts, histograms also tell us about the shape and
 widths of the distributions of the three data sets. When we do actually
@@ -506,25 +708,33 @@ test is the right one.
 \subsection{Box plots}\label{box-plots}
 
 A very useful plot type for help in answering difference questions is
-the box and whisker plot, often just called a box plot.
+the box and whisker plot, often just called a box plot. We normally use
+them where we have continuous data spread across one or mre categorical
+variables.
 
-Here is a box plot of the penguins body massdata, with one box for each
-species:
+Here is a box and whisker plot of the female penguins body mass data,
+with one box for each species. Note that we have used the same colour
+for each box. We already know which species is which, so to use
+different colours would imply an additional difference that isn't there.
+It would confuse the reader.
 
 \begin{figure}
 
 \centering{
 
-\pandocbounded{\includegraphics[keepaspectratio]{visualising_data_files/figure-pdf/fig-box-plots-1.pdf}}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-box-plots-symmetric-1.pdf}
 
 }
 
-\caption{\label{fig-box-plots}Anatomy of a box and whisker plot}
+\caption{\label{fig-box-plots-symmetric}Anatomy of a box and whisker
+plot. Here the data are symmetrically distributed}
 
 \end{figure}%
 
 In box and whisker plots, or box plots for short, we are shown a summary
-of the distribution of the each data set and its cental location.
+of the distribution of each data set and its central location.
+
+Consider Figure~\ref{fig-box-plots-symmetric}.
 
 Each \textbf{box} shows:
 
@@ -533,8 +743,9 @@ Each \textbf{box} shows:
 \item
   the 75th percentile of the data: this is the top of the box
 \item
-  the 50th percentile of the dat ie the median: this is the thick black
-  black line
+  the 50th percentile of the data ie the median: this is the thick black
+  line somewhere across the box. If the dataset is symmetric, this line
+  is in the middle of the box.
 \item
   the 25th percentile of the data: this is the bottom of the box
 \item
@@ -560,43 +771,3469 @@ rest of the data.
 A box plot can also show:
 
 \begin{itemize}
+\tightlist
 \item
-  whether there is a clear difference beteen the spread of values of the
-  different catagories. This helps us decide whether or not to reject a
-  null hypothesis about there being no difference. In
-  Figure~\ref{fig-box-plots} we can see that the body masses of Gentoo
-  penguins are clearly greater than those of the other two species, but
-  that there is no clear indication from these data that there is any
-  difference between those two.
-\item
-  whether the distributions of the individual points are approximately
-  symmetric. It they are, then perhaps the points are normally
-  distributed about their means. In that case it may be possible to use
-  so-called \emph{parametric} tests for difference such as t-tests and
-  ANOVAs of one kind or another. If not, then we may have to use their
-  less powerful \emph{non-parametric} equivalents such as Mann-Whitney
-  tests or Kruskal-Wallis tests.
+  whether there is a clear difference between the spread of values of
+  the different catagories. Do the boxes overlap or are they clearly
+  separated in the vertical direction? This helps us decide whether or
+  not to reject a null hypothesis about there being no difference.
 \end{itemize}
 
-We see in Figure~\ref{fig-box-plots} that all the boxes are of about the
-same width, meaning the spread of values (the variance) is about the
-same for each species and that all the plots are more or less symmetric.
-There is only one outlier which isn't too far out, and all the medians
-are more or less in the centre of the boxes, as we would expect fo a
-symmetric distribution. This means that the data pluaisibly might be
-normally distributed. There is a better type of plot for determing
-normality, the quantile-quantile plot, but this quick check for
-normality from a box plot is a usual thing to be able to do.
+In \textbf{?@fig-box-plots} we can see that the body masses of Gentoo
+penguins are clearly greater than those of the other two species, but
+that there is no clear indication from these data that there is any
+difference between those two.
 
-\bookmarksetup{startatroot}
+\begin{itemize}
+\tightlist
+\item
+  whether the distributions of the individual points are of about the
+  same width and if they are approximately symmetric. If they are, then
+  perhaps the points are normally distributed about their means and have
+  similar variances. In that case it may be possible to use so-called
+  \emph{parametric} tests for difference such as t-tests and ANOVAs of
+  one kind or another. If not, then we may have to use their less
+  powerful \emph{non-parametric} equivalents such as Mann-Whitney tests
+  or Kruskal-Wallis tests.
+\end{itemize}
 
-\chapter*{References}\label{references}
+We see in Figure~\ref{fig-box-plots-symmetric} that all the boxes are of
+about the same width, meaning the spread of values (the variance) is
+about the same for each species and that all the plots are more or less
+symmetric, wit th emedians more or less in the middle. There is only one
+outlier which isn't too far out, and all the medians are more or less in
+the centre of the boxes, as we would expect fo a symmetric distribution.
+This means that the data pluasibly might be normally distributed. There
+is a better type of plot for determing normality, the quantile-quantile
+plot, but this quick check for normality from a box plot is a useful
+thing to be able to do.
+
+For contrast, we show in Figure~\ref{fig-box-plots-unsymmetrical} what
+box plots can look like when you have data that really isn't normally
+distributed. You might get data like this if you were at the zoo and
+counting how many times an animal exhibited this or that behavioural
+trait in successive 20 minute blocks of time. In most blocks they either
+wouldn't exhibit the trait at all or maybe they would but only once,
+occasionally twice. \emph{Very} occasionally they would have a splurge
+of activity and you'd get a high count.
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-box-plots-unsymmetrical-1.pdf}
+
+}
+
+\caption{\label{fig-box-plots-unsymmetrical}}
+
+\end{figure}%
+
+\subsection{Improving the box plot}\label{improving-the-box-plot}
+
+In its basic form the box plot does not show us the sample size or the
+internal detail of the sample distribution, for example whether it is
+bimodal or not.
+
+We can fix that in at least a couple of ways as shown in
+Figure~\ref{fig-box-plots-improved}. We can add the sample sizes as
+annotations as we did with the bar charts, and/or we can the data points
+themselves, with a bit of sideways `jitter' so that they don't all lie
+on top of each other. This can be effective if the sample size is not
+too large.
+
+\begin{figure}
+
+\begin{minipage}{0.50\linewidth}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-box-plots-improved-1.pdf}
+
+}
+
+\subcaption{\label{fig-box-plots-improved-1}Sample sizes added as
+annotations.}
+
+\end{minipage}%
+%
+\begin{minipage}{0.50\linewidth}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{visualising_data_files/figure-pdf/fig-box-plots-improved-2.pdf}
+
+}
+
+\subcaption{\label{fig-box-plots-improved-2}Points added with some
+sideways jitter}
+
+\end{minipage}%
+
+\caption{\label{fig-box-plots-improved}Improved box plots}
+
+\end{figure}%
+
+\chapter{Chi-squared analysis of count
+data}\label{chi-squared-analysis-of-count-data}
+
+\vspace{-10mm}
+
+A chi-square analysis is used when
+
+\begin{itemize}
+\tightlist
+\item
+  The data are in the form of raw counts for two or more categorical
+  groups eg pea plants with either yellow peas or green peas, survival
+  rate of mice if they took drug A or took drug B, people who expressed
+  a preference for this or that type of landscape etc.
+\item
+  Each independent observation must definitely belong to either one
+  group or the other.
+\item
+  There should be no replicates. That is, for each category we should
+  have just have one count.
+\item
+  The count values should all be greater than about 5. Any fewer than
+  that and the conclusios of the analysis become unreliable.
+\end{itemize}
+
+What we do is compare the counts we got to some \emph{expected} value
+according either to chance or to some prior theory.
+
+For example:
+
+\begin{itemize}
+\item
+  If we were tossing a fair coin 1000 times we would \emph{expect} 500
+  heads and 500 tails, ie heads and tails in the proportion 1:1. In
+  reality, if the coin were fair, we would probably get roughly the same
+  number of heads and tails, but not exactly 500 of each. How far from
+  50:50 would the proportion of heads and tails have to be before we
+  would be justified in rejecting the idea that the coin is fair?
+\item
+  If we threw a fair dice a large number of times we would \emph{expect}
+  each possible score, from 1 to 6, to occur the same number of times.
+  ie each score would occur 1/6th of the time. In reality we would
+  probably get each score \emph{roughly} 1/6 of the time, but not
+  exactly 1/6. How far from the expected proportions could the numbers
+  of each score have to get before we would be justified in thinking
+  that the dice was not fair?
+\end{itemize}
+
+\section{Chi-square goodness of fit
+test}\label{chi-square-goodness-of-fit-test}
+
+In a chi-square `goodness of fit' test, we are testing data where we
+have a number of counts for each of two or more possible outcomes of
+some procedure (heads/tails, dice scores, pea colour etc). We have an
+idea of how these counts should be distributed under some null
+hypothesis (the coin is fair, the dice is fair, genetic inheritance
+works in this or that way etc). The chi-square goodness of fit test
+tests how likely it is we would have got the counts we actually got if
+that null hypothesis were correct. We are testing how well our actual
+counts `fit' the expected values.
+
+In a typical software implementation of the test, such as in R, we give
+it the counts we actually got for each possible outcome and also the
+expected proportion for each outcome. The test then gives us a p-value,
+a probability, for how likely it is that we would have got the counts we
+actually got, or counts even further from the null hypothesis, if that
+null hypothesis were correct. If this p-value is too small, and by that
+we usually mean less than 0.05, then we reject the null hypothesis.
+
+\subsection{Example: Mendelian
+Genetics}\label{example-mendelian-genetics}
+
+If the basic idea of Mendelian inheritance with independent assortment
+involving a single gene is correct, then we would expect that if we
+crossed a large number of pea plants that were heterozygous for yellow
+and green pea colour, as in the F1 generation shown in
+Figure~\ref{fig-mendelian-inheritance} with yellow being dominant, then
+the offspring in the F2 generation would in the long run be expected to
+have yellow:green peas in the ratio 3:1 (plants with genotypes YY, Yy,
+yY would all have yellow seeds and only those with yy would have green
+seeds). In practice, if the inheritance \emph{were} according to the
+simplest type of Mendelian inheritance (ie involving just one gene,
+amongst other things) we would probably get yellow:green offspring in a
+ratio that was \emph{approximately} but not exactly 3:1. How far from
+3:1 would the ratio need to be before we would justified in claiming
+that the outcome was inconsistent with the Mendelian prediction?
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{figures/mendelian_pea_plants.png}
+
+}
+
+\caption{\label{fig-mendelian-inheritance}An outline of Mendel's
+green:yellow pea crossing study. In the F1 generation there would
+necessarily be 100\% yellow plants with genotype Yy. In the F2
+generation the ratio 3:1 yellow:green is what is \emph{expected} if
+random Mendelian inheritance is the underlying mechanism. In reality we
+would probably not see excatly that ratio. A chi-square goodness of fit
+test tells us how likely it is we would get the ratio we got, or a more
+extreme ratio, \emph{if} Mendelian inheritance were correct. Source:
+Khan Academy}
+
+\end{figure}%
+
+Suppose we have crossed pea plants that were all heterozygous for
+yellow/green pea colour. In the F2 generation we get 176 offspring, of
+which 125 are yellow and 51 are green. These are the \emph{observed}
+counts of yellow and green pea plants. The \emph{expected} counts of
+yellow and green are found by simply dividing the total count of
+offspring, 176, in the ratio 3:1, giving us an expected 132 yellow pea
+plants and an expected 44 green pea plants in the offspring F2
+generation.
+
+The data here are raw counts, and an individual pea plant offspring
+contributes either to the yellow count or to the green count, but not to
+both.
+
+\textbf{Doing the chi-square test manually}
+
+You would not normally do this, you would use software such as R, but
+for learning purposes let us go as far as we can in implementing a
+chi-square test on this data ourselves just to see the process behind
+it, then we can see how easy it is to do the test in R.
+
+What we need to do is to calculate from our data a number that tells us
+how likely is it that we would have got totals for yellow and green pea
+plants as far or further from the expected 3:1 ratio as we did, if the
+null hypothesis of Mendelian inheritance were correct.
+
+That is the very definition of a p-value! So that is what we need to
+calculate, a p-value.
+
+It turns out that this p-value an be calculated from a number derived
+from the data that we call the \textbf{chi-square statistic}. This
+number is defined in such a way that the further your actual counts are
+from thier expected values, the bigger it is.
+
+It is calculated by looking at the squared difference, for each count,
+between the observed value and the expected value. The squared thing is
+because we don't care if the observed value is less than or more than
+the expected value. It is by how much that matters.
+
+Here is the expression for the chi-square statistic:
+
+\[
+\begin{align}
+\chi^2 &= \sum_{i=\text{Y,G}}\frac{(O_i-E_i)^2}{E_i}\\ &=\frac{(O_\text{Y}-E_\text{Y})^2}{E_\text{Y}} + \frac{(O_\text{G}-E_\text{G})^2}{E_\text{G}}
+\end{align}
+\] The first line is just a more compact way of witing the second line,
+where the \(\sum\) symbol means `sum over' a yellow peas term (Y) and a
+green peas term (G), as laid out in the second line. \(O_\text{Y}\) and
+\(O_\text{G}\) mean the observed numbers of yellow and green pea plants
+respectively, while \(E_\text{Y}\) and \(E_\text{G}\) mean the expected
+numbers of each.
+
+Defined in this way, the chi-square statistic \(\chi^2\)is a number that
+will always be positive (because it is the sum of squared terms, and
+they are always positive, divided by an expected number, which can also
+only be positive) and will be bigger the further from the expected
+values our observed values turn out to be.
+
+It is also a number that will vary each time you repeat the study
+because while the expected values \(E_i\) are fixed, the observed values
+\(O_i\) will vary from one occasion to the next. In fact, if you were to
+repeat the study many times and each time calculate the chi-sqare
+statistic you would find that it follows one of a known family of
+distributions, the so-called (who would have thought it?) chi-square
+distributions, provided each count is greater than about five.
+
+To determine which one among them is followed by our own chi-squared
+statistic we need to know one more thing, the so-called \emph{degrees of
+freedom}. This is a term that crops up often when using statistical
+tests. Roughly speaking, it refers to the number of independent pieces
+of information that are used in arriving at a result, given whatever
+constraints surround the problem. In our case, the constraint was that
+there were 176 pea plants in total in the F2 generation. That meant that
+only one of the sub-totals for each of the colours could be freely
+chosen. Once it was known the other could be determined as the
+difference between it and the total: if there are 176 plants in total
+and 125 of them are yellow, then the green total \emph{has} to be 176 -
+125 = 51. So, in our case the degrees of freedom is one.
+
+Finally, knowing the chi-square statistic for our data, and knowing the
+degrees of freedom for our design, and thus knowing which chi-squae
+distribution is followed by our statistic, we can calculate the
+probability of getting a chi-squared value as great or greater than the
+one we got. This in turn means (because it is the same thing in the end)
+that we can calculate the probability of getting data as far or further
+from the the expected values as the numbers we got - the magic p-value.
+We get software such as R to do this last bit for us.
+
+\begin{tcolorbox}[enhanced jigsaw, rightrule=.15mm, opacityback=0, arc=.35mm, opacitybacktitle=0.6, colback=white, bottomtitle=1mm, toprule=.15mm, colbacktitle=quarto-callout-note-color!10!white, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Chi-square distributions and the p-value}, colframe=quarto-callout-note-color-frame, toptitle=1mm, titlerule=0mm, bottomrule=.15mm, leftrule=.75mm, breakable, left=2mm]
+
+\begin{figure}[H]
+
+\begin{minipage}{0.50\linewidth}
+
+\begin{figure}[H]
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{counts_files/figure-pdf/fig-chi-square-plots-1.pdf}
+
+}
+
+\caption{\label{fig-chi-square-plots-1}}
+
+\end{figure}%
+
+\end{minipage}%
+%
+\begin{minipage}{0.50\linewidth}
+
+\begin{figure}[H]
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{counts_files/figure-pdf/fig-chi-square-plots-2.pdf}
+
+}
+
+\caption{\label{fig-chi-square-plots-2}}
+
+\end{figure}%
+
+\end{minipage}%
+
+\end{figure}%
+
+\end{tcolorbox}
+
+Finally, on that basis we can either reject or fail to reject the null
+hypothesis.
+
+Let's have a go:
+
+First we calculate our chi-squared statistic:
+
+\[
+\begin{align}
+\chi^2 &=\frac{(O_\text{Y}-E_\text{Y})^2}{E_\text{Y}} + \frac{(O_\text{G}-E_\text{G})^2}{E_\text{G}}\\
+&=\frac{(125-132)^2}{132} + \frac{(51-44)^2}{44}\\
+&=1.48
+\end{align}
+\]
+
+\begin{verbatim}
+[1] 0.224
+\end{verbatim}
+
+\textbf{Doing the chi-square test in R}
+
+What we do in R is use the \texttt{chisq.test()} function to see how
+likely it is we would have got counts of 125 and 51 if the null
+hypothesis, with its expected counts in the ratio 3:1, were true.
+
+We do it like this:
+
+\texttt{chisq.test(c(125,51),p=c(0.75,0.25))}
+
+There are two arguments. The first is the counts we got, which we enter
+as a `vector' \texttt{c(z,y,....)}, so we write \texttt{c(130,46)}. The
+second is a vector of the proportions we expect for the two counts,
+where these proportions should add up to one. So for our expected 3:1
+ratio we enter \texttt{c(0.75,0.25)}.
+
+Let's do it: type the above function into the console window (bottom
+left). You will get an output something like this:
+
+\begin{verbatim}
+
+    Chi-squared test for given probabilities
+
+data:  c(125, 51)
+X-squared = 1, df = 1, p-value = 0.2
+\end{verbatim}
+
+This output is typical of tests done in R. We get the `test statistic'
+whose name varies depending on the test. Here it is called
+\texttt{X-squared}, pronounced \texttt{chi-squared}. This is a number
+that the test calculates, based on the data you have given it. For the
+most part, we don't need to worry about how it does that. Then there is
+the p-value, which is the probability of getting this test statistic if
+the null hypothesis were true.
+
+In this case, we see that the p-value is 0.223, which is large. We could
+very plausibly have got yellow:green numbers of 125 and 51 if the null
+hypothesis were true, so we cannot reject that null hypothesis. In other
+words, our data are consistent at the 5\% significance level with the
+predictions of simple Mendelian inheritance.
+
+\textbf{Reporting the result in English}
+
+In English, we might report this result as:
+
+\emph{We found counts of 125 yellow plants and 51 green plants, which
+are consistent at the 5\% significance level with the predictions of
+Mendelian inheritance (chi-squared test, X-squared = 1.48, df = 1,
+p=0.223).}
+
+Note that we do not say we have proved Mendelian inheritance to be
+correct. We haven't. We never prove things in science. We haven't said
+anything about the truth of the null hypothesis. All we can say is
+whether our data are or are not consistent with the null hypothesis. In
+this case they are. We then report the test we used and the values of
+the test statistic and p-value. Other tests might give you other details
+to report too.
+
+\subsection{Testing if Hardy Weinberg Equilibrium is
+satisfied}\label{testing-if-hardy-weinberg-equilibrium-is-satisfied}
+
+Suppose we have a population of people in which there is a gene that has
+two alleles A and a, where A is dominant. Suppose that being homozygous
+in the recessive allele a means that the individual is affected by
+sickle cell anemia. Being heterozygous Aa means that the individual is
+not affected but is a carrier and may pass the a allele on to their
+progeny. Those who are homozygous in the dominant allele A are
+unaffected.
+
+\textbf{Observed Frequencies}
+
+Suppose in a population of \(N=1100\) people the observed numbers of
+each genotype are as follows:
+
+\[
+\begin{align}
+\text{AA}_\text{O} &= 756\\
+\text{Aa}_\text{O} &= 200\\
+\text{aa}_\text{O} &= 144\\
+\end{align}
+\]
+
+where the subscript letter \(O\) denotes `Observed'
+
+\textbf{Calculate allele frequencies}
+
+Each person in the population carries two copies of the gene so the
+total number of alleles is \(2N\). We use \(p\) and \(q\) to denote the
+proportion of these that are \(A\) and \(a\) alleles respectively.
+
+Each person who is homozygous in \(\text{A}\) carries two copies of the
+\(A\) allele while each heterozygous person carries one. \(p\), the
+proportion of all alleles that are \(A\), will be the number of \(A\)
+alleles in the population divided by the total number of alleles and
+will will be given by
+
+\[
+\begin{align}
+p &= \frac{2 \times \text{AA}_\text{O} + \text{Aa}_\text{O} }{2N}\\
+&=\frac{2\times 756 + 200}{2\times 1100}\\
+&=\frac{1712}{2200}\\
+&=0.778
+\end{align}
+\]
+
+Similarly, \(q\), the proportion of all alleles that are \(a\), will be
+the number of \(a\) alleles in the population divided by the total
+number of alleles and will will be given by
+
+\[
+\begin{align}
+q &= \frac{2 \times \text{aa}_\text{O} + \text{Aa}_\text{O} }{2N}\\
+&=\frac{2\times 144 + 200}{2\times 1100}\\
+&=\frac{488}{2200}\\
+&=0.222
+\end{align}
+\]
+
+\begin{verbatim}
+[1] 1
+\end{verbatim}
+
+\textbf{Expected under HWE}
+
+Under Hardy-Weinberg equilibrium, a key assumption is that there is
+random mating among individuals in the population. This means that the
+probability of an individual having any of the three possible genotypes
+is the product of the frequencies of the two alleles present for that
+genotype.
+
+Hence, under Hardy-Weinberg individual, we would \emph{expect} the
+following genotype frequencies:
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Genotype & Expected Frequency \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+AA & \(p^2\) \\
+Aa & \(2pq\) \\
+aa & \(q^2\) \\
+\end{longtable}
+
+The numbers we would expect for each genotype, if Hardy-Weinberg
+equilibrium held would be these frequencies multipled by the total
+populations:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2045}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4545}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3409}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Genotype
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Expected Frequency
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Expected Number
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+AA & \(p^2\) & \(p^2 \times N = 0.788^2 \times 1100 = 666\) \\
+Aa & \(2pq\) &
+\(2pq \times N = 2\times 0.788\times 0.222 \times 1100 = 380\) \\
+aa & \(q^2\) & \(q^2 \times N = 0.222^2 \times 1100 = 54\) \\
+\end{longtable}
+
+\textbf{Calculate Chi-squared statistic}
+
+\[
+\begin{align}
+\chi^2 &= \sum_{i=1}^3\frac{(O_i-E_i)^2}{E_i}\\
+&=\frac{(756-666)^2}{666} +\frac{(200-380)^2}{380} + \frac{(144-54)^2}{54}\\
+&=246.5
+\end{align}
+\]
+
+We find that the chi-sqaure value is 246.457, which is very large.
+Remember that, the larger the chi-square value, the the further our
+observed values must be from the expected values, and thus, intuitibely,
+the more likely it must be that we will reject the null hypothesis.
+
+\textbf{Calculate degrees of freedom}
+
+This is the number of independent pieces of information used in
+calculating the test statistics \(\chi^2\). In problems like this it
+turns out to. be equal to the number of gneotypes minus the number of
+alleles, so in this case the answer is 3 - 2 = 1. The underlying reason
+for this is that the expected genotype numbers are determined by the
+allele frequencies p and q. Since these must add up to one, that means
+that if either p or q is known, then so is the other. Hence there is
+only one degree of freedom.
+
+\textbf{Calculate p-value}
+
+The p-value will be the area under the chi-square distribution for one
+degree of freedom (or whatever that might be for another problem) to the
+right of the chi-square statistic.
+
+Thus, the p-value is the probability of getting a chi-square statistic
+as large or larger than the one we got, if the null hypothesis were
+true. This is the \emph{same thing} as saying that the p-value is the
+probability of getting observed values as far or further as ours were
+from the epxevted value, if the null were true.
+
+We get softwae such as R to calculate this for us. In this R would tell
+us that the p-value is \emph{really tiny}, much less than 0.05.
+
+\begin{verbatim}
+[1] 1.54e-55
+\end{verbatim}
+
+So we reject the null.
+
+\begin{verbatim}
+X-squared 
+ 1.54e-55 
+\end{verbatim}
+
+\textbf{Use built-in R function to calculate p-value}
+
+Hang on! Do I need to go through all these calculations every time I
+want to carry out a chi-square test?
+
+No! You get software to do it. Her is how we would do it in R and what
+it would tell us, in this case:
+
+\begin{verbatim}
+X-squared 
+      246 
+\end{verbatim}
+
+\begin{verbatim}
+[1] 1.93e-55
+\end{verbatim}
+
+This is R's way of saying that the p-value is more or less zero.
+
+\textbf{Conclusion} The p-value is very small indeed, much less than
+0.05. Hence we reject the null hypothesis that the population is in
+Hardy-Weinberg equlibrium.
+
+\subsection{Exercises}\label{exercises}
+
+\textbf{Exercise 1}
+
+Suppose you tossed a fair coin 100 times and got 45 heads and 55 tails.
+
+\begin{itemize}
+\tightlist
+\item
+  Under a null hypothesis that the coin is fair, what would the expected
+  numbers of heads and tails be?
+\end{itemize}
+
+You use R to do a chi-square test of that null hypothesis. Here is the
+code to do that and the output it would give:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{chisq.test}\NormalTok{(}\FunctionTok{c}\NormalTok{(}\DecValTok{45}\NormalTok{,}\DecValTok{55}\NormalTok{),}\AttributeTok{p=}\FunctionTok{c}\NormalTok{(}\FloatTok{0.5}\NormalTok{,}\FloatTok{0.5}\NormalTok{)) }\CommentTok{\# we could leave out the second argument here}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Chi-squared test for given probabilities
+
+data:  c(45, 55)
+X-squared = 1, df = 1, p-value = 0.3
+\end{verbatim}
+
+\begin{itemize}
+\item
+  What do you conclude?
+\item
+  How would you report the result?
+\end{itemize}
+
+\textbf{Exercise 2}
+
+Suppose someone told you that the competence of scientists was linked to
+their astrological zodiac sign. I won't name all of these, but there are
+twelve of them: Pisces, Scorpio, Cancer etc. To test this hypothesis,
+you spend a lot of time on Primo and identify 240 scientists, currently
+active, that have each published at least five papers in high impact
+journals in the last year. All of these people, you presume, are
+successful scientists. You write to each of them and ask them their date
+of birth. Amazingly(!), all of them respond. You then assign each of
+them to a zodiac sign according to their birth date and get the
+following counts for each sign:
+
+In this code chunk we have typed out the counts and collected them as a
+vector, using the function `\texttt{c()\textasciigrave{}}. we have saved
+this under the name \texttt{stars}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{stars}\OtherTok{\textless{}{-}}\FunctionTok{c}\NormalTok{(}\DecValTok{22}\NormalTok{,}\DecValTok{20}\NormalTok{,}\DecValTok{17}\NormalTok{,}\DecValTok{22}\NormalTok{,}\DecValTok{20}\NormalTok{,}\DecValTok{19}\NormalTok{,}\DecValTok{18}\NormalTok{,}\DecValTok{21}\NormalTok{,}\DecValTok{19}\NormalTok{,}\DecValTok{22}\NormalTok{,}\DecValTok{23}\NormalTok{,}\DecValTok{17}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  What would be a suitable null hypothesis in this investigation?
+\item
+  What proportion of the total count would we expect for each star sign
+  if this null were true?
+\item
+  The data meet the criteria required for use of a chi-square goodness
+  of fit test. How can we tell?
+\item
+  Use the \texttt{chisq.test()} function to implement this test.
+\item
+  On the basis of the output of the test, do you reject the null
+  hypothesis?
+\item
+  Report the result of the test in plain English.
+\end{itemize}
+
+\subsection{Solutions}\label{solutions}
+
+\textbf{Solution 1}
+
+The expectation is that half the outcomes would be heads and half would
+be tails.
+
+The null hypothesis of this test is that heads and tails are equally
+likely, ie that the coin is fair. Under this null hypothesis the
+expected outcome is 50 heads and 50 tails. From the output of the R code
+we see that the p-value, the probability of getting an outcome as far or
+further from that, is 0.317. That is pretty high. Would you do anything
+if you knew that the probability of a bad (or worse) outcome was 0.317?
+In particular, this p-value is greater than 0.05, so we cannot reject
+the null hypothesis that the coin is fair. That is, even with a fair
+coin it is not at all unlikely that you would get head/tail numbers as
+different from 50/50 as 45/55 if you tossed the coin 100 times. That
+will happen about 1/3 of the time if you repeatedly do trials where you
+toss the coin 100 times.
+
+To report this result, you might say something like
+
+\emph{From 100 coin tosses we got 45 heads and 55 tails. These counts
+are consistent at the 5\% significance level with the coin being fair
+(chi-squared test, X-squared = 1, df = 1, p = 0.317).}
+
+\textbf{Solution 2}
+
+\begin{itemize}
+\tightlist
+\item
+  H0: There is no association between the astrological star sign of a
+  researcher and their success in science (who knew?)
+\item
+  One twelfth for each sign ie a researcher is as likely to have one
+  star sign as any other.
+\item
+  These are count data, there are at least five counts for every sign
+  and the counts are independent - any individual researcher only
+  contributes to one of the twelve counts.
+\item
+  Note that we do not need to include the second \texttt{p=...} argument
+  in this case since the default presumption, that all proportions are
+  equal, is true here.
+\end{itemize}
+
+\begin{verbatim}
+
+    Chi-squared test for given probabilities
+
+data:  stars
+X-squared = 2, df = 11, p-value = 1
+\end{verbatim}
+
+\begin{itemize}
+\tightlist
+\item
+  We see that the p-value is almost one so we emphatically do not reject
+  the null hypothesis.
+\item
+  We find no evidence that star sign affects success in science
+  (X-sq=2.29, df = 11, p=0.997)
+\end{itemize}
+
+Note the degrees of freedom that is reported: df = 11. The degrees of
+freedom is the number of independent pieces of information. Here, given
+that we know the total number of researchers, only eleven of the
+individual counts are independent. Once they are known, the twelfth can
+be calculated.
+
+\section{Two-way Chi square analysis: test of
+independence}\label{two-way-chi-square-analysis-test-of-independence}
+
+\emph{Adapted from Chapter 5: Beckerman, Childs and Petchey: Getting
+Started with R}
+
+\begin{itemize}
+\tightlist
+\item
+  For R code to implement this section, scroll down to the next section
+  *
+\end{itemize}
+
+A common scenario we have with count data is that there are two
+explanatory factors each with two or more levels that enable us to
+classify the data. This can happen when something is either true or not
+true, and a test for for this truth gives either a positive or a
+negative result. We might want to know if the test to determine truth
+was any better than flipping a coin: is there some association between
+what the truth is (eg I do or do not have a disease) and what the test
+says about that (testing positive or negative for the disease). In this
+example our data would be counts of people in each of four categories:
+have the disease / test positive, have the disease / test negative, do
+not have the disease / test positive and do not have the disease / test
+negative.
+
+\subsection{Example - red and black
+ladybirds}\label{example---red-and-black-ladybirds}
+
+We are going to analyse a scenario of this type to see if there is
+evidence for an association between two factors. Suppose we have some
+count data of ladybirds found in both an industrial and a rural
+location. In each location, some of the ladybirds are red and some are
+black. We would like to test for whether there is an association between
+the ladybird colour and its location. If there isn't then we would
+expect the proportion of black to red ladybirds to be roughly the same
+in both habitats. If there is, then we would expect the proportions to
+be different, meaning that knowing the habitat would tell us something
+about the likelihood of a ladybird found there being black or red. That
+is way of saying that the colour of the ladybirds would not be
+independent of the location.
+
+Behind this the research purpose might be to investigate whether
+matching of morphological colour of the ladybirds to the prevalent
+colour of the environment confers an evolutionary advantage. If it does
+then we would expect there to be an association between morphological
+colour and environment so that the proportion of black to red ladybirds
+would be higher in a grimy industrial setting than in it would be in a
+shiny bright rural setting.
+
+A \textbf{Chi-Square independence analysis} can be used to investigate
+this. This type of analysis is used when you have
+
+\begin{itemize}
+\tightlist
+\item
+  Count data - for example, how many red ladybirds in a rural setting,
+  how many in an industrial setting, how many black ladydbirds in each
+  of the settings?
+\item
+  Enough count data - typically at least 5 individuals for each
+  combination of the levels in question, which would be rural/red,
+  rural/black, industrial/red and industrial/black in this case.
+\item
+  Independent counts - each ladybird contributes to only one sub-total.
+  For example, if it is red and found in a rural location, then it
+  contributes to the count of red ladybirds found in a rural location,
+  and not to any other sub-total, such as black ladybirds found in a
+  rural location.
+\item
+  No replicates - for ach combination of the levels of the fators, we
+  have just one count.
+\end{itemize}
+
+All these are true for the ladybird study.
+
+\textbf{Hypotheses}
+
+What do you think a suitable hypothesis should be for this
+investigation, and what would the corresponding null hypothesis be?
+
+\begin{itemize}
+\tightlist
+\item
+  The null hypotheses could be: \textbf{H\textsubscript{0}}: There is no
+  association between habitat and ladybird colour. This means that
+  whatever the proportion is of black to red ladybirds, it is the same
+  in both habitats.\\
+\item
+  The alternate hypothesis could be: \textbf{H1}: There is an
+  association between habitat and ladybird colour. That is, the
+  proportion of red to black differs between the two habitats.
+\end{itemize}
+
+\textbf{The data}
+
+The data consist of counts of the number of ladybirds of each colour
+that were observed in 5 rural sites and 5 industrial sites. These data
+are in tidy form, with one variable per column. There are 20 rows, with
+each row containing the count of either red or black ladybirds found at
+a given site.
+
+\begin{verbatim}
+# A tibble: 20 x 4
+  Habitat Site  morph_colour number
+  <chr>   <chr> <chr>         <dbl>
+1 Rural   R1    black            10
+2 Rural   R2    black             3
+3 Rural   R3    black             4
+4 Rural   R4    black             7
+5 Rural   R5    black             6
+6 Rural   R1    red              15
+# i 14 more rows
+\end{verbatim}
+
+The total counts for red and black ladybirds observed in industrial and
+rural settings are shown below:
+
+\begin{verbatim}
+# A tibble: 4 x 3
+# Groups:   Habitat [2]
+  Habitat    morph_colour total.number
+  <chr>      <chr>               <dbl>
+1 Industrial black                 115
+2 Industrial red                    85
+3 Rural      black                  30
+4 Rural      red                    70
+\end{verbatim}
+
+\textbf{Plot the data.}
+
+From these totals we can create a bar chart:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{counts_files/figure-pdf/unnamed-chunk-23-1.pdf}
+
+\textbf{Interpret the graph before we do any `stats'}
+
+Look at the plot - does it look as though the proportion of black to red
+ladybirds is the same in the two habitats? Do you expect to retain or to
+reject the null hypothesis, which says that there is no association
+between habitat and ladybird colour, and hence that the proportions are
+the same?
+
+A chi-square test of independence will enable us to determine how likely
+it is that we would have got proportions of black to red as different as
+or more different than they actually are if the null hypothesis were
+true.
+
+\textbf{The Chi-square test}
+
+To do the chi square test, it helps to set out our count data as a 2 x 2
+table of total counts:
+
+\begin{verbatim}
+            morph_colour
+Habitat      black red
+  Industrial   115  85
+  Rural         30  70
+\end{verbatim}
+
+This kind of table is sometimes called a \textbf{contingency table}.
+
+When we give these numbers to some statistical software such as R and
+ask it to carry out a `chi-square test' it will use the data to
+calculate a `test statistic' \(X^2\) by comparing the actual counts of
+the ladybirds in the table above with their expected counts under the
+null hypothesis. The further the actual counts are from their expected
+values, on the whole, the bigger this test statistic will be. For the
+gory (they are not that gory!) details on how this is done, see section
+4 below but do note that, while these are interesting, if you find that
+kind of thing interesting, as I do, you do not need to be familiar with
+them to be able to apply a chi-square test. What you do need to know is
+when it is OK to use one, and when it is not, as is true for any
+statistical test.
+
+We'll turn to that issue now:
+
+Providing a number of conditions are met by the data (principally, that
+they are count data, that all the cell values are greater than or equal
+to about five and that they are all independent ie any ladybird
+contributes to the count of only one cell), this test statistic \(X^2\)
+has a so-called `chi-squared' distribution. This is a known mathematical
+distribution, which makes it possible to calculate the probability that
+the statistic would be as big as it is, or bigger, if the null
+hypothesis were true. We call this probability the \emph{p}-value.
+
+This is generally how statistical tests work. They take your data and
+use it in a carefully chosen way to calculate some number that in
+general is called a \emph{test statistic} but which is referred to by
+different names when calculated for particular tests. How it is
+calculated depends on the test and these days we never have to manually
+do the calculations ourselves. That's taken care of by software like R.
+Providing the data meet certain criteria, the statistic will typically
+have a known probability distribution. This means that the probability
+that it will exceed a given value if the null hypothesis is true can be
+calculated. This probability is the \emph{p}-value. If the
+\emph{p}-value is very small, and by that we typically mean less than
+0.05 or 0.01, then we can reject the null hypothesis.
+
+When we run a chi-square test in R on the data in the table above it
+gives us this as output:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{chisq.test}\NormalTok{(lady.mat)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Pearson's Chi-squared test with Yates' continuity correction
+
+data:  lady.mat
+X-squared = 19, df = 1, p-value = 1e-05
+\end{verbatim}
+
+\begin{tcolorbox}[enhanced jigsaw, rightrule=.15mm, opacityback=0, arc=.35mm, opacitybacktitle=0.6, colback=white, bottomtitle=1mm, toprule=.15mm, colbacktitle=quarto-callout-note-color!10!white, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Note}, colframe=quarto-callout-note-color-frame, toptitle=1mm, titlerule=0mm, bottomrule=.15mm, leftrule=.75mm, breakable, left=2mm]
+
+\textbf{Yates continuity correction} This is mentioned is the output of
+the test. What does it mean? It adjusts for the fact that our data are
+discrete and the chi-square distribution that we are using to calculate
+the \emph{p}-values is continuous. That's it.
+
+\end{tcolorbox}
+
+\textbf{Conclusion}
+
+Study the output of the chi-square test. Note that you are given a
+test-statistic (here called Chi-squared/X-squared) and a number of
+degrees of freedom (\emph{df}) (in some tests you are given more than
+one of these). This is the number of independent pieces of information
+used to calculate the test statistic. Lastly, you are a given a
+\emph{p}-value. This is the probability that you would have got a
+chi-squared value as big or bigger than the one you got \emph{if} the
+null hypothesis were true. Here the null hypothesis is that there is no
+association between ladybird colour and location. Put another way, it
+is, roughly speaking the probability of getting the data you actually
+got if the null hypothesis were true.
+
+Here, the p-value is much less than 0.05, so we can safely \emph{reject}
+the null hypothesis. The ladybird colour does not appear to be
+independent of the setting.
+
+An appropriate way to report these data would be:
+
+`Ladybird colour morphs are not equally common in the two habitats
+(Chi-sq =19.3, df = 1, p\textless0.001)'
+
+\subsection{Example - are two species
+independent?}\label{example---are-two-species-independent}
+
+A researcher investigates whether two species \textbf{A} and \textbf{B}
+are associated with one another. If one is present at a site, does the
+other tend to be present, and if one is absent, does the other tend to
+be absent?. If the species were not associated with one another, then
+the presence of one would say nothing about the likely presence or
+absence of the other. Their occurrences would be independent.
+
+The researcher goes to 100 sites and finds the following:
+
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+What was found & Number \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+A present, B present & 33. \\
+A present, B absent & 28. \\
+B present, A absent & 12. \\
+A absent, B absent & 27. \\
+\end{longtable}
+
+They enter these into a 2 x 2 contingency table in R, as follows:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{AB }\OtherTok{\textless{}{-}} \FunctionTok{matrix}\NormalTok{(}\FunctionTok{c}\NormalTok{(}\DecValTok{33}\NormalTok{,}\DecValTok{28}\NormalTok{,}\DecValTok{12}\NormalTok{,}\DecValTok{27}\NormalTok{),}\AttributeTok{nrow =} \DecValTok{2}\NormalTok{)}
+\NormalTok{AB }\CommentTok{\# R calls this a matrix {-} we will refer to it as a table.}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+     [,1] [,2]
+[1,]   33   12
+[2,]   28   27
+\end{verbatim}
+
+Think about what each row and column in this table represents: as we
+have constructed it, columns relate to A and rows relate to B. The left
+hand column gives counts of sites where A was present, the right hand
+column gives counts where it was absent. The top row gives gives counts
+of sites where B was present, the bottom row gives counts of sites where
+it was absent.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  It is valid here to use a chi square test for evidence of an
+  association between species A and species B. Why?
+\end{enumerate}
+
+\emph{Because the data are in the form of counts, each count is
+independent of the others and no count is less than 5.}
+
+We use the matrix AB as the argument for \texttt{chisq.test()} in R:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{chisq.test}\NormalTok{(AB)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Pearson's Chi-squared test with Yates' continuity correction
+
+data:  AB
+X-squared = 4, df = 1, p-value = 0.04
+\end{verbatim}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  What conclusion do we reach about the independence or otherwise of A
+  and B?
+\end{enumerate}
+
+\emph{We find p \textless{} 0.05, so we reject the null hypothesis of no
+association and can say that there is evidence, at the 5\% significance
+level, that species A and B are associated.}
+
+\chapter{Two samples, independent data - test for
+difference}\label{two-samples-independent-data---test-for-difference}
+
+\section{Penguin data}\label{penguin-data}
+
+Suppose we have sampled males from a population of two species of
+penguin, the Gentoo and the Adelie. All the individuals were found on
+islands in the Palmer archipelago of Antarctica. For each penguin,
+measurements were made of their bill length, bill depth, flipper length
+and body weight. We want to know if there are morphological (shape)
+differences between the bills of these species, so let's focus on those
+two bill measurements, as shown in Figure~\ref{fig-bill-measurements}.
+If there is a difference, then that might give us some insight as to
+differences between the ecological niches that the two species occupy.
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{figures/culmen_depth.jpg}
+
+}
+
+\caption{\label{fig-bill-measurements}Dimensions of the penguin bills as
+measured in the Palmerpenguins data set avaialble as a package in R.
+Artwork adapted from
+\href{https://allisonhorst.github.io/palmerpenguins/articles/art.html}{Allison
+Horst}}
+
+\end{figure}%
+
+Here are the first few rows of the data
+
+\begin{verbatim}
+# A tibble: 6 x 8
+  species island    bill_length_mm bill_depth_mm flipper_length_mm body_mass_g
+  <fct>   <fct>              <dbl>         <dbl>             <int>       <int>
+1 Adelie  Torgersen           39.1          18.7               181        3750
+2 Adelie  Torgersen           39.3          20.6               190        3650
+3 Adelie  Torgersen           39.2          19.6               195        4675
+4 Adelie  Torgersen           38.6          21.2               191        3800
+5 Adelie  Torgersen           34.6          21.1               198        4400
+6 Adelie  Torgersen           42.5          20.7               197        4500
+# i 2 more variables: sex <fct>, year <int>
+\end{verbatim}
+
+Let's create a new variable \texttt{bill\_stocky} which is the ratio of
+the bill depth to the bill lenth. The higher this value is, the shorter
+and thicker the bill.A stocky bill would likely be more powerful and
+able to crunch thicker bones in fish.
+
+If we summarise the data by calculating the mean and standard deviation
+and standard error of the mean stockiness for each species we find:
+
+\begin{verbatim}
+# A tibble: 2 x 5
+  species       n mean.bill_stocky sd.bill_stocky se.bill_stocky
+  <fct>     <int>            <dbl>          <dbl>          <dbl>
+1 Chinstrap    34            0.377         0.0142        0.00244
+2 Gentoo       59            0.316         0.0164        0.00213
+\end{verbatim}
+
+See how big the difference is between the mean values, compared to the
+standard errors of those means?
+
+\begin{tcolorbox}[enhanced jigsaw, rightrule=.15mm, opacityback=0, arc=.35mm, opacitybacktitle=0.6, colback=white, bottomtitle=1mm, toprule=.15mm, colbacktitle=quarto-callout-note-color!10!white, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Note}, colframe=quarto-callout-note-color-frame, toptitle=1mm, titlerule=0mm, bottomrule=.15mm, leftrule=.75mm, breakable, left=2mm]
+
+\textbf{standard deviations}: These tell us about the spread of values
+in a sample or a population. They do not systematically get bigger or
+smaller as the sample size increases. The standard deviation of a sample
+can be used as an estimate of the standard deviation of the population.
+We use standard deviations for \emph{descriptive purposes}
+
+\textbf{standard errors of the mean} These are used to indicate how
+precisely a sample mean estimates the true population mean. They are
+used for \emph{inferential purposes}, whereby we try to infer from the
+sample mean the range of values in which the true population mean might
+be. Assuming normally distributed values, it would be very surprising if
+the true population means were more than two standard errors away from
+the sample means.
+
+\end{tcolorbox}
+
+Let's plot the data, using a box plot:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{two_samples_files/figure-pdf/unnamed-chunk-6-1.pdf}
+
+\begin{itemize}
+\tightlist
+\item
+  On this box plot, identify the 25th, 50th and 75th percentile values
+  for each species.
+\item
+  Which of these is the median value?
+\item
+  What do the whiskers represent?
+\item
+  Are there any outliers?
+\item
+  Do you think the distributions of the data are roughly symmetrical?
+\end{itemize}
+
+\section{Statistical test for difference: one factor, two
+levels}\label{statistical-test-for-difference-one-factor-two-levels}
+
+Use the test finder to decide which statistical test for difference
+might be appropriate.
+
+Note that we have:
+
+\begin{itemize}
+\tightlist
+\item
+  A difference question
+\item
+  Replicates - there are 34 Chinstrap and 61 Gentoo males
+\item
+  Independent data - each penguin is either an Adelie or a Chinstrap
+\item
+  One \textbf{factor}: Species. This has two \textbf{levels}: Adelie and
+  Chinstrap. We thus have two samples: the 34 Chinstrap and the 61
+  Gentoos.
+\item
+  a continuous and numeric response variable - bill stockiness.
+\end{itemize}
+
+You should find that the test-finder tells you to use either a
+\textbf{2-sample t-test} or a \textbf{Mann-Whitney U-test}. These are
+both tests for difference where you have two independent samples, each
+with replicates
+
+You use the t-test if you can because it is more powerful than the Mann
+Whitney test. This is not surprising because the t-test is an example of
+a \texttt{parametric\ test} while the Mann Whitney test is a
+\texttt{non-parametric} test. In making comparisons between the two sets
+of data it only looks at their ranks, not their actual values. That
+means it does not care what the actual distribution of the data is, but
+also that it has thrown away some information and so must be less
+powerful.
+
+\begin{tcolorbox}[enhanced jigsaw, rightrule=.15mm, opacityback=0, arc=.35mm, opacitybacktitle=0.6, colback=white, bottomtitle=1mm, toprule=.15mm, colbacktitle=quarto-callout-note-color!10!white, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Note}, colframe=quarto-callout-note-color-frame, toptitle=1mm, titlerule=0mm, bottomrule=.15mm, leftrule=.75mm, breakable, left=2mm]
+
+The terms \textbf{parametric} and \textbf{non-parametric} refer to
+whether the tests assume that the data used follow some known
+distribution, usually a normal distribution. These distributions are
+described by a small number of \emph{parameters}, hence the names. For a
+normal distribution, the key parameters that enable it to be drawn are
+its mean, which tells us where it is centred, and its standard
+deviation, which tells us how widely spread it is.
+
+In general, parametric tests are preferred to non-parametric tests, but
+we can only use them if the data \emph{do} meet the criteria they
+require, prominent among these being that the data are plausibly drawn
+from a population with some known distribution, which often means a
+normal distribution.
+
+\end{tcolorbox}
+
+Why would it do that? Because to use the t-test the data need to satisfy
+various criteria. Here we will focus on one: that the data need to be
+drawn from populations that are normally distributed about their mean
+values. If this is not at least approximately the case, then we should
+not use the t-test and should instead use an alternative, which
+typically is the non-parametric equivalent test, here the Mann Whitney U
+test. The Mann Whitney test, like other non-parametric tests, uses the
+ranks of the data instead of their actual values and in this way is not
+affected by whatever distribution the data may have.
+
+\section{Testing for normality}\label{testing-for-normality}
+
+You can either:
+
+\textbf{Plot the data using a box plot or similar} If you plot the data
+using a box plot as we have above, you are looking to see whether the
+boxes look roughly symmetrical, with the median line roughly in the
+middle of the box, and no string of outliers heading off to one side or
+the other. This is because a normal distribution is symmetric, so we
+should see that reflected at least approximately in the box plot.
+
+Other plot types that show the distribution of the data can work too,
+such as a histogram or a violin plot, but a box plot is easy to make and
+is effective.
+
+\textbf{Plot the data using a quantile-quantile plot}
+
+The best plot to use to determine if a data set is plausibly drawn from
+a normal distributed population is a quantile-quantile (QQ) plot,
+particularly when the data set is small.
+
+In these, the percentiles of a data set are plotted against the
+equivalent percentiles of a normal distribution. If the data are roughly
+normally distributed then the line will be roughly straight.
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{two_samples_files/figure-pdf/unnamed-chunk-7-1.pdf}
+
+The line for the Gentoos is not quite straight, but it is not too bad.
+We don't mind a bit of raggedness at the ends since we are only looking
+for the data to be close enough to being normally distributed for a
+parametric test to be reliable. We don't need the data to be perfectly
+normally distributed.
+
+\textbf{Use a normality test} I don't favour these, especially for large
+data sets, but if you must use them\ldots{}
+
+The most commonly used one is the Shapiro-Wilk test. It tests a data set
+against its null hypothesis that the data were drawn from a normally
+distributed population. If the returned p-value is higher than 0.05 then
+we fail to reject this null and can confidently go on to use a
+parametric test such as a t-test that required normality.
+
+\begin{verbatim}
+# A tibble: 2 x 4
+  species   variable    statistic     p
+  <fct>     <chr>           <dbl> <dbl>
+1 Chinstrap bill_stocky     0.977 0.671
+2 Gentoo    bill_stocky     0.982 0.545
+\end{verbatim}
+
+For these data, both p-values are greater than 0.05 so we do not reject
+the null: it is plausible that both data sets are drawn from normally
+distributed populations
+
+\textbf{So all in all, the graphs looks OK and it looks like the data
+have passed our normality tests. Hence it is OK to use a t-test for
+difference and we do not need to use a Mann-Whitneyy test instead.}
+
+\section{The two sample t-test}\label{the-two-sample-t-test}
+
+Th t-test is going to test our data against the null that the two sets
+are drawn from the same population - that there is no difference in the
+mean bill stockiness between the species.
+
+On the basis of the summary we made and the box plot, do you think we
+are going to reject or fail to reject this null?
+
+We can carry out the t-test in R like this
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{t.test}\NormalTok{(bill\_stocky }\SpecialCharTok{\textasciitilde{}}\NormalTok{ species, }\AttributeTok{data =}\NormalTok{ penguins2)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Welch Two Sample t-test
+
+data:  bill_stocky by species
+t = 19, df = 77, p-value <2e-16
+alternative hypothesis: true difference in means between group Chinstrap and group Gentoo is not equal to 0
+95 percent confidence interval:
+ 0.0541 0.0670
+sample estimates:
+mean in group Chinstrap    mean in group Gentoo 
+                  0.377                   0.316 
+\end{verbatim}
+
+\begin{itemize}
+\tightlist
+\item
+  Is the p value less than 0.05?
+\item
+  Do we reject the null hypothesis?
+\item
+  What does the t-value mean?
+\item
+  What is the 95\% confidence interval for the difference between the
+  mean values for each species?
+\item
+  Is zero within this confidence interval?
+\end{itemize}
+
+\textbf{Reporting the test} We find that the bills of the Chinstrap
+males are significantly stockier than those of the Gentoo males, as
+measured by our stockiness index, defined as the ratio of the bill depth
+to the bill length. (t-test, t = 17, df = 86, p \textless0.001). The
+95\% confidence interval for the difference is from 0.054 to 0.067
+
+\section{Mann-Whitney test for difference - for data that are not
+normally
+distributed}\label{mann-whitney-test-for-difference---for-data-that-are-not-normally-distributed}
+
+What if the data had failed the normality test? That is, what if one or
+both of the QQ plots had looked distinctly curved, or at least one of
+the box plots was not at all symmetrical, or the p-values from at least
+one of the Shapiro-Wilk tests wass less than 0.05? What then?
+
+Well, we shouldn't use a parametric test like a t-test.
+
+Instead, we could:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  transform the data and make it more normal, often by taking the log of
+  the variable then doing a t-test on that. maybe then we could use the
+  t-test. This is a really useful technique that can sometimes get you
+  over the problem of lack of normality
+\item
+  Use an equivalent non-parametric test such a Mann Whitney test.
+\item
+  Use a fancy generalised linear model.
+\end{enumerate}
+
+Here, we will try option 2, to illustrate its use.
+
+As an example, let's do the same test for difference as above, but now
+comparing Adelie males to Chinstrap males.
+
+First the box plots:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{two_samples_files/figure-pdf/unnamed-chunk-11-1.pdf}
+
+Note the outlier in the Adelie data set
+
+Now the QQ plots:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{two_samples_files/figure-pdf/unnamed-chunk-12-1.pdf}
+
+Note the curvature for the Adelie QQ plot
+
+Now the Shapiro-Wilk test
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{penguins }\SpecialCharTok{|\textgreater{}}
+  \FunctionTok{filter}\NormalTok{(species }\SpecialCharTok{!=} \StringTok{"Gentoo"}\NormalTok{) }\SpecialCharTok{|\textgreater{}}
+  \FunctionTok{group\_by}\NormalTok{(species) }\SpecialCharTok{|\textgreater{}}
+  \FunctionTok{shapiro\_test}\NormalTok{(bill\_stocky)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+# A tibble: 2 x 4
+  species   variable    statistic       p
+  <fct>     <chr>           <dbl>   <dbl>
+1 Adelie    bill_stocky     0.954 0.00962
+2 Chinstrap bill_stocky     0.977 0.671  
+\end{verbatim}
+
+The p-value is a lot less than 0.05 for the Adelies.
+
+So, even though the Chinstraps seem OK, the Adelie bills really don't
+seem to be normally distributed in terms of their stockiness. This means
+that we can't use a parametric test such as a t-test to see if their
+bills are differently stocky to the bill of any other species. What we
+can do is use a non-parametric test, if one exists. In this case, where
+we have replicates, and one factor with two levels, there is such a
+test. It is called the \textbf{Mann Whitney U test}. Let's use it:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{wilcox.test}\NormalTok{(bill\_stocky }\SpecialCharTok{\textasciitilde{}}\NormalTok{ species, }\AttributeTok{data =}\NormalTok{ penguins }\SpecialCharTok{|\textgreater{}} \FunctionTok{filter}\NormalTok{(species }\SpecialCharTok{!=} \StringTok{"Gentoo"}\NormalTok{))}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Wilcoxon rank sum test with continuity correction
+
+data:  bill_stocky by species
+W = 2482, p-value <2e-16
+alternative hypothesis: true location shift is not equal to 0
+\end{verbatim}
+
+This tells us that there is evidence of a significant difference between
+the stockiness of the bills of Adelie males and those of Chinstrap
+males. (Mann Whitney, W = 2482, p\textless-.001).
+
+\ldots but we already knew that, from the box plot.
+
+\section{Exercises}\label{exercises-1}
+
+\subsection{Exercise One: tests for
+normality}\label{exercise-one-tests-for-normality}
+
+In each of the examples below we show the results of plotting or testing
+each of two data sets, each of size N = 100 replicates.
+
+For each case, decide which of the two samples might plausibly be drawn
+from a normally distributed population:
+
+\textbf{Histograms: A or B}
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{two_samples_files/figure-pdf/unnamed-chunk-16-1.pdf}
+
+\textbf{Box plots: C or D}
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{two_samples_files/figure-pdf/unnamed-chunk-17-1.pdf}
+
+**Violin plots: E or F
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{two_samples_files/figure-pdf/unnamed-chunk-18-1.pdf}
+
+\textbf{Quantile-Quantile plots}: G or H?
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{two_samples_files/figure-pdf/unnamed-chunk-19-1.pdf}
+
+\textbf{Shapiro-Wilk tests}: I or J?
+
+\begin{table}
+\centering
+\begin{tabular}[t]{l|l|r|r}
+\hline
+category & variable & statistic & p\\
+\hline
+A & response & 0.627 & 0.00\\
+\hline
+B & response & 0.995 & 0.98\\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Exercise Two:}\label{exercise-two}
+
+Match each of the following scenarios with the appropriate test
+
+A: Among Chinese goose breeds the KIT gene affects plumage colour. In a
+population of 91 of these geese the frequencies of the two alleles
+\emph{A} and \emph{a} of this gene are such that \emph{if} the
+population were in Hardy-Weinberg equilibrium \emph{then} one would
+expect 54 individuals to have genotype \emph{AA}, 23 to have geneotype
+\emph{Aa} and 14 to have genotype \emph{aa}. The actual numbers are 48,
+30 and 13. We want to test whether these numbers are consistent with
+Hardy-Weinnberg equilibrium.
+
+B:
+
+\chapter{Other tests for difference: paired and one
+sample}\label{other-tests-for-difference-paired-and-one-sample}
+
+\section{Paired data}\label{paired-data}
+
+Often one has a sample of replicated data where each element has a
+counterpart in another matched sample - paired data. A common scenario
+for this is when there are data for the same individual at two different
+points in time, for example before and after some event such as the
+application of a treatment.
+
+In order to determine whether there is a difference between the two
+sets, one should take the paired aspect into account and not simply
+match the whole before-set against the whole after-set without doing
+this. That would be to throw away the information whereby there is
+likely to be a greater degree of correlation between the responses of an
+individual before and after the event than there is between any randomly
+chosen pairs of individuals before and after the event.
+
+\subsection{Which test: paired t-test or Wilcoxon signed rank
+test?}\label{which-test-paired-t-test-or-wilcoxon-signed-rank-test}
+
+There is a choice between at least two tests: the parametric paired
+t-test and the non-parametric Wilcoxon signed rank test. Ideally one
+would use the t-test since it is more powerful than the Wilcoxon test.
+This means several things, but in particular it means that, all else
+being equal, it can detect a small difference with higher probability
+than the Wilcoxon test can.
+
+\subsection{The paired t-test}\label{the-paired-t-test}
+
+Where the data are numerical (ie not ordinal) and where the before and
+after data are both normally distributed around their respective mean
+values one would use the \emph{paired t-test} in this scenario. One can
+test for normality using either a test such as the Shapiro-Wilk test, or
+graphically using either a histogram, a box plot, or (best), a
+quantile-quantile plot.
+
+\subsection{The Wilcoxon Signed Rank
+test}\label{the-wilcoxon-signed-rank-test}
+
+The t-test, an example of a so-called parametric test, is actually
+pretty robust against departures from normality, but where one doubts
+its validity due to extreme non-normality or for other reasons such as
+the ordinal nature of the data, the Wilcoxon signed rank test is a
+useful non-parametric alternative. It is called non-parametric because
+it does not make any assumption about the distribution of the data
+values. It only uses their ranks, where the smallest value gets rank 1,
+the next smallest gets rank 2, and so on.
+
+So, you typically use this test when you would like to use the paired
+t-test, but you cannot because one or both of the data sets is way off
+being normally distributed or is ordinal.
+
+\subsubsection{Null Hypotheses}\label{null-hypotheses}
+
+In both the t-test and the Wilcoxon signed rank tests, the null
+hypothesis is the usual `nothing going on', `there is no difference'
+scenario, but there is a subtle difference between them that reflects
+the different information that they use. In the Wilcoxon signed rank
+test the null is that the difference between the \emph{medians} of pairs
+of observations is zero. This is different from the null hypothesis of
+the paired t--test, which is that the difference between the
+\emph{means} of pairs is zero.
+
+\subsubsection{Test output}\label{test-output}
+
+Both tests will give a p value. This is the probability that the mean
+(t-test) or median (Wilcoxon signed rank) paired differences between the
+corresponding before and after sample elements would be equal to or
+greater than it actually is for the data if the null hypothesis were
+true. If the p value is less than some pre-decided `significance level',
+usually taken to be 0.05, then we reject the null hypothesis. If it is
+not, then we fail to reject the null hypothesis.
+
+\subsection{Example}\label{example}
+
+We will use as an example a data set from Laureysens et al.~(2004) that
+has measurements of metal content in the wood of 13 poplar clones
+growing in a polluted area, once from each clone in August and once
+again from each of them in November. The idea was to investigate the
+extent to which poplars could absorb metals from the soil and thus be
+useful in cleaning that up. Under a null hypothesis, there would be no
+change in the metal concentrations in the plant tissue of each clone
+between August and November. Under an alternate hypothesis, there would
+be.
+
+Laureysens, I. et al.~(2004) `Clonal variation in heavy metal
+accumulation and biomass production in a poplar coppice culture: I.
+Seasonal variation in leaf, wood and bark concentrations', Environmental
+Pollution, 131(3), pp.~485--494. Available at:
+https://doi.org/10.1016/j.envpol.2004.02.009.
+
+Concentrations of aluminum (in micrograms of Al per gram of wood) are
+shown below.
+
+\begin{tabular}[t]{r|l|r|r}
+\hline
+ID & Clone & August & November\\
+\hline
+1 & Balsam\_Spire & 8.1 & 11.2\\
+\hline
+2 & Beaupre & 10.0 & 16.3\\
+\hline
+3 & Hazendans & 16.5 & 15.3\\
+\hline
+4 & Hoogvorst & 13.6 & 15.6\\
+\hline
+5 & Raspalje & 9.5 & 10.5\\
+\hline
+6 & Unal & 8.3 & 15.5\\
+\hline
+7 & Columbia\_River & 18.3 & 12.7\\
+\hline
+8 & Fritzi\_Pauley & 13.3 & 11.1\\
+\hline
+9 & Trichobel & 7.9 & 19.9\\
+\hline
+10 & Gaver & 8.1 & 20.4\\
+\hline
+11 & Gibecq & 8.9 & 14.2\\
+\hline
+12 & Primo & 12.6 & 12.7\\
+\hline
+13 & Wolterson & 13.4 & 36.8\\
+\hline
+\end{tabular}
+
+\textbf{Plot the data}
+
+Before we do any test on some data to find evidence for a difference or
+a trend, it is a good idea to plot the data. This will reveal whatever
+patterns there are in the data and how likely they are to reveal a truth
+about the population from which they have been drawn.
+
+Now we can plot the data as a box plot, with one box for August and one
+for November ie one for each level of the factor \texttt{month}. Had we
+not first tidied the data, we could not have done this.
+
+\pandocbounded{\includegraphics[keepaspectratio]{two_samples_paired_files/figure-pdf/unnamed-chunk-5-1.pdf}}
+
+Does it look as though the difference between the medians could
+plausibly be zero for the population from which these samples were
+drawn? Or, put another way, if it was zero, how big a fluke would this
+sample be? That is what the p value actually tells us.
+
+\subsection{Two sample paired t-test}\label{two-sample-paired-t-test}
+
+\textbf{Check for normality of differences}
+
+Before we use the t-test, we need to check that it is OK to do so. This
+means checking whether the paired differences are plausibly drawn from a
+normal distribution centred on zero.
+
+The null hypothesis of the Shapiro-Wilk test is that the data set given
+to it \emph{is} plausibly drawn from a normally distributed population.
+So let us give our sample of paired differences:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{shapiro.test}\NormalTok{(poplars}\SpecialCharTok{$}\NormalTok{August}\SpecialCharTok{{-}}\NormalTok{poplars}\SpecialCharTok{$}\NormalTok{November)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Shapiro-Wilk normality test
+
+data:  poplars$August - poplars$November
+W = 0.92667, p-value = 0.3081
+\end{verbatim}
+
+The p value is very high. Thus we do not reject the null hypothesis and
+we can reasonably assume that the differences between the August and
+November aluminium concentrations in the sample could plausibly have
+been drawn from a normally distributed population, despite the outlier
+value in the November sample. Thus we can reasonably test for difference
+using a paired t-test.
+
+\textbf{The actual t-test}
+
+We can do this in R using the function \texttt{t.test()}, where we give
+to the function both the August and the November data, knowing that each
+August value has a counterpart November value, and we set the argument
+\texttt{paired} to \texttt{TRUE}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{t.test}\NormalTok{(poplars}\SpecialCharTok{$}\NormalTok{August, poplars}\SpecialCharTok{$}\NormalTok{November, }\AttributeTok{paired =} \ConstantTok{TRUE}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Paired t-test
+
+data:  poplars$August and poplars$November
+t = -2.3089, df = 12, p-value = 0.03956
+alternative hypothesis: true mean difference is not equal to 0
+95 percent confidence interval:
+ -9.5239348 -0.2760652
+sample estimates:
+mean difference 
+           -4.9 
+\end{verbatim}
+
+All parts of the output have meaning and are useful, but here we will
+focus on just two:
+
+\begin{itemize}
+\tightlist
+\item
+  the p value is equal to 0.040. Hence, if we have chosen the usual
+  significance value of 0.05, we can take this to mean that there is
+  evidence of a significant difference between the August and November
+  values.
+\item
+  the lower and upper bounds of the 95\% confidence interval are (-9.52,
+  -0.28). YOu can think of this interval as the range of values within
+  which the difference can plausibly lie, at the 95\% confidence level.
+  The key thing is that this range does not encompass zero. This means
+  that we can be confident at the 95\% level that there is a non-zero
+  change on going from August to November, and, in particular, that the
+  August value is lower than the November value.
+\end{itemize}
+
+\subsection{The non-parametric alternative: The Wilcoxon signed rank
+test}\label{the-non-parametric-alternative-the-wilcoxon-signed-rank-test}
+
+To be safe, because of that outlier, let us test for difference using
+the Wilcoxon signed rank test. In R this is done using the function
+\texttt{wilcox.test()}, with the argument \texttt{paired} set to
+\texttt{TRUE}.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{wilcox.test}\NormalTok{(poplars}\SpecialCharTok{$}\NormalTok{August, poplars}\SpecialCharTok{$}\NormalTok{November, }\AttributeTok{paired =} \ConstantTok{TRUE}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Wilcoxon signed rank exact test
+
+data:  poplars$August and poplars$November
+V = 16, p-value = 0.03979
+alternative hypothesis: true location shift is not equal to 0
+\end{verbatim}
+
+We see that the conclusion (in this case) is the same.
+
+\subsection{Relation to one-sample paired
+test}\label{relation-to-one-sample-paired-test}
+
+The two-sample paired tests as we have done above are the same as doing
+a one-sample test to see if the differences between the August and
+November paired values is different from zero. This is true whether we
+do a t-test or a Wilcoxon signed rank test.
+
+In either case, the first argument is the vector of differences, and the
+second \texttt{mu} is the threshold value against which we want to
+compare those differences, in this case zero.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{t.test}\NormalTok{(poplars}\SpecialCharTok{$}\NormalTok{August }\SpecialCharTok{{-}}\NormalTok{ poplars}\SpecialCharTok{$}\NormalTok{November, }\AttributeTok{mu =} \DecValTok{0}\NormalTok{, }\AttributeTok{data =}\NormalTok{ poplars)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    One Sample t-test
+
+data:  poplars$August - poplars$November
+t = -2.3089, df = 12, p-value = 0.03956
+alternative hypothesis: true mean is not equal to 0
+95 percent confidence interval:
+ -9.5239348 -0.2760652
+sample estimates:
+mean of x 
+     -4.9 
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{wilcox.test}\NormalTok{(poplars}\SpecialCharTok{$}\NormalTok{August }\SpecialCharTok{{-}}\NormalTok{ poplars}\SpecialCharTok{$}\NormalTok{November, }\AttributeTok{mu =} \DecValTok{0}\NormalTok{, }\AttributeTok{data =}\NormalTok{ poplars)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Wilcoxon signed rank exact test
+
+data:  poplars$August - poplars$November
+V = 16, p-value = 0.03979
+alternative hypothesis: true location is not equal to 0
+\end{verbatim}
+
+Note that the output from both these one-sample tests, where the one
+sample is the vector of differences and the threshold with which it is
+compared is zero, is exactly the same as the output of the two-sample
+tests where the two samples were the vectors between which we were
+interested in detecting a difference, ie the August and November values.
+This is not surprising since the two cases are just two ways of doing
+exactly the same thing, which is to ask if there is evidence from the
+sample for a difference in the population between the August and
+November concentrations of aluminium.
+
+\chapter{Correlation}\label{correlation}
+
+Part of this guide to correlation draws heavily on the very helpful
+chapter in Statistics, by Freedman, Pisani and Purves
+(\textbf{freedman1991?}).
+
+The notable statisticians Karl Pearson and Alice Lee carried out a study
+to investigate the resemblance between children and their parents. As
+part of the study, they measured the heights of 1078 parents and of
+their children at maturity. Here, the heights of the children are
+plotted against the heights of the parents in the plots below, where we
+distinguish between father-son and mother-daughter pairs.
+
+\begin{center}
+\includegraphics[width=1\linewidth,height=\textheight,keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-4-1.pdf}
+\end{center}
+
+The taller a father, the taller his sons tend to be. It is the same with
+mothers and daughters.
+
+There is a positive association between a father's height and the height
+of his sons.
+
+But there is a lot of variation - the association is weak.
+
+If you know the height of a father, how much does that tell you about
+the height of his sons?
+
+Consider fathers who are about about 67 inches tall, and look at the
+wide variation in the heights of their sons - - all the points between
+the two vertical dotted lines. The same is true for the daughters of
+motherss who are about 63 inches tall.
+
+If there is a strong association between two variables, then knowing one
+helps a lot in predicting the other. But when there is a weak
+association, information about one variable does not help much in
+guessing the other. When there is no association, it does not help at
+all.
+
+\section{The correlation coefficient}\label{the-correlation-coefficient}
+
+Suppose we are looking at the relationship between two variables and
+have already plotted the scatter plot. The graph looks like a cloud of
+points.
+
+How can we summarise it numerically?
+
+The first thing we can do is to mark a point that shows the average of
+the \emph{x}-values and the average of the \emph{y}-values. This is the
+\emph{point of averages}. It marks the centre of the cloud.
+
+The next step is to measure the width of the cloud from side to side, in
+both the \emph{x} and the \emph{y} directions. This can be done using
+the standard deviations (SD) of the \emph{x} and \emph{y} values.
+Remember that if both \emph{x} and \emph{y} are normally distributed,
+then 95\% of the data will lie within about 2 (1.96 if we want to be
+pernickety) standard deviations of the mean, in each direction.
+
+\begin{center}
+\pandocbounded{\includegraphics[keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-10-1.pdf}}
+\end{center}
+
+So far, our summary statistics are:
+
+\begin{itemize}
+\tightlist
+\item
+  mean of the \emph{x} values, SD of the \emph{x} values.
+\item
+  mean of the \emph{y} values, SD of the \emph{y} values.
+\end{itemize}
+
+These statistics tell us where the centre of the cloud is and how far
+spread out it is both vertically and horizontally, but they do not tell
+the whole story.
+
+Consider the following two sets of data plotted below. Both have the
+same centre and the same spread.
+
+\begin{center}
+\includegraphics[width=0.7\linewidth,height=\textheight,keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-12-1.pdf}
+\end{center}
+
+However the points in the first cloud are tightly clustered around a
+line - there is a strong linear association between the two variables.
+In the second cloud, the clustering is much looser. The strength of the
+association is different in the two diagrams. To measure the
+association, one more summary statistic is needed - the
+\emph{correlation coefficient}.
+
+This coefficient is usually abbreviated as \emph{r}, for no good reason.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+The correlation coefficient is a measure of linear association or
+clustering around a line. The relationship between two variables can be
+summarized by:
+
+\begin{itemize}
+\tightlist
+\item
+  the average of the \emph{x}-values, the SD of the \emph{x}-values.
+\item
+  the average of the \emph{y}-values, the SD of the \emph{y}-values.
+\item
+  the correlation coefficient \emph{r}
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{\texorpdfstring{Different values of
+\emph{r}.}{Different values of r.}}\label{different-values-of-r.}
+
+Let us see how this looks graphically. In the Figure below we show six
+scatter plots for hypothetical data. In all six pictures the average is
+3 and the standard deviation is 1 for both \emph{x} and \emph{y}. The
+correlation coefficient is printed in each case.
+
+\begin{center}
+\pandocbounded{\includegraphics[keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-14-1.pdf}}
+\end{center}
+
+The one top left shows a correlation of 0 and the cloud is completely
+formless. As \emph{x} increases, \emph{y} shows no tendency to increase
+or decrease. It just straggles around.
+
+The next diagram has \emph{r} = 0.4 and a linear pattern is just
+starting to emerge. The next has \emph{r} = 0.6 with a stronger linear
+pattern, and so on. The closer \emph{r} is to 1 the stronger is the
+linear association and the more tightly clustered are the points around
+a line.
+
+A correlation of 1, which does not appear in the Figure is often
+referred to as a \emph{perfect correlation}. It means that all the
+points lie exactly on a line so there is a perfect linear correlation
+between the two variables. Correlation coefficients are always between
+-1 and 1.
+
+The correlation between the heights of identical twins is around 0.95. A
+scatter diagram for the heights of twins would thus look like the bottom
+right diagram in the Figure. We see that even with a coefficient this
+big there is a still a fair degree of scatter. The heights of identical
+twins are far from being equal all the time.
+
+Real data in the life sciences never shows perfect correlation and
+rarely does it even show strong correlation. It is more common for it to
+look like Pearson's father-son data, with weak associations and \emph{r}
+values in the range 0.3 to 0.7. This is even more true for data from the
+social sciences which concern human behaviour.
+
+We can also have negative associations between variables. For example
+women with more education tend to have fewer children. Animals with
+higher body weight tend to have lower metabolic rates. As one variable
+increases, the other decreases. When there is negative association, the
+correlation coefficient has a negative sign.
+
+Below we show six examples of negative correlation. As in the previous
+figure, all the data sets have a mean of 3 and a standard deviation of
+1.
+
+\begin{center}
+\pandocbounded{\includegraphics[keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-17-1.pdf}}
+\end{center}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+Correlations are always between -1 and 1, but can take any value in
+between. A positive correlation means that the cloud slopes up: as one
+variable increases, so does the other. A negative correlation means that
+the cloud slopes down. As one variable increases, the other decreases.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Using R to find the correlation
+coefficient.}\label{using-r-to-find-the-correlation-coefficient.}
+
+First, let us try to find the correlation between two sets of data where
+we know what the correlation coefficient is, because we created the data
+ourselves. Let us suppose that we have columns called \texttt{x} and
+\texttt{y} within a data frame called \texttt{df}, and that the
+correlation coefficient between these data is in fact 0.8.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{cor.test}\NormalTok{(x, y, }\AttributeTok{method =} \StringTok{"pearson"}\NormalTok{, }\AttributeTok{data =}\NormalTok{ df)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Pearson's product-moment correlation
+
+data:  x and y
+t = 9.2161, df = 48, p-value = 3.419e-12
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.6700643 0.8815411
+sample estimates:
+      cor 
+0.7993286 
+\end{verbatim}
+
+There are different ways to calculate the correlation coefficient. Which
+of them is appropriate depends mainly on the type of data, and if they
+are numeric, whether they are normally distributed. If they are, then we
+use the Pearson method. If they are not, for example because they are
+ordinal data, then we use the Spearman's Rank method and write
+\emph{method=``spearman''} instead. In this case we can relax the
+requirement that there is a linear association between the data sets,
+but there does still need to be a monotonic relationship.
+
+It is important to be able to interpret and report the output.
+
+First, understand that R is carrying out a test, the null hypothesis of
+which is that there is no correlation between the values of \emph{x} and
+the values of \emph{y} among the populations from which the \emph{x} and
+\emph{y} data were drawn, so that the correlation coefficient between
+\emph{x} and \emph{y} within those populations is zero. It then reports
+a \emph{p}-value: how likely it is that you would have got the data you
+got for this sample of data if that null hypothesis were true. As with
+most tests, to do this it uses the data to calculate a so-called
+\emph{test-statistic}. How it does this need not concern us here. The
+details will differ from test to test, and the name given will differ.
+Here it is called \emph{t}. It also reports the number of independent
+pieces of information used to calculate that statistic. This is called
+the \emph{degrees of freedom}, here denoted \emph{df}. This usually (but
+not necessarily) has a value that is 1,2 or 3 less than the number of
+data points.
+
+Then it reports the \emph{p}-value. A tiny (close to zero) value here
+means that it thinks it very unlikely that the samples would be as they
+are if the \emph{x} and \emph{y} variables were not correlated in the
+populations from which the samples were drawn. A high (by which we
+usually mean greater than 0.05) value means that there is a reasonable
+chance that the actual non-zero correlation coefficient could have been
+found between \emph{x} and \emph{y} in the samples, even though those
+values were not correlated in the wider populations from which the
+samples were drawn. In that case we would have found no evidence that
+the \emph{x} and \emph{y} data within the population were correlated.
+This doesn't mean that they aren't, just that we have insufficient
+evidence to reject the null hypothesis that they are not.
+
+The \emph{p}-value reported here is 4.3e-12. That is R's way of saying
+what in standard form would be written 4.3 x 10\textsuperscript{-12}.
+This is a really tiny value. It is 0.0000000000043, which is a very
+inconvenient way to write such a small number. Hence R's way of doing it
+or the standard form way of doing it. In the context of a statistical
+test and when \emph{p} is is that small we don't care about its exact
+value, we simply note that it is very, very small. We thus can
+confidently reject the null hypothesis and assert that the data provide
+evidence that \emph{x} and \emph{y} are correlated, in this case
+positively.
+
+Further, it reports the actual correlation coefficient. Here it finds
+\emph{r} = 0.797, which we happen to know to be correct because we
+created this data set ourselves, and a 95\% confidence interval for the
+coefficient. The precise meaning of the confidence interval is subtle,
+but it is a kind of error bar for the correlation coefficient \emph{r}.
+It means that if we drew sample after sample from the population and
+calculated the confidence interval for \emph{r} for each sample, then
+95\% of the time that interval would capture the true value of \emph{r}.
+Thus, you can reasonably think of the confidence interval as being the
+range of values within which the true population correlation coefficient
+plausibly lies, given the value that was found for the sample.
+
+If the \emph{p}-value is small enough that we reject the
+null-hypothesis, then this confidence interval should not encompass
+zero. Why? Because any value inside the confidence interval is a
+plausible value for the population correlation coefficient andif we are
+going to reject the null hypothesis, then zero should \emph{not} be a
+plausible value for the population correlation coefficient, given the
+data.
+
+If the \emph{p}-value is large enough that we do not reject the null
+hypothesis then this confidence interval \emph{will} encompass zero.
+Why? Becuase if the confidence interval encompasses zero, then zero
+\emph{is} a plausible value for the correlation coefficient and so we
+should not reject the null.
+
+Here, the confidence interval is from 0.67 to 0.88. This does not
+encompass zero. In fact it is far from zero, so is consistent with our
+finding a really small \emph{p}-value. On both groundss, we reject the
+null.
+
+To report the result of this test we would say something like:
+
+\begin{quote}
+We find evidence for a strong positive correlation between \emph{x} and
+\emph{y} (Pearson \emph{r} =0.80, \emph{t}=9.1, \emph{df}=48,
+\emph{p}\textless0.001)
+\end{quote}
+
+Note that when the \emph{p}-value is much less than 0.05 as it is here
+we do not normally report its exact value, but simply write
+\emph{p}\textless0.01, or \emph{p}\textless0.001, and so on. The point
+is that these ways of reporting it tell the reader that \emph{p} is
+\emph{way} less than 0.05. This is all they need to know to see that we
+can confidently reject the null hypothesis.
+
+\section{Correlations for real data}\label{sec-iris-correlation}
+
+Let us look at the Iris data set that is built into R. It contains
+values for the Sepal Width, Sepal Length, Petal Width and Petal Length
+for samples of 50 plants from each of three species of Iris,
+\emph{setosa}, \emph{versicolor} and \emph{virginica}. Here are the
+first few rows:
+
+\begin{verbatim}
+  Sepal.Length Sepal.Width Petal.Length Petal.Width Species
+1          5.1         3.5          1.4         0.2  setosa
+2          4.9         3.0          1.4         0.2  setosa
+3          4.7         3.2          1.3         0.2  setosa
+4          4.6         3.1          1.5         0.2  setosa
+5          5.0         3.6          1.4         0.2  setosa
+6          5.4         3.9          1.7         0.4  setosa
+\end{verbatim}
+
+We will look to see if the data allow us to reject the idea that sepal
+width and sepal length are not correlated within the wider populations
+of each of these species:
+
+First, let's plot the data
+
+\begin{center}
+\pandocbounded{\includegraphics[keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-21-1.pdf}}
+\end{center}
+
+\subsection{What we can tell from plotting the
+data}\label{what-we-can-tell-from-plotting-the-data}
+
+Having seen the plots, do you think it plausible that there is a linear
+relationship between sepal width and length? Only in this case can you
+use a Pearson correlation test (see below). If not linear, do you think
+there is at least a monotonic relationship between petal width and
+length (ie no peaks or troughs)? That, at least, would enable you to use
+a Spearman's Rank correlation test. If neither are true, then you can't
+use either test.
+
+\subsection{Test for normality}\label{test-for-normality}
+
+It does look as though there is a plausibly linear relationship between
+sepal width and length, so we might be able to use the Pearson method
+for calculating correlation coefficient. This is the `parametric' method
+that is more powerful than the `non-parametric' alternative, the
+Spearman's rank method.
+
+In principle, however, this method requires that each group of the data
+be approximately normally distributed around its repective mean (that is
+what the word parametric is getting at), so we ought to test for this.
+We can do this either graphically or using a normality test such as the
+Shapiro wilk test. Let us do the latter here:
+
+First we do it for one species, for example the \texttt{setosa}.
+
+and here we use the \texttt{shapiro.test()} function to assess the
+normality of the \texttt{Sepal.Length} column in the data
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{shapiro.test}\NormalTok{(setosa}\SpecialCharTok{$}\NormalTok{Sepal.Length)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Shapiro-Wilk normality test
+
+data:  setosa$Sepal.Length
+W = 0.9777, p-value = 0.4595
+\end{verbatim}
+
+and then of the \texttt{Sepal.Width} column of data:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{shapiro.test}\NormalTok{(setosa}\SpecialCharTok{$}\NormalTok{Sepal.Width)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Shapiro-Wilk normality test
+
+data:  setosa$Sepal.Width
+W = 0.97172, p-value = 0.2715
+\end{verbatim}
+
+When we do it for all species, for both sepal width and sepal length, we
+find
+
+\begin{verbatim}
+# A tibble: 3 x 3
+  Species    Sepal.Length_p.val Sepal.Width_p.val
+  <fct>                   <dbl>             <dbl>
+1 setosa                  0.460             0.272
+2 versicolor              0.465             0.338
+3 virginica               0.258             0.181
+\end{verbatim}
+
+All the p-values for this test are comfortably greater than 0.05 so we
+can reasonably presume that our data are drawn from normally distributed
+populations. This, plus the plausibly linear relationships we have seen
+in the graphs means that can go ahead and use the Pearson method to
+calculate the correlation coefficient between sepal length and width for
+each species!
+
+\subsection{Calculate the correlation
+coefficients}\label{calculate-the-correlation-coefficients}
+
+Looking at each graph, it appears that there is a positive correlation
+for each species, but that this is weaker for \emph{versicolar} and
+\emph{virginica} than it is for \emph{setosa}. Knowing the sepal width
+for that species gives you a much better idea of the sepal length, and
+vice-versa, than is the case for the other two species.
+
+Let us find out by calculating the correlation coefficents fpr each
+species, as well as the 95\% confidence intervals on these estiamted
+values, and finally the p-values in each case. We will do these
+calculations using R but we are not concerned here with how that is
+done.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{iris }\SpecialCharTok{|\textgreater{}}
+  \FunctionTok{group\_by}\NormalTok{(Species) }\SpecialCharTok{|\textgreater{}}
+  \FunctionTok{summarise}\NormalTok{(}\AttributeTok{r=}\FunctionTok{cor.test}\NormalTok{(Sepal.Width,Sepal.Length)}\SpecialCharTok{$}\NormalTok{estimate,}
+            \AttributeTok{lower.bound95 =} \FunctionTok{cor.test}\NormalTok{(Sepal.Width,Sepal.Length)}\SpecialCharTok{$}\NormalTok{conf.int[}\DecValTok{1}\NormalTok{],}
+            \AttributeTok{upper.bound95 =} \FunctionTok{cor.test}\NormalTok{(Sepal.Width,Sepal.Length)}\SpecialCharTok{$}\NormalTok{conf.int[}\DecValTok{2}\NormalTok{],}
+            \StringTok{"p value"} \OtherTok{=} \FunctionTok{cor.test}\NormalTok{(Sepal.Width,Sepal.Length)}\SpecialCharTok{$}\NormalTok{p.value) }\SpecialCharTok{|\textgreater{}}
+  \FunctionTok{kbl}\NormalTok{()}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{tabular}[t]{l|r|r|r|r}
+\hline
+Species & r & lower.bound95 & upper.bound95 & p value\\
+\hline
+setosa & 0.7425467 & 0.5851391 & 0.8460314 & 0.0000000\\
+\hline
+versicolor & 0.5259107 & 0.2900175 & 0.7015599 & 0.0000877\\
+\hline
+virginica & 0.4572278 & 0.2049657 & 0.6525292 & 0.0008435\\
+\hline
+\end{tabular}
+
+The table gives the estimated value for the Pearson correlation
+coefficient in each case, the lower and upper bound of the 95\%
+confidence interval for that coefficient and the \emph{p}-value.
+
+Do these outputs provide evidence for a correlation between sepal length
+and sepal width in each case?
+
+\section{The problem of missing confounding
+variables}\label{the-problem-of-missing-confounding-variables}
+
+Suppose in the above analysis we had not distinguished between the three
+species. If we had plotted the speal length and width data we would have
+seen this:
+
+\begin{center}
+\pandocbounded{\includegraphics[keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-27-1.pdf}}
+\end{center}
+
+This looks like a weak \emph{negative} correlation, as is confirmed by
+calculating the Spearman's (in this case) rank correlation coefficient.
+
+If we had in fact accounted for species and plotted the data separately
+for each species, or together but distinguishing each species by colour
+we would have seen the falsity of that conclusion:
+
+\begin{center}
+\pandocbounded{\includegraphics[keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-28-1.pdf}}
+\end{center}
+
+The message here is that failure to spot important `missing' variables,
+in the case species, can lead to grossly misleading ideas as to whether
+two variables are correlated, and if so, how.
+
+\section{\texorpdfstring{The Pearson correlation coefficient measures
+the degree of \emph{linear}
+association.}{The Pearson correlation coefficient measures the degree of linear association.}}\label{the-pearson-correlation-coefficient-measures-the-degree-of-linear-association.}
+
+\subsection{Pearson correlation
+coefficient}\label{pearson-correlation-coefficient}
+
+Sometimes the Pearson correlation coefficient \emph{r} is a poor measure
+of the degree of association within a data set. Outliers and
+non-linearity are two problem cases.
+
+Consider first a data set where there is a very strong association
+between variables, but where the data set contains an outlier, and then
+a data set where there is a strong but non-linear association between
+variables. Here we mean by `strong' that knowing the value of one
+variable gives you a very good idea of the value of the other.
+
+\begin{center}
+\pandocbounded{\includegraphics[keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-29-1.pdf}}
+\end{center}
+
+The outlier in the left-hand figure above brings the correlation
+coefficient down to 0.08, which is close to zero. The correlation
+coefficient in the right-hand figure is similarly small at 0.045,
+despite that there is a strong association between the \emph{x} and
+\emph{y} data. The reason is that the association is non-linear.
+
+\subsection{\texorpdfstring{Spearman's rank correlation coefficient
+\emph{r}\textsubscript{Sp}}{Spearman's rank correlation coefficient rSp}}\label{spearmans-rank-correlation-coefficient-rsp}
+
+The Spearman's rank correlation coefficient is a valid measure of the
+association between two variables providing their relationship is
+\emph{monotonic} - that is, continuously rising or flat, or continuously
+falling or flat. Linear relationships are monotonic, so the Spearman's
+rank correlation coefficient is always a useful (if not necessarily the
+most powerful - Pearson would trump it if it could be used) measure of
+association for such cases, but it will still be valid when the
+relationship is monotonic but non-linear, whereas the Pearson
+correlation coefficient would \emph{not} be.\\
+
+Spearman's rank correlation coefficient \emph{r}\textsubscript{Sp} can
+also be be used for ordinal data, whereas Pearson's \emph{r} coefficient
+cannot be. This makes it very useful in much of ecology, animal
+behaviour and environmental studies where ordinal scales are commonly
+used.
+
+\section{When is it appropriate to calculate a correlation
+coefficient?}\label{when-is-it-appropriate-to-calculate-a-correlation-coefficient}
+
+So, to sum up, we note that the Pearson correlation coefficient is a
+measure of \emph{linear} association, not of association in general. At
+least, this is true if you are calculating the Pearson correlation
+coefficient. If your data are not suitable for that and you decide to
+calculate the Spearman's Rank correlation coefficient, then the
+condition is relaxed somewhat: there might be but there no longer
+\emph{needs} to be a linear relationship between the two variables, but
+there must at least be a \emph{monotonic} one. That means that, as one
+variable increases, the other should either increase or remain constant,
+or decrease or remain constant. There should be no peaks or troughs in
+the data.
+
+\section{Association is not the same thing as
+causation}\label{association-is-not-the-same-thing-as-causation}
+
+A very important and often repeated point to note is that correlation
+measures the degree of linear (Pearson) or monotonic (Spearman)
+association. But association is not the same as causation. Two entities
+can have a strong degree of monotonic or linear association without
+there being any causal relation between the two. There could be a
+confounding variable that underlies the association.
+
+For example you would probably find a strong positive correlation
+between the number of pubs in towns and the number of churches. You
+would be mistaken, however, in thinking that this provides evidence that
+drink drives people to religion, or the reverse, since there is a very
+obvious confounding variable underlying this association, which is the
+population of the towns: the more people, the more pubs, the more
+churches, the more of pretty much anything.
+
+That said, if you spot a strong association beween two variables, it
+\emph{may} be an indicator of a causal relationship, so it is at least
+worth pausing for thought to decide whether this is worthy of further
+investigation.
+
+Be careful though, as spurious correlations can easily arise. See
+\href{https://www.tylervigen.com/spurious-correlations}{Spurious
+Correlations} for many amusing examples of these.
+
+\section{Exercises}\label{exercises-2}
+
+\subsection{Excercise 1}\label{excercise-1}
+
+\begin{center}
+\pandocbounded{\includegraphics[keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-31-1.pdf}}
+\end{center}
+
+Plots A to F above show scatter plots of different data sets \emph{Y}
+against \emph{X}.
+
+\begin{itemize}
+\tightlist
+\item
+  Which of them show linear behaviour?
+\item
+  Which of them show monotonic behaviour?
+\item
+  For which of them might it be appropriate to calculate the following
+  correlation coefficients between \emph{X} and \emph{Y}?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Pearson \emph{r}
+  \item
+    Spearman rank \emph{r}\textsubscript{sp}
+  \end{itemize}
+\end{itemize}
+
+\subsection{Exercise 2}\label{exercise-2}
+
+Measurements were made on female Adelie penguins on a series of islands
+in the Antarctic. The bill lengths and depths of 73 individuals were
+recorded and are shown in the plot below.
+
+\begin{center}
+\pandocbounded{\includegraphics[keepaspectratio]{correlation_files/figure-pdf/unnamed-chunk-33-1.pdf}}
+\end{center}
+
+From this information and plot, decide
+
+\begin{itemize}
+\tightlist
+\item
+  Whether it is plausible that there is a linear relationship between
+  the bill depths and lengths within the data set
+\item
+  Whether the correlation coefficient within the data set is likely to
+  be positive or negative
+\item
+  Whether the correlation is `strong' or `weak' ie is the absolute value
+  of the correlation coefficient likely to be close to 1 or close to
+  zero
+\item
+  Whether there might be evidence from this data that there is any
+  correlation between bill depth and bill length in the population from
+  which this data set was drawn.
+\end{itemize}
+
+\subsubsection{Tests for normality}\label{tests-for-normality}
+
+Shapiro-Wilk tests are carried out to check for normality of the two
+sets of data:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{shapiro.test}\NormalTok{(bill\_depths)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Shapiro-Wilk normality test
+
+data:  bill_depths
+W = 0.9831, p-value = 0.4364
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{shapiro.test}\NormalTok{(bill\_lengths)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Shapiro-Wilk normality test
+
+data:  bill_lengths
+W = 0.99117, p-value = 0.8952
+\end{verbatim}
+
+On this basis, we see that we can use the Pearson method to calculate
+the correlation coefficient between bill depth and bill length. What is
+telling us this?
+
+\subsubsection{Calculate correlation
+coefficient}\label{calculate-correlation-coefficient}
+
+For these data, we calculate the correlation coefficient using the
+Pearson method.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Pearson}
+\FunctionTok{cor.test}\NormalTok{(bill\_depths,bill\_lengths, }\AttributeTok{method =} \StringTok{"pearson"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+    Pearson's product-moment correlation
+
+data:  bill_depths and bill_lengths
+t = 1.3714, df = 71, p-value = 0.1746
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ -0.07209557  0.37677877
+sample estimates:
+      cor 
+0.1606361 
+\end{verbatim}
+
+Which part(s) of this output tell us that:
+
+\begin{itemize}
+\tightlist
+\item
+  There is a weak positive correlation between bill length and depth
+  \emph{within the sample}?
+\item
+  There is no evidence that this correlation exists in the wider
+  population from which this data set was drawn?
+\end{itemize}
+
+How would you report this result?
+
+\chapter{Simple linear regression}\label{simple-linear-regression}
+
+\section{Introduction}\label{introduction}
+
+A class of analytical models that is often used goes under the name
+\textbf{General Linear Models}. It includes linear regression, multiple
+regression, ANOVA, ANCOVA, Pearson correlation and t-tests. We will meet
+all these next year.
+
+Despite appearances, these models all share the same method. They share
+a common framework for estimation (least squares) and a common set of
+criteria that the data must satisfy before they can be used. These
+criteria centre around the idea of normally distributed residuals. Thus,
+an important stage of any analysis that uses linear models is that
+compliance with these assumptions is checked, as part of the \emph{Plot}
+-\textgreater{} \emph{Model} -\textgreater{} \emph{Check Assumptions}
+-\textgreater{} \emph{Interpret} -\textgreater{} \emph{Plot again}
+workflow.
+
+Here, we will go through examples of simple linear regression - suitable
+for trend data where we wish to predict a continuously varying response,
+given a value of a single continuous explanatory variable.
+
+We will us R to do this and don't hide the details, but note that you
+are not required this year to memorise any of this. If the R piques your
+interest - great! - if not, ignore it, and concentrate on what we learn
+from the plots and the outputs of the analysis.
+
+\section{Example - plant growth}\label{example---plant-growth}
+
+As a first example, we ask the question: does plant growth rate depend
+on soil moisture content?
+
+We predict that more moisture will probably allow higher growth rates.
+We note that this means there should be a clear relationship between the
+variables, one that should be apparent if we plot the response
+(dependent) variable - plant growth rate - against the explanatory
+(independent) variable - soil moisture content. We also note that both
+the explanatory variable and the dependent variables are
+\emph{continuous} - they do not have categories.
+
+What we might want to do in linear regression is be able to predict the
+value of the dependent variable, knowing the value of the independent
+variable, using a linear model. Just as often, we simply want to
+determine the sensitivity of the dependent variable to changes in the
+independent variable. In practice, doing either of these things means
+drawing a `best fit' straight line through the data and determining the
+intercept and gradient of this line. It is the gradient that tells us
+the sensitivity of the dependent variable to chnges in the independent
+variable, and that is what we most often look out for in the analysis.
+
+\begin{tcolorbox}[enhanced jigsaw, rightrule=.15mm, opacityback=0, arc=.35mm, opacitybacktitle=0.6, colback=white, bottomtitle=1mm, toprule=.15mm, colbacktitle=quarto-callout-note-color!10!white, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Equation of a straight line}, colframe=quarto-callout-note-color-frame, toptitle=1mm, titlerule=0mm, bottomrule=.15mm, leftrule=.75mm, breakable, left=2mm]
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{simple-linear-regression_files/figure-pdf/unnamed-chunk-3-1.pdf}
+
+\end{tcolorbox}
+
+\subsection{The data}\label{the-data}
+
+Suppose that we have a data set to explore our question. If we read this
+data into R from a \texttt{.csv} file or an Excel \texttt{.xlsx}
+spreadsheet, this is what it might tell us:
+
+\begin{table}
+\fontsize{12.0pt}{14.0pt}\selectfont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l|rr}
+\toprule
+ & soil.moisture.content & plant.growth.rate \\ 
+\midrule\addlinespace[2.5pt]
+{1} & 0.470 & 21.3 \\ 
+{2} & 0.541 & 27.0 \\ 
+{3} & 1.698 & 39.0 \\ 
+{4} & 0.826 & 30.2 \\ 
+{5} & 0.857 & 37.1 \\ 
+{\scriptsize \cellcolor[HTML]{E4E4E4}{6..49}} & {\cellcolor[HTML]{E4E4E4}{}} & {\cellcolor[HTML]{E4E4E4}{}} \\ 
+{50} & 0.371 & 26.0 \\ 
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We see that the data set contains two columns of continuous variables,
+as expected. One, called \texttt{soil.moisure.content} has 50 rows of
+values for the soil moisture content while the other, called
+\texttt{plant.growth.rate} contains the corresponding 50 values for
+growth rate, in mm/week.
+
+\subsection{Plot the data}\label{plot-the-data-1}
+
+Let's do a scatter plot of plant growth rate on the vertical (y) axis
+against soil moisture content on the horizontal (x) axis:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{simple-linear-regression_files/figure-pdf/unnamed-chunk-6-1.pdf}
+
+From the plot, we note that:
+
+\begin{itemize}
+\tightlist
+\item
+  there is an upward trend that is plausibly linear within this range of
+  soil misture content. The more moisture there is in the soil, the
+  greater the growth rate of the plants appears to be.
+\item
+  the variance of the data, that is the range of vertical spread is
+  approximately constant for the whole range of soil moisture content.
+  This is one of the key criteria that data must satisfy if we are to
+  analyse them using a linear model such as simple linear regression.
+\item
+  we can estimate the intercept and gradient of a best fit line just by
+  looking at the plot. Roughly speaking, the moisture content varies
+  from 0 to 2, while the growth rate rises from 20 to 50, a rise of
+  about 30. Hence the gradient is about 30/2 = 15 mm/week, while the
+  intercept is somewhere between 15 mm and 20 mm / week.
+\end{itemize}
+
+It is always good practice to examine the data before you go on to do
+any statistical analysis. For all but the smallest data sets, that means
+plotting them.
+
+\subsection{Make a simple model using linear
+regression}\label{make-a-simple-model-using-linear-regression}
+
+We use the function \texttt{lm()} to do this, and we save the results in
+an object to which we give the name \texttt{model\_pgr}. This function
+needs a formula and some data as its arguments:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{model\_pgr}\OtherTok{\textless{}{-}}\FunctionTok{lm}\NormalTok{(plant.growth.rate }\SpecialCharTok{\textasciitilde{}}\NormalTok{ soil.moisture.content, }\AttributeTok{data =}\NormalTok{ plants)}
+\end{Highlighting}
+\end{Shaded}
+
+This reads: `Fit a linear model, where we hypothesize that plant growth
+rate is a function of soil moisture content, using the variables from
+the \texttt{plants} data frame.'
+
+\subsection{Check assumptions}\label{sec-check-assumptions}
+
+Before we rush into interpreting the output of the model, we need to
+check whether it was valid to use a linear model in the first place.
+Whatever the test within which we are using a linear model, we should do
+the necessary diagnostic checks at this stage.
+
+You can do this using tests designed for the purpose, but I prefer to do
+it graphically. A number of plots help us here and we will find out how
+to produce them using R next year. Here are the most useful two:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{simple-linear-regression_files/figure-pdf/unnamed-chunk-8-1.pdf}
+
+These plots are both based around the `residuals', which is the vertical
+distance between observed values and fitted values ie between each point
+and the best fit line through the points - the line which the linear
+model is finding for us, by telling us its intercept and gradient.
+
+In simple linear regression, the best fit line is the one that minimises
+that sum of the squared residuals.
+
+So what do these plots mean?
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{left}: This tells you about the structure of the model. Was it a
+  good idea to try to fit a straight line to the data? If not, for
+  example because the data did follow a linear trend, then there will be
+  humps or troughs in this plot.
+\item
+  \emph{right}: This evaluates the assumption of normality of the
+  residuals. The dots are the residuals and the dashed line is the
+  expectation under the normality assumption. This is a \emph{much}
+  better way to check normality than making a histogram of the
+  residuals, especially with small samples.
+\end{itemize}
+
+In the case of these data, we are good to go! There is no discernible
+pattern in the left-hand plot and the qq-plot on the rightis about as
+straight as you ever see with real data.
+
+\subsection{Interpretation of the model}\label{sec-interpret-anova}
+
+Now that we have established that the data meet the criteria required
+for the model to be valid, we can go ahead and inspect its output. We
+will do this using two tools that we also use for every other general
+linear model we implement (t-test, ANOVA etc). These are
+\texttt{anova()} and \texttt{summary()}
+
+Let us first use \texttt{anova()}:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{anova}\NormalTok{(model\_pgr)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+Analysis of Variance Table
+
+Response: plant.growth.rate
+                      Df Sum Sq Mean Sq F value Pr(>F)    
+soil.moisture.content  1   2521    2521     156 <2e-16 ***
+Residuals             48    775      16                   
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+\end{verbatim}
+
+The F value here is an example of a `test statistic', a number that a
+test calculates from the data, from which it is possible to further
+calulate how likely it is that you would have got the data you got if
+the null hypothesis were true. This particular test statistic is the
+ratio of the variation in the data that is explained by the explanatory
+variable to the leftover variance. The bigger it is, the better the job
+that the explanatory variable is doing at explaining the variation in
+the dependent variable. The p value, which here is effectively zero, is
+the chance you would have got an F value this big or bigger from the
+data in the sample if in fact there were no relationship between plant
+growth rate and soil moisture content. If the p value is small (and by
+that we usually mean less than 0.05) then we can reject the null
+hypothesis that there is no relationship between plant growth rate and
+soil moisture content.
+
+Hence, in this case, we emphatically reject the null: there is clear
+evidence that plant growth rate is at least in part explained by soil
+moisture content.
+
+Now we use the \texttt{summary()} function:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{summary}\NormalTok{(model\_pgr)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+
+Call:
+lm(formula = plant.growth.rate ~ soil.moisture.content, data = plants)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-8.909 -3.075  0.226  2.657  8.941 
+
+Coefficients:
+                      Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              19.35       1.28    15.1   <2e-16 ***
+soil.moisture.content    12.75       1.02    12.5   <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 4.02 on 48 degrees of freedom
+Multiple R-squared:  0.765, Adjusted R-squared:  0.76 
+F-statistic:  156 on 1 and 48 DF,  p-value: <2e-16
+\end{verbatim}
+
+This gives us estimates of the intercept (19.348) and gradient (12.750)
+of the best fit line through the data. The null hypothesis is that both
+these values are zero, and the p-value is our clue as to whether we can
+reject this null. Here, in both cases, we clearly can.
+
+We also see the \emph{Adjusted R-squared} value of 0.7599. This is the
+proportion of the variance in the dependent variable that is explained
+by the explanatory variable. Thus it can vary between 0 and 1. A large
+value like this indicates that soil moisture content is a good predictor
+of plant growth rate.
+
+\subsection{Back to the figure}\label{back-to-the-figure}
+
+Typically, a final step in our analysis involves including the model we
+have fitted into the original figure, if that is possible in a
+straightforward way. In the case of simple linear regression, it is. It
+means adding a straight line with the intercept and gradient displayed
+by the \texttt{summary()} function. We do this by adding a line
+\texttt{geom\_smooth(method\ =\ "lm")} to our plot code:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{simple-linear-regression_files/figure-pdf/unnamed-chunk-11-1.pdf}
+
+This gives both a straight line and the `standard error' of that line -
+meaning, roughly speaking, the wiggle room within which the `true' line
+, for the population as opposed to this sample drawn from it, probably
+lies.
+
+\subsection{Report the result}\label{report-the-result}
+
+We would likely want to include this plot in our report, along with a
+statement like:
+
+We find evidence for a linear increase in plant growth rate with soil
+moisture content (p\textless0.001), with an additional 12.75 mm of
+growth per unit increase in soil moisture content.
+
+\subsection{Conclusion}\label{conclusion}
+
+We have carried out a simple linear regression on continuous data. This
+is an example of a general linear model. We first plotted the data, then
+we used \texttt{lm()} to fit the model. Next we inspected the validity
+of the model using \texttt{autoplot}. We then inspected the model itself
+using first \texttt{anova()} then \texttt{summary()}. Finally we
+included the output of the model on the plot, in this case by adding to
+it a straight line with the intercept and gradient determined by the
+regression model, and reported the result in plain English.
+
+\section{Example - ocean pH}\label{example---ocean-ph}
+
+Here we use data from Figure 5.20 of AR6, WG1 from the IPCC. It shows
+ocean pH measurements from a location (137\(^{\circ}\)E, 5\(^{\circ}\)N)
+in the western Pacific between 1980 and 2020.
+
+Your task is to assess whether there is a significant linear trend in pH
+with time and if so to determiine the change in pH per year or per
+decade during the forty year period from 1980 to 2020.
+
+Here is a glimpse of the data we have:
+
+\begin{table}
+\fontsize{12.0pt}{14.0pt}\selectfont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l|rr}
+\toprule
+ & year & pH \\ 
+\midrule\addlinespace[2.5pt]
+{1} & 1984 & 8.10 \\ 
+{2} & 1985 & 8.10 \\ 
+{3} & 1986 & 8.09 \\ 
+{4} & 1987 & 8.10 \\ 
+{5} & 1987 & 8.07 \\ 
+{\scriptsize \cellcolor[HTML]{E4E4E4}{6..80}} & {\cellcolor[HTML]{E4E4E4}{}} & {\cellcolor[HTML]{E4E4E4}{}} \\ 
+{81} & 2020 & 8.02 \\ 
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\subsection{Plot data}\label{plot-data}
+
+If we plot pH gainst year we get:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{simple-linear-regression_files/figure-pdf/unnamed-chunk-14-1.pdf}
+
+\begin{itemize}
+\tightlist
+\item
+  Is there a linear trend?
+\item
+  Is the scatter in the vertical direction about the same across the
+  whole range of year?
+\end{itemize}
+
+\subsection{Fit linear model}\label{fit-linear-model}
+
+Supposing we do think there is a linear trend, we will want to determine
+the change in pH per year or per decade during the forty year period
+from 1980 to 2020.
+
+If we decide to use R to do this we would fit a linear model.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{pH\_model }\OtherTok{\textless{}{-}} \FunctionTok{lm}\NormalTok{(pH }\SpecialCharTok{\textasciitilde{}}\NormalTok{ year, }\AttributeTok{data=}\NormalTok{ pH)}
+\end{Highlighting}
+\end{Shaded}
+
+This will tell us what we want to know and do so reliably providing the
+criteria for its use are satisfied. These criteria are, principally:
+
+\begin{itemize}
+\tightlist
+\item
+  that there is a plausibly linear relationship.
+\item
+  that the variance of the response is approximately constant across the
+  range of the explanatory variable
+\item
+  That the residuals are plausibly drawn from a normal distribution.
+\end{itemize}
+
+We can see from the plot above that the first and the second criteria
+are satisfied. What about the third? This is best checked using a
+quantile-quantile plot as we did in Section~\ref{sec-check-assumptions},
+and this should be roughly linear. Let us suppose that this data also
+passed this test. This means we can now trust the output of the linear
+model created by R, to which we now turn:
+
+\subsection{Inspect model}\label{sec-inspect}
+
+We now inspect the model as we did in Section~\ref{sec-interpret-anova}.
+
+\textbf{ANOVA}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{anova}\NormalTok{(pH\_model)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+Analysis of Variance Table
+
+Response: pH
+          Df Sum Sq Mean Sq F value Pr(>F)    
+year       1 0.0169 0.01694     200 <2e-16 ***
+Residuals 79 0.0067 0.00008                   
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+\end{verbatim}
+
+Are we OK to reject the null hypothesis that pH does not change over
+this time period?
+
+\textbf{Summary}
+
+\begin{verbatim}
+
+Call:
+lm(formula = pH ~ year, data = pH)
+
+Residuals:
+      Min        1Q    Median        3Q       Max 
+-0.024709 -0.004964  0.000219  0.006039  0.016881 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 11.234405   0.224330    50.1   <2e-16 ***
+year        -0.001583   0.000112   -14.1   <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.00921 on 79 degrees of freedom
+Multiple R-squared:  0.717, Adjusted R-squared:  0.713 
+F-statistic:  200 on 1 and 79 DF,  p-value: <2e-16
+\end{verbatim}
+
+\begin{itemize}
+\tightlist
+\item
+  What is the change in ocean pH per decade over the last four decades?
+\item
+  Is this change statistically significant?
+\item
+  Does the linear model account for much of the variance in the data?
+\end{itemize}
+
+\subsection{Replot the data, model
+included}\label{replot-the-data-model-included}
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{simple-linear-regression_files/figure-pdf/unnamed-chunk-18-1.pdf}
+
+\begin{itemize}
+\tightlist
+\item
+  How would you report this result?
+\item
+  Would it be wise to assume that this linear relationship persists
+  beyond the date range of the data, in either direction (past and/or
+  future)?
+\end{itemize}
+
+\section{Example: Persistent Organic Pollutants in Dolphin
+Blubber}\label{example-persistent-organic-pollutants-in-dolphin-blubber}
+
+A chemicals plant on the east coast of the USA is suspected of leaking
+POPs into coastal waters. These might be expected to dilute with
+distance from the coast but where they are present they would be likely
+to concentrate in apex predators such as dolphins. A study by Balmer and
+co-workers (2011) measured the concentration of POPs in the blubber of
+bottlenose dophins as a function of the mean distance from the coast of
+their range of movement.
+
+\begin{table}
+\fontsize{12.0pt}{14.0pt}\selectfont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l|lrr}
+\toprule
+ & sex & distance\_km & pop\_conc \\ 
+\midrule\addlinespace[2.5pt]
+{1} & male & 6.37 & 0.843 \\ 
+{2} & male & 6.49 & 0.817 \\ 
+{3} & male & 7.56 & 0.830 \\ 
+{4} & male & 7.83 & 0.838 \\ 
+{5} & male & 8.89 & 0.820 \\ 
+{\scriptsize \cellcolor[HTML]{E4E4E4}{6..96}} & {\cellcolor[HTML]{E4E4E4}{}} & {\cellcolor[HTML]{E4E4E4}{}} & {\cellcolor[HTML]{E4E4E4}{}} \\ 
+{97} & female & 81.00 & 0.555 \\ 
+\bottomrule
+\end{tabular*}
+\end{table}
+
+When they plotted this data for each sex, they found that the POP
+concentration appeared to decline linearly with distance from the coast:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{simple-linear-regression_files/figure-pdf/unnamed-chunk-20-1.pdf}
+
+A regression analysis enables us to see more precisely what the decline
+in POP concentration is per extra km distance from the coast, and to
+predict what the POP concentration would be for any chosen distance
+within the distance range covered by the data. Here is the output of a
+regression anlysis for the females within the data collected by Balmer
+\emph{et al.}
+
+\begin{verbatim}
+
+Call:
+lm(formula = pop_conc ~ distance_km, data = pop_females)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.09155 -0.03867 -0.00445  0.02551  0.15055 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.87401    0.02337    37.4  < 2e-16 ***
+distance_km -0.00342    0.00045    -7.6  7.8e-08 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.0648 on 24 degrees of freedom
+Multiple R-squared:  0.706, Adjusted R-squared:  0.694 
+F-statistic: 57.7 on 1 and 24 DF,  p-value: 7.81e-08
+\end{verbatim}
+
+\begin{itemize}
+\tightlist
+\item
+  What is the change in POP concentration with each 1 km increase in
+  mean distance?
+\item
+  What is the predicted POP concentration next to the plant (distance =
+  0 km)?
+\item
+  What is the predicted POP concentration at a distance of 50 km?
+\item
+  What proportion of the variability in POP concentrtion with distance
+  is explained by this linear model?
+\end{itemize}
+
+\part{Additional help}
+
+\chapter{Test finder}\label{test-finder}
+
+You can either use this \href{figures/test_finder_and_help.pdf}{text
+version of a test finder}, taken from (Gilbert, McGregor, and Barnard
+2017)
+
+or use this flowchart to see which test is appropriate for your study
+design and your data:
+
+\includegraphics[width=24.04in,height=22.84in]{test_finder_files/figure-latex/mermaid-figure-1.png}
+
+Now go to whichever chapter of this book covers the test you need.
+
+\chapter{Quantile-quantile plots}\label{quantile-quantile-plots}
+
+Adapted from an exercise by Jon Yearsley (School of Biology and
+Environmental Science, UCD)
+
+\subsection{Introduction}\label{introduction-1}
+
+Quantile-Quantile plots, often known as Q-Q plots, can play a useful
+role when trying to decide whether a dataset is normally distributed,
+and if it is not, then how it differs from normality.
+
+We will investigate the types of quantile-quantile plots you get from
+different types of distributions.
+
+We will look at data distributed according to
+
+\begin{itemize}
+\tightlist
+\item
+  A normal distribution\\
+\item
+  A right-skewed distribution\\
+\item
+  A left-skewed distribution
+\item
+  An under-dispersed distribution
+\item
+  An over-dispersed distribution
+\end{itemize}
+
+\section{What is a Q-Q plot?}\label{what-is-a-q-q-plot}
+
+Quantiles partition a data set into equally sized subsets. For example,
+if we wished to partition a standard normal (mean = 0, standard
+deviation = 1) population into 4 equal subsets, the 3 quantiles (ie the
+three values of x) that would do this are -0.675, 0 and 0.675. In this
+way, 25\% of the population would have a value greater than 0.675, 25\%
+between 0 and 0.675, 25\% between -0.675 and 0 and the final 25\% would
+have a value less than -0.675. When we draw the distribution, the areas
+under the curve between neighbouring quantiles will be equal:
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{qq_plots_files/figure-pdf/unnamed-chunk-3-1.pdf}
+
+\section{Normally distributed data.}\label{normally-distributed-data.}
+
+Below we show an example of 150 observations that are randomly drawn
+from a normal distribution. The normal distribution is symmetric, so it
+has no skew in either direction and its mean is equal to its median.
+
+On a Q-Q plot, data that are approximately normally distributed data lie
+roughly on a straight line, perhaps looking a bit ragged at each end.
+The box plot is symmetric with few or no outliers.
+
+\begin{center}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{qq_plots_files/figure-pdf/normal-1.pdf}
+\end{center}
+
+\section{Right-skewed data.}\label{right-skewed-data.}
+
+Right skewed distributions are non-symmetric and have a long tail
+heading towards extreme values on the right-hand side of the
+distribution. The mean is more positive than the median.
+
+In the example we show an exponential distribution.
+
+In the Q-Q plot, such distributions give a distinctive convex curvature.
+The box-plot may show outliers out towards large values.
+
+\begin{center}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{qq_plots_files/figure-pdf/right-skew-1.pdf}
+\end{center}
+
+\section{Left-skewed data.}\label{left-skewed-data.}
+
+Left skewed distributions are non-symmetric and have a long tail heading
+towards extreme values on the left-hand side of the distribution. The
+mean is more negative than the median. The box plot may show outliers
+down towards small values.
+
+In the example we show a negative exponential distribution.
+
+In the Q-Q plot, such distributions give a distinctive concave
+curvature.
+
+\begin{center}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{qq_plots_files/figure-pdf/left-skew-1.pdf}
+\end{center}
+
+\section{Under-dispersed data}\label{under-dispersed-data}
+
+Under-dispersed data are data whose distribution is more concentrated
+around a central value than is the case for normally distributed data.
+There are fewer outliers and the tails of the distribution are lighter.
+As an example here we show 150 points drawn from a uniform distribution.
+
+Note the distinctive curvature of the Q-Q plot. The `box' of the boxplot
+is bigger than for a normal distribution, since the interquartile range
+covers a larger range of values.
+
+\begin{center}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{qq_plots_files/figure-pdf/under dispersed-1.pdf}
+\end{center}
+
+\section{Over-dispersed data}\label{over-dispersed-data}
+
+Over-dispersed data are data whose distribution is more widely spread
+around a central value than is the case for normally distributed data.
+There are more outliers and the tails of the distribution are fatter. As
+an example here we show 150 points drawn from a laplace distribution.
+
+Note the distinctive curvature of the Q-Q plot - like the previous one
+but curving the other way. The `box' of the boxplot is smaller than for
+a normal distribution, since the interquartile range covers a smaller
+range of values.
+
+\begin{center}
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{qq_plots_files/figure-pdf/over-dispersed-1.pdf}
+\end{center}
+
+\section{Caution}\label{caution}
+
+With \emph{small} data sets, the scatter in the data can make it
+difficult to tell from the histogram (especially) or even the Q-Q plot
+whether the dataset is plausibly drawn from a normally distributed
+population. In that case you might choose to combine use of the plots
+with a normality test, such as Kolmogorov-Smirnov or Shapiro-Wilk. The
+null hypothesis of these is that the data ARE drawn from normally
+distributed populations, so the smaller the p-value when they are
+applied to a dataset, the less likely it is that this is true.
+
+With \emph{large} data sets,the Kolmogorov-Smirnov and Shapiro-Wilk
+tests become very sensitive to even small deviations from normality and
+might give a p-value that would lead you to suppose that a dataset was
+not drawn from a normally distributed population. Since no data set is
+ever truly normal, even when we consider the whole population, all we
+really need to know is whether the data are close enough to normal that
+the various tests (eg \emph{t}-test, ANOVA, correlation, least square
+regression) that require it are going to work well enough. For these
+large data sets, histograms and Q-Q plots can be very useful indicators
+of approximate normality.
+
+\section{Who cares about normality anyway? The central limit
+theorem.}\label{who-cares-about-normality-anyway-the-central-limit-theorem.}
+
+Lastly, for large enough data sets, we don't actually need the data to
+be normally distributed for the tests that require normality to work!
+This is because what they require is not that the dataset itself be
+normal, but that the distribution of the means of many such data sets,
+the so-called sampling distribution, be normal. A very important
+mathematical result known as the \textbf{Central Limit Theorem}
+guarantees that this will be the case \emph{whatever} the distribution
+of each of the data sets, as long as these datasets are large enough!
+
+How large is large enough? There's the rub! A common rule of thumb is
+that if the dataset has size \emph{N}\textgreater30 or so, then it is
+safe to use tests that require normality. Indeed, one does find that
+sampling distributions for data drawn from uniform or mildly skewed
+distributions such as the exponential distribution are roughly normal
+when \emph{N} exceeds 30 or so, but for more skewed datasets, a larger
+dataset can be needed - it depends on how far from normality the
+distribution is. The further from normal it is the larger the dataset
+needs to be before the Central Limit Theorem applies to a good
+approximation. For a highly skewed dataset, for example one distributed
+according to something like a log-normal distribution, it can require
+\emph{N}\textgreater200 or so, or even more before it is OK to use
+\emph{t}-tests and the like.
+
+\chapter{Error bars}\label{error-bars}
+
+\section{What are error bars for?}\label{what-are-error-bars-for}
+
+Error bars perform two main functions. One of these is a descriptive
+function, to give readers an idea of the spread of values within a data
+set, and thus of the spread within the population from which the data
+have been drawn. The other is inferential, to enable readers to make
+inferences from a data set, for example to enable them to determine
+whether two data sets are plausibly drawn from the same population.
+These two functions are quite different.
+
+\section{Descriptive error bars}\label{descriptive-error-bars}
+
+We could indicate the spread of values of a data set using the
+\emph{range} or the \emph{standard deviation}. Range error bars go from
+the highest to the lowest value in the data set, while standard
+deviation \(SD\) is calculated using the formula
+
+\[
+SD=\sqrt{\frac{\sum_{i=1}^n\left(y_i-\bar{y}\right)^2}{n-1}}
+\] where the sum \(\sum\) is of the squared differences between the
+sample values \(y_i\) and the sample mean \(\bar{y}\), over all \(n\)
+data points in the sample. \(SD\) can be thought of, roughly speaking,
+as the average deviation of data points in a sample from the mean of the
+sample.
+
+For a sample of data points that are approximately normally distributed
+around their mean, about two thirds of the data set will lie within one
+standard deviation either side of the mean while about 95\% of the data
+set will lie within about two standard deviations of the mean. Thus,
+only about 5\% of all such data are more than two SDs away from the
+mean, so if a new data point \emph{is} more than 2 SD from the mean, you
+can regard it as unusual.
+
+The standard deviation of a sample will in general be approximately
+equal to the population standard deviation \(\sigma\) and so can be used
+as an estimate for it. It gives an idea of the spread of values within
+the population, and also of the likely spread of values in any other
+sample taken from that population. If we take sample after sample from
+the population we would get a different sample standard deviation every
+time but there would be no systematic reduction in standard deviation
+for larger sample sizes. Instead, these values would dot around the true
+value for the population, but with less and less fluctuation for larger
+sample sizes: the larger the sample size, the closer the sample standard
+deviation is likely to be to the population standard deviation.
+
+However, the SD of the experimental results will approximate to
+\(\sigma\), whether \emph{n} is large or small. Like M, SD does not
+change systematically as \emph{n} changes, and we can use SD as our best
+estimate of the unknown \(\sigma\), whatever the value of \emph{n}.
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{error_bars_files/figure-pdf/fig-descriptive-error-bars-1.pdf}
+
+}
+
+\caption{\label{fig-descriptive-error-bars}Means with error bars for
+three cases of sample size: \emph{n} = 3, \emph{n} = 10, and \emph{n} =
+30. The small black dots are data points and the large black dots
+represent the sample means. The red bars against each sample show range,
+while the blue bars show standard deviation (SD).}
+
+\end{figure}%
+
+Figure~\ref{fig-descriptive-error-bars} above shows means with error
+bars for three cases of sample size: \emph{n} = 3, \emph{n} = 10, and
+\emph{n} = 30. The small black dots are data points and the large black
+dots represent the sample means. The red bars against each sample show
+range, while the blue bars show standard deviation (SD). The mean
+\(\bar{y}\) and SD have been made to be the same for every case here,
+but notice how much the range increases with \(n\). This happens because
+larger samples are more likely to capture extreme values within a
+population than small samples. Note also that although the range error
+bars encompass all of the experimental results, they do not necessarily
+cover all the results that could possibly occur. The population may
+include larger or smaller individuals than those included in the sample.
+
+SD error bars include about two thirds of the sample, and 2 x SD error
+bars would encompass roughly 95\% of the sample.
+
+\section{Inferential Error Bars}\label{inferential-error-bars}
+
+\subsection{The standard error}\label{the-standard-error}
+
+Often in biology and ecology one wants to know if two or more samples of
+data provide convincing evidence that the populations from which they
+have been drawn are different. One wants to \emph{infer} from what we
+know to be the case for the samples, (that they have this or that sample
+means and standard deviations), to a statement about their respective
+populations. To indicate this in a figure, we can use either of two
+other types of error bar: the \emph{standard error of the mean} or the
+\emph{confidence interval}.
+
+If we know these then we know, roughly speaking, the range of values
+within which the means of the whole populations from which we drew our
+samples might plausibly lie, and thus whether we can reasonably reject
+the claim that there is no difference between these, so that the samples
+must have effectively been drawn from the same population.
+
+Supposing, in a hypothetical world, you could take sample after sample
+from a population, each sample presumed to be independent of all the
+others, and all of size \emph{n} replicates. Each would most likely have
+a different mean from all the others, but the collection of sample means
+would be normally distributed around the true population mean. The
+`standard error of the mean' is the standard deviation of \emph{this}
+distribution, which is often referred to as the \textbf{sampling
+distribution}. This is the `typical' or roughly speaking the average
+deviation between a randomly chosen sample mean and the true, population
+mean. It is given by
+
+\[SE = \frac{SD}{\sqrt{n}} \]
+
+where SD is the standard deviation of an individual sample and \emph{n}
+is the sample size. Thus, unlike the standard deviation of a sample, the
+standard error of the mean of the samples \emph{does} systematically get
+smaller as the sample size \emph{n} increases. This is another way of
+saying that, the larger a sample is, the closer its mean is likely to be
+to the population mean. Another thing to notice is that the SE is
+proportional to the SD, which is to say that sample means are more
+likely to be a close approximation to the population mean if the spread
+of values within the population, and thus the sample, is small. Smaller
+SD means smaller SE. Who knew?
+
+\subsection{The confidence interval}\label{the-confidence-interval}
+
+The confidence interval is an inferential tool, like the standard error
+and unlike the standard deviation. That means, we repeat, that it does
+not so much indicate the spread of values in a sample or estimate the
+spread of values in a population - that is what the standard deviation
+does. Instead, like the standard error, it indicates the range of values
+within which the true mean of a population might plausibly lie.
+
+What do we mean by plausibly? Well, we could mean, say, that we are
+confident that the true mean would be in the interval 95\% of the time
+if we calculated it again and again, as in
+Figure~\ref{fig-confidence-interval}.
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{error_bars_files/figure-pdf/fig-confidence-interval-1.pdf}
+
+}
+
+\caption{\label{fig-confidence-interval}Means and 95\% CIs for 20
+independent sets of results, each of size \emph{n} = 10, from a
+population with mean μ = 40 (marked by the dotted line). In the long run
+we expect 95\% of such CIs to capture μ; here about 19 do so (large
+black dots) and 1 or 2 do not (red dot(s)). Successive CIs vary
+considerably, not only in position relative to μ, but also in length.
+The variation from CI to CI would be less for larger sets of results,
+for example n = 30 or more, but variation in position and in CI length
+would be even greater for smaller samples, for example n = 3.}
+
+\end{figure}%
+
+Confidence intervals around an estimated value tell us several things:
+
+\begin{itemize}
+\tightlist
+\item
+  They tell us the estimated value - this is usually, but not always in
+  the centre of the interval.
+\item
+  They tell us how precise the estimate is - we get this from the width
+  of the interval, from the lower bound to the upper bound.
+\item
+  They tell us whether our estimates are significantly different from
+  zero, or any other threshold of interest. Any value within the
+  interval is a plausible value for whatever we are estimating so if the
+  interval encompasses zero then whatever we are estimating could be
+  zero. Put another way, the confidence interval tells us whether our
+  data provide evidence to reject the null hypothesis that our estimate
+  is zero. If zero is in the confidence interval then they don't provide
+  this evidence but if it is outside the interval, then they do.
+\end{itemize}
+
+\subsection{How to interpret figures}\label{how-to-interpret-figures}
+
+\begin{table}
+\fontsize{12.0pt}{14.0pt}\selectfont
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr}
+\toprule
+ID & Estimate & p-value & LB & UB \\ 
+\midrule\addlinespace[2.5pt]
+B-A & 0.143 & 0.8350 & -1.242 & 1.53 \\ 
+C-B & 1.645 & 0.0138 & 0.356 & 2.93 \\ 
+C-A & 1.788 & 0.0152 & 0.365 & 3.21 \\ 
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{error_bars_files/figure-pdf/unnamed-chunk-7-1.pdf}
+
+Note that where the confdence intervals straddle zero, meaning that zero
+i a plausible value for the respective difference, the corresponding
+p-value is greater than 0.05
+
+\part{References}
+
+\chapter*{References}\label{references-1}
 \addcontentsline{toc}{chapter}{References}
 
 \markboth{References}{References}
 
 \phantomsection\label{refs}
-\begin{CSLReferences}{0}{1}
+\begin{CSLReferences}{1}{0}
+\bibitem[\citeproctext]{ref-balmer2011}
+Balmer, Brian C., Lori H. Schwacke, Randall S. Wells, R. Clay George,
+Jennifer Hoguet, John R. Kucklick, Suzanne M. Lane, et al. 2011.
+{``Relationship Between Persistent Organic Pollutants (POPs) and Ranging
+Patterns in Common Bottlenose Dolphins (Tursiops Truncatus) from Coastal
+Georgia, USA.''} \emph{Science of The Total Environment} 409 (11):
+2094--2101. \url{https://doi.org/10.1016/j.scitotenv.2011.01.052}.
+
+\bibitem[\citeproctext]{ref-gilbert2017}
+Gilbert, Francis, Peter McGregor, and Chris Barnard. 2017. \emph{Asking
+Questions in Biology; a Guide to Hypothesis Testing, Experimental Design
+and Presentation in Practical Work and Research Projects}. 5th ed.
+Benjamin Cummings.
+
 \end{CSLReferences}
 
 

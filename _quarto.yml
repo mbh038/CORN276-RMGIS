@@ -22,6 +22,7 @@ book:
       chapters:
       - test_finder.qmd
       - qq_plots.qmd
+      - error_bars.qmd
     - part: "References"
       chapters:
       - references.qmd

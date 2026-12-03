@@ -1,0 +1,126 @@
+---
+title: "Normal Distribution"
+editor: visual
+---
+
+```{r}
+#| include: false
+source(here::here("_common.R"))
+```
+
+```{r}
+filepath <- here("data", "shore_crabs_simulated.csv")
+crabs <- read_csv(filepath)
+glimpse(crabs)
+```
+
+## Generate a sample
+```{r}
+set.seed(52)
+n <- 1000
+target_mean <- 8.3
+target_sd   <- 1
+
+x <- rnorm(n)
+x <- (x - mean(x)) / sd(x)         # now exactly mean 0, sd 1
+x <- x * target_sd + target_mean   # now exactly the target values
+
+mean(x)  # 50
+sd(x)    # 5
+```
+
+```{r}
+crabs <- data.frame(carapace_width_mm = x)
+```
+
+```{r}
+c(mean(crabs$carapace_width_mm), sd(crabs$carapace_width_mm))
+```
+
+```{r}
+
+crabs |>
+  ggplot(aes(x = carapace_width_mm)) +
+  geom_histogram(binwidth = 0.5, breaks = seq(5, 12, by = 0.5), fill = "steelblue") + 
+  
+  stat_bin(
+    binwidth = 0.5, boundary = 5, closed = "left",
+    geom = "text",
+    aes(label = after_stat(count)),
+    vjust = -0.5,
+    size = 3) +
+
+  labs(x = "Carapace width (mm)",
+       y = "Frequency") +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.1))) +
+  scale_x_continuous(breaks = seq(5,12,1)) +
+  theme_cowplot()
+```
+
+## Histogram with two colours separated by threshold
+```{r}
+threshold1 <- 7
+threshold2 <- 9
+```
+
+
+```{r} 
+  ggplot(crabs, aes(carapace_width_mm)) +
+  geom_histogram(aes(fill = after_stat(x > threshold1 & x < threshold2), alpha = 0.4),
+    binwidth = 0.5,
+    boundary = threshold,
+    breaks = seq(5, 12, by = 0.5)# makes a bin edge fall exactly on the threshold
+  ) +
+  scale_fill_manual(
+    values = c("FALSE" = "steelblue", "TRUE" = "firebrick2"),
+    labels = c("FALSE" = "Above", "TRUE" = "Below"),
+    name = NULL
+  ) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.1))) +
+  scale_x_continuous(breaks = seq(5,12,1)) +
+  labs(x = "Carapace width (mm)",
+       y = "Frequency") +
+  theme_cowplot() +
+  theme(legend.position = "none")
+```
+
+```{r}
+library(ggplot2)
+
+set.seed(1)
+df <- data.frame(x = rnorm(1000))
+
+threshold <- -1
+
+ggplot(df, aes(x)) +
+  geom_histogram(
+    aes(fill = after_stat(x < threshold)),
+    binwidth = 0.25,
+    boundary = threshold   # makes a bin edge fall exactly on the threshold
+  ) +
+  scale_fill_manual(
+    values = c("FALSE" = "grey70", "TRUE" = "steelblue"),
+    labels = c("FALSE" = "Above", "TRUE" = "Below"),
+    name = NULL
+  ) +
+  theme_minimal()
+```
+
+
+```{r}
+
+x <- seq(4, 12, length.out = 500)
+df <- data.frame(x = x, y = dnorm(x, mean = 8, sd = 1))
+
+
+ggplot(df, aes(x, y)) +
+  xlim(4, 12) +
+  geom_function(fun = dnorm, args = list(mean = 8, sd = 1), n= 500) +
+ geom_area(data = subset(df, x > threshold1 & x < threshold2), fill = "firebrick2", alpha = 0.4) +
+  labs(x = "Carapace width (mm)", y = "Density") +
+  scale_x_continuous(breaks = seq(5,12,1)) +
+  theme_cowplot()
+```
+
+
+

@@ -120,13 +120,13 @@ So what do these plots mean?
 
 In the case of these data, we are good to go! There is no discernible pattern in the left-hand plot and the qq-plot on the rightis about as straight as you ever see with real data.
 
-### Interpretation of the model
+### Interpretation of the model {#sec-interpret-anova}
 
 Now that we have established that the data meet the criteria required for the model to be valid, we can go ahead and inspect its output. We will do this using two tools that we also use for every other general linear model we implement (t-test, ANOVA etc). These are `anova()` and `summary()`
 
 Let us first use `anova()`:
 
-```{r}
+```{r, echo= TRUE}
 anova(model_pgr)
 ```
 
@@ -136,7 +136,7 @@ Hence, in this case, we emphatically reject the null: there is clear evidence th
 
 Now we use the `summary()` function:
 
-```{r}
+```{r, echo = TRUE}
 summary(model_pgr)
 ```
 
@@ -229,6 +229,8 @@ This will tell us what we want to know and do so reliably providing the criteria
 We can see from the plot above that the first and the second criteria are satisfied. What about the third? This is best checked using a quantile-quantile plot as we did in @sec-check-assumptions, and this should be roughly linear. Let us suppose that this data also passed this test. This means we can now trust the output of the linear model created by R, to which we now turn:
 
 ### Inspect model {#sec-inspect}
+
+We now inspect the model as we did in @sec-interpret-anova.
 
 **ANOVA**
 
