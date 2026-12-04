@@ -37,7 +37,7 @@ For a sample of data points that are approximately normally distributed around t
 
 The standard deviation of a sample will in general be approximately equal to the population standard deviation $\sigma$ and so can be used as an estimate for it. It gives an idea of the spread of values within the population, and also of the likely spread of values in any other sample taken from that population. If we take sample after sample from the population we would get a different sample standard deviation every time but there would be no systematic reduction in standard deviation for larger sample sizes. Instead, these values would dot around the true value for the population, but with less and less fluctuation for larger sample sizes: the larger the sample size, the closer the sample standard deviation is likely to be to the population standard deviation.
 
-However, the SD of the experimental results will approximate to $\sigma$, whether *n* is large or small. Like M, SD does not change systematically as *n* changes, and we can use SD as our best estimate of the unknown $\sigma$, whatever the value of *n*.
+However, the SD of the experimental results will approximate to $\sigma$, whether *n* is large or small. Unlike the range, SD does not change systematically as *n* changes, and we can use SD as our best estimate of the unknown $\sigma$, whatever the value of *n*.
 
 ```{r}
 set.seed=5678
@@ -58,8 +58,9 @@ df_summary <- df |>
 
 
 ```{r}
-#| label: fig-descriptive-error-bars
+#| label: fig-descriptive-error-bars2
 #| fig-cap: "Means with error bars for three cases of sample size: *n* = 3, *n* = 10, and *n* = 30. The small black dots are data points and the large black dots represent the sample means. The red bars against each sample show range, while the blue bars show standard deviation (SD)."
+
 df_summary |>
   ggplot(aes(x = s,y = mean.s)) +
   geom_point(data=df, aes(x=s,y=values),position=position_nudge(-0.3),alpha=0.5) + # plot the whole data sets
@@ -81,7 +82,7 @@ df_summary |>
   theme(axis.text.y = element_markdown())
 ```
 
-@fig-descriptive-error-bars above shows means with error bars for three cases of sample size: *n* = 3, *n* = 10, and *n* = 30. The small black dots are data points and the large black dots represent the sample means. The red bars against each sample show range, while the blue bars show standard deviation (SD). The mean $\bar{y}$ and SD have been made to be the same for every case here, but notice how much the range increases with $n$. This happens because larger samples are more likely to capture extreme values within a population than small samples. Note also that although the range error bars encompass all of the experimental results, they do not necessarily cover all the results that could possibly occur. The population may include larger or smaller individuals than those included in the sample. 
+@fig-descriptive-error-bars2 above shows means with error bars for three cases of sample size: *n* = 3, *n* = 10, and *n* = 30. The small black dots are data points and the large black dots represent the sample means. The red bars against each sample show range, while the blue bars show standard deviation (SD). The mean $\bar{y}$ and SD have been made to be the same for every case here, but notice how much the range increases with $n$. This happens because larger samples are more likely to capture extreme values within a population than small samples. Note also that although the range error bars encompass all of the experimental results, they do not necessarily cover all the results that could possibly occur. The population may include larger or smaller individuals than those included in the sample. 
 
 SD error bars include about two thirds of the sample, and 2 x SD error bars would encompass roughly 95% of the sample.
  
@@ -104,12 +105,12 @@ where SD is the standard deviation of an individual sample and *n* is the sample
 
 The confidence interval is an inferential tool, like the standard error and unlike the standard deviation. That means, we repeat, that it does not so much indicate the spread of values in a sample or estimate the spread of values in a population - that is what the standard deviation does. Instead, like the standard error, it indicates the range of values within which the true mean of a population might plausibly lie. 
 
-What do we mean by plausibly? Well, we could mean, say, that we are confident that the true mean would be in the interval 95% of the time if we calculated it again and again, as in @fig-confidence-interval. 
+What do we mean by plausibly? Well,acommonly used meaning of this is that we are confident that the true mean would be in the interval 95% of the time if we calculated it again and again, as in @fig-confidence-interval2
 
 
 ```{r}
-#| label: fig-confidence-interval
-#| fig-cap: "Means and 95% CIs for 20 independent sets of results, each of size *n* = 10, from a population with mean μ = 40 (marked by the dotted line). In the long run we expect 95% of such CIs to capture μ; here about 19 do so (large black dots) and 1 or 2 do not (red dot(s)). Successive CIs vary considerably, not only in position relative to μ, but also in length. The variation from CI to CI would be less for larger sets of results, for example n = 30 or more, but variation in position and in CI length would be even greater for smaller samples, for example n = 3."
+#| label: fig-confidence-interval2
+#| fig-cap: Means and 95% CIs for many independent sets of results, each of size *n* = 10, from a population with mean μ = 40 (marked by the dotted line). In the long run we expect about 95% of such CIs to capture μ; here that is roughly the proportion that does so (large black dots), while 5% or so (red dot(s) do not.  Successive CIs vary considerably, not only in position relative to μ, but also in length. The variation from CI to CI would be less for larger sets of results, for example n = 30 or more, but variation in position and in CI length would be even greater for smaller samples, for example n = 3.
 
 # set.seed(876543212)
 alpha<-0.05
@@ -117,7 +118,7 @@ alpha<-0.05
 mean.pop <- 40
 sd.pop <- 12
 n <- 10
-trials <- 20
+trials <- 100
 
 # uncomment to generate new data
 ys <- matrix(rnorm(n*trials,mean=mean.pop,sd=sd.pop),ncol=trials)
@@ -163,11 +164,15 @@ Confidence intervals around an estimated value tell us several things:
 
 ### How to interpret figures
 
+When a confidence interval is included in a figure, look at the range of values it includes, and also at what it does not include.
+
+@fig-confint-interp below shows the reuslts of carrying out two-sample t-tests, to see if there is a difference between populations A, B and C, based on samples of size n=20 drawn from each.
+
 ```{r}
 N <- 20
 as <- rnorm(N, mean = 0.0, sd = 2)
-bs <- rnorm(N, mean = 0.5, sd = 2)
-cs <- rnorm(N, mean = 1.0, sd = 2)
+bs <- rnorm(N, mean = 0.6, sd = 2)
+cs <- rnorm(N, mean = 1.2, sd = 2)
 
 t_ba <- t.test(bs,as)
 t_cb <- t.test(cs,bs)
@@ -197,9 +202,12 @@ t_results |>
 
 
 ```{r}
+#| label: fig-confint-interp
+#| fig-cap: " Three sets of 20 numbers were drawn from populations A, B and C and compared using a 2 sample t-test. The null hypothesis that there is no difference between the means of these populations. We show here the estimated value of the difference between the means, and the 95% confidence intervals for ach of those estimates. Note that where the p-value for the test is less than 0.05, the confidence interval does not encompass zero, but where the p-value *is not* less than 0.05, the interval *does* encompass zero, meaning that zero is a plausible value for the difference between the population means.
+#|  "
 # ggplot(data = raw, aes(x = ID, y = ys)) +
 ggplot(data = t_results, aes(x= ID, y = estimate, colour = ID)) +
-  geom_jitter(data = raw, aes(x = ID, y = ys), colour = "#9ebcda", fill = "#9ebcda", width = 0.1, alpha = 0.5) +
+  # geom_jitter(data = raw, aes(x = ID, y = ys), colour = "#9ebcda", fill = "#9ebcda", width = 0.1, alpha = 0.5) +
 
 geom_point(data = t_results, size = 3, colour = "grey40") +
 geom_errorbar(aes(ymin = LB, ymax = UB), width = 0.1, colour = "gray50") +
@@ -207,11 +215,14 @@ geom_errorbar(aes(ymin = LB, ymax = UB), width = 0.1, colour = "gray50") +
 # scale_y_continuous(limits = c(-3, 4), expand = c(0, 0)) +
 geom_segment(aes(x = 0, y = 0, xend = 3.5, yend = 0), linewidth = 0.5, colour = "gray40") +
 coord_flip() +
+labs(x = "",
+     y = "Change in score") +
 theme_cowplot() +
   theme(axis.line.y=element_blank()) +
+  theme(axis.ticks.y=element_blank()) +
   theme(legend.position = "none")
 
 ```
 
-Note that where the confdence intervals straddle zero, meaning that zero i a plausible value for the respective difference, the corresponding p-value is greater than 0.05
+Note that where the confdence intervals straddle zero, meaning that zero is a plausible value for the respective difference, the corresponding p-value is greater than 0.05. The p-value just tells you whether the difference between sample means is significant. The confidence interval does that too, but also shows the magnitidue of the difference and how precisely it can be estimated.
 

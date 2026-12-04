@@ -289,22 +289,22 @@ SD=\sqrt{\frac{\sum_{i=1}^n\left(y_i-\bar{y}\right)^2}{n-1}}
 \]</span> where the sum <span class="math inline">\(\sum\)</span> is of the squared differences between the sample values <span class="math inline">\(y_i\)</span> and the sample mean <span class="math inline">\(\bar{y}\)</span>, over all <span class="math inline">\(n\)</span> data points in the sample. <span class="math inline">\(SD\)</span> can be thought of, roughly speaking, as the average deviation of data points in a sample from the mean of the sample.</p>
 <p>For a sample of data points that are approximately normally distributed around their mean, about two thirds of the data set will lie within one standard deviation either side of the mean while about 95% of the data set will lie within about two standard deviations of the mean. Thus, only about 5% of all such data are more than two SDs away from the mean, so if a new data point <em>is</em> more than 2 SD from the mean, you can regard it as unusual.</p>
 <p>The standard deviation of a sample will in general be approximately equal to the population standard deviation <span class="math inline">\(\sigma\)</span> and so can be used as an estimate for it. It gives an idea of the spread of values within the population, and also of the likely spread of values in any other sample taken from that population. If we take sample after sample from the population we would get a different sample standard deviation every time but there would be no systematic reduction in standard deviation for larger sample sizes. Instead, these values would dot around the true value for the population, but with less and less fluctuation for larger sample sizes: the larger the sample size, the closer the sample standard deviation is likely to be to the population standard deviation.</p>
-<p>However, the SD of the experimental results will approximate to <span class="math inline">\(\sigma\)</span>, whether <em>n</em> is large or small. Like M, SD does not change systematically as <em>n</em> changes, and we can use SD as our best estimate of the unknown <span class="math inline">\(\sigma\)</span>, whatever the value of <em>n</em>.</p>
+<p>However, the SD of the experimental results will approximate to <span class="math inline">\(\sigma\)</span>, whether <em>n</em> is large or small. Unlike the range, SD does not change systematically as <em>n</em> changes, and we can use SD as our best estimate of the unknown <span class="math inline">\(\sigma\)</span>, whatever the value of <em>n</em>.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-descriptive-error-bars" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-descriptive-error-bars2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-descriptive-error-bars-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="error_bars_files/figure-html/fig-descriptive-error-bars-1.png" class="img-fluid figure-img" style="width:90.0%">
+<div aria-describedby="fig-descriptive-error-bars2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="error_bars_files/figure-html/fig-descriptive-error-bars2-1.png" class="img-fluid figure-img" style="width:90.0%">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-descriptive-error-bars-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-descriptive-error-bars2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;9.1: Means with error bars for three cases of sample size: <em>n</em> = 3, <em>n</em> = 10, and <em>n</em> = 30. The small black dots are data points and the large black dots represent the sample means. The red bars against each sample show range, while the blue bars show standard deviation (SD).
 </figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p><a href="#fig-descriptive-error-bars" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-descriptive-error-bars</span></a> above shows means with error bars for three cases of sample size: <em>n</em> = 3, <em>n</em> = 10, and <em>n</em> = 30. The small black dots are data points and the large black dots represent the sample means. The red bars against each sample show range, while the blue bars show standard deviation (SD). The mean <span class="math inline">\(\bar{y}\)</span> and SD have been made to be the same for every case here, but notice how much the range increases with <span class="math inline">\(n\)</span>. This happens because larger samples are more likely to capture extreme values within a population than small samples. Note also that although the range error bars encompass all of the experimental results, they do not necessarily cover all the results that could possibly occur. The population may include larger or smaller individuals than those included in the sample.</p>
+<p><a href="#fig-descriptive-error-bars2" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-descriptive-error-bars2</span></a> above shows means with error bars for three cases of sample size: <em>n</em> = 3, <em>n</em> = 10, and <em>n</em> = 30. The small black dots are data points and the large black dots represent the sample means. The red bars against each sample show range, while the blue bars show standard deviation (SD). The mean <span class="math inline">\(\bar{y}\)</span> and SD have been made to be the same for every case here, but notice how much the range increases with <span class="math inline">\(n\)</span>. This happens because larger samples are more likely to capture extreme values within a population than small samples. Note also that although the range error bars encompass all of the experimental results, they do not necessarily cover all the results that could possibly occur. The population may include larger or smaller individuals than those included in the sample.</p>
 <p>SD error bars include about two thirds of the sample, and 2 x SD error bars would encompass roughly 95% of the sample.</p>
 </section>
 <section id="inferential-error-bars" class="level2" data-number="9.3">
@@ -320,16 +320,16 @@ Figure&nbsp;9.1: Means with error bars for three cases of sample size: <em>n</em
 <section id="the-confidence-interval" class="level3" data-number="9.3.2">
 <h3 data-number="9.3.2" class="anchored" data-anchor-id="the-confidence-interval"><span class="header-section-number">9.3.2</span> The confidence interval</h3>
 <p>The confidence interval is an inferential tool, like the standard error and unlike the standard deviation. That means, we repeat, that it does not so much indicate the spread of values in a sample or estimate the spread of values in a population - that is what the standard deviation does. Instead, like the standard error, it indicates the range of values within which the true mean of a population might plausibly lie.</p>
-<p>What do we mean by plausibly? Well, we could mean, say, that we are confident that the true mean would be in the interval 95% of the time if we calculated it again and again, as in <a href="#fig-confidence-interval" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-confidence-interval</span></a>.</p>
+<p>What do we mean by plausibly? Well,acommonly used meaning of this is that we are confident that the true mean would be in the interval 95% of the time if we calculated it again and again, as in <a href="#fig-confidence-interval2" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-confidence-interval2</span></a></p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-confidence-interval" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-confidence-interval2" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-confidence-interval-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="error_bars_files/figure-html/fig-confidence-interval-1.png" class="img-fluid figure-img" style="width:90.0%">
+<div aria-describedby="fig-confidence-interval2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="error_bars_files/figure-html/fig-confidence-interval2-1.png" class="img-fluid figure-img" style="width:90.0%">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-confidence-interval-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of size <em>n</em> = 10, from a population with mean μ = 40 (marked by the dotted line). In the long run we expect 95% of such CIs to capture μ; here about 19 do so (large black dots) and 1 or 2 do not (red dot(s)). Successive CIs vary considerably, not only in position relative to μ, but also in length. The variation from CI to CI would be less for larger sets of results, for example n = 30 or more, but variation in position and in CI length would be even greater for smaller samples, for example n = 3.
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-confidence-interval2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;9.2: Means and 95% CIs for many independent sets of results, each of size <em>n</em> = 10, from a population with mean μ = 40 (marked by the dotted line). In the long run we expect about 95% of such CIs to capture μ; here that is roughly the proportion that does so (large black dots), while 5% or so (red dot(s) do not. Successive CIs vary considerably, not only in position relative to μ, but also in length. The variation from CI to CI would be less for larger sets of results, for example n = 30 or more, but variation in position and in CI length would be even greater for smaller samples, for example n = 3.
 </figcaption>
 </figure>
 </div>
@@ -344,25 +344,27 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
 </section>
 <section id="how-to-interpret-figures" class="level3" data-number="9.3.3">
 <h3 data-number="9.3.3" class="anchored" data-anchor-id="how-to-interpret-figures"><span class="header-section-number">9.3.3</span> How to interpret figures</h3>
+<p>When a confidence interval is included in a figure, look at the range of values it includes, and also at what it does not include.</p>
+<p><a href="#fig-confint-interp" class="quarto-xref">Figure&nbsp;<span class="quarto-unresolved-ref">fig-confint-interp</span></a> below shows the reuslts of carrying out two-sample t-tests, to see if there is a difference between populations A, B and C, based on samples of size n=20 drawn from each.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="gyknwzewsa" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#gyknwzewsa table {
+<div id="lbwpqluhcr" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#lbwpqluhcr table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#gyknwzewsa thead, #gyknwzewsa tbody, #gyknwzewsa tfoot, #gyknwzewsa tr, #gyknwzewsa td, #gyknwzewsa th {
+#lbwpqluhcr thead, #lbwpqluhcr tbody, #lbwpqluhcr tfoot, #lbwpqluhcr tr, #lbwpqluhcr td, #lbwpqluhcr th {
   border-style: none;
 }
 
-#gyknwzewsa p {
+#lbwpqluhcr p {
   margin: 0;
   padding: 0;
 }
 
-#gyknwzewsa .gt_table {
+#lbwpqluhcr .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -388,12 +390,12 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-left-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_caption {
+#lbwpqluhcr .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#gyknwzewsa .gt_title {
+#lbwpqluhcr .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -405,7 +407,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-bottom-width: 0;
 }
 
-#gyknwzewsa .gt_subtitle {
+#lbwpqluhcr .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -417,7 +419,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-top-width: 0;
 }
 
-#gyknwzewsa .gt_heading {
+#lbwpqluhcr .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -429,13 +431,13 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-right-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_bottom_border {
+#lbwpqluhcr .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_col_headings {
+#lbwpqluhcr .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -450,7 +452,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-right-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_col_heading {
+#lbwpqluhcr .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -470,7 +472,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   overflow-x: hidden;
 }
 
-#gyknwzewsa .gt_column_spanner_outer {
+#lbwpqluhcr .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -482,15 +484,15 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   padding-right: 4px;
 }
 
-#gyknwzewsa .gt_column_spanner_outer:first-child {
+#lbwpqluhcr .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#gyknwzewsa .gt_column_spanner_outer:last-child {
+#lbwpqluhcr .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#gyknwzewsa .gt_column_spanner {
+#lbwpqluhcr .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -502,11 +504,11 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   width: 100%;
 }
 
-#gyknwzewsa .gt_spanner_row {
+#lbwpqluhcr .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#gyknwzewsa .gt_group_heading {
+#lbwpqluhcr .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -532,7 +534,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   text-align: left;
 }
 
-#gyknwzewsa .gt_empty_group_heading {
+#lbwpqluhcr .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -547,15 +549,15 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   vertical-align: middle;
 }
 
-#gyknwzewsa .gt_from_md > :first-child {
+#lbwpqluhcr .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#gyknwzewsa .gt_from_md > :last-child {
+#lbwpqluhcr .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#gyknwzewsa .gt_row {
+#lbwpqluhcr .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -574,7 +576,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   overflow-x: hidden;
 }
 
-#gyknwzewsa .gt_stub {
+#lbwpqluhcr .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -587,7 +589,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   padding-right: 5px;
 }
 
-#gyknwzewsa .gt_stub_row_group {
+#lbwpqluhcr .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -601,15 +603,15 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   vertical-align: top;
 }
 
-#gyknwzewsa .gt_row_group_first td {
+#lbwpqluhcr .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#gyknwzewsa .gt_row_group_first th {
+#lbwpqluhcr .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#gyknwzewsa .gt_summary_row {
+#lbwpqluhcr .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -619,16 +621,16 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   padding-right: 5px;
 }
 
-#gyknwzewsa .gt_first_summary_row {
+#lbwpqluhcr .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_first_summary_row.thick {
+#lbwpqluhcr .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#gyknwzewsa .gt_last_summary_row {
+#lbwpqluhcr .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -638,7 +640,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-bottom-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_grand_summary_row {
+#lbwpqluhcr .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -648,7 +650,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   padding-right: 5px;
 }
 
-#gyknwzewsa .gt_first_grand_summary_row {
+#lbwpqluhcr .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -658,7 +660,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-top-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_last_grand_summary_row_top {
+#lbwpqluhcr .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -668,11 +670,11 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-bottom-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_striped {
+#lbwpqluhcr .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#gyknwzewsa .gt_table_body {
+#lbwpqluhcr .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -681,7 +683,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-bottom-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_footnotes {
+#lbwpqluhcr .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -695,7 +697,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-right-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_footnote {
+#lbwpqluhcr .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -704,7 +706,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   padding-right: 5px;
 }
 
-#gyknwzewsa .gt_sourcenotes {
+#lbwpqluhcr .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -718,7 +720,7 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   border-right-color: #D3D3D3;
 }
 
-#gyknwzewsa .gt_sourcenote {
+#lbwpqluhcr .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -726,72 +728,72 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
   padding-right: 5px;
 }
 
-#gyknwzewsa .gt_left {
+#lbwpqluhcr .gt_left {
   text-align: left;
 }
 
-#gyknwzewsa .gt_center {
+#lbwpqluhcr .gt_center {
   text-align: center;
 }
 
-#gyknwzewsa .gt_right {
+#lbwpqluhcr .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#gyknwzewsa .gt_font_normal {
+#lbwpqluhcr .gt_font_normal {
   font-weight: normal;
 }
 
-#gyknwzewsa .gt_font_bold {
+#lbwpqluhcr .gt_font_bold {
   font-weight: bold;
 }
 
-#gyknwzewsa .gt_font_italic {
+#lbwpqluhcr .gt_font_italic {
   font-style: italic;
 }
 
-#gyknwzewsa .gt_super {
+#lbwpqluhcr .gt_super {
   font-size: 65%;
 }
 
-#gyknwzewsa .gt_footnote_marks {
+#lbwpqluhcr .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#gyknwzewsa .gt_asterisk {
+#lbwpqluhcr .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#gyknwzewsa .gt_indent_1 {
+#lbwpqluhcr .gt_indent_1 {
   text-indent: 5px;
 }
 
-#gyknwzewsa .gt_indent_2 {
+#lbwpqluhcr .gt_indent_2 {
   text-indent: 10px;
 }
 
-#gyknwzewsa .gt_indent_3 {
+#lbwpqluhcr .gt_indent_3 {
   text-indent: 15px;
 }
 
-#gyknwzewsa .gt_indent_4 {
+#lbwpqluhcr .gt_indent_4 {
   text-indent: 20px;
 }
 
-#gyknwzewsa .gt_indent_5 {
+#lbwpqluhcr .gt_indent_5 {
   text-indent: 25px;
 }
 
-#gyknwzewsa .katex-display {
+#lbwpqluhcr .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#gyknwzewsa div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#lbwpqluhcr div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -809,24 +811,24 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
 <tbody class="gt_table_body">
 <tr class="odd">
 <td class="gt_row gt_left" headers="ID">B-A</td>
-<td class="gt_row gt_right" headers="estimate">0.143</td>
-<td class="gt_row gt_right" headers="p_value">0.8350</td>
-<td class="gt_row gt_right" headers="LB">-1.242</td>
-<td class="gt_row gt_right" headers="UB">1.53</td>
+<td class="gt_row gt_right" headers="estimate">0.0133</td>
+<td class="gt_row gt_right" headers="p_value">0.9822</td>
+<td class="gt_row gt_right" headers="LB">-1.1843</td>
+<td class="gt_row gt_right" headers="UB">1.21</td>
 </tr>
 <tr class="even">
 <td class="gt_row gt_left" headers="ID">C-B</td>
-<td class="gt_row gt_right" headers="estimate">1.645</td>
-<td class="gt_row gt_right" headers="p_value">0.0138</td>
-<td class="gt_row gt_right" headers="LB">0.356</td>
-<td class="gt_row gt_right" headers="UB">2.93</td>
+<td class="gt_row gt_right" headers="estimate">1.2537</td>
+<td class="gt_row gt_right" headers="p_value">0.0259</td>
+<td class="gt_row gt_right" headers="LB">0.1589</td>
+<td class="gt_row gt_right" headers="UB">2.35</td>
 </tr>
 <tr class="odd">
 <td class="gt_row gt_left" headers="ID">C-A</td>
-<td class="gt_row gt_right" headers="estimate">1.788</td>
-<td class="gt_row gt_right" headers="p_value">0.0152</td>
-<td class="gt_row gt_right" headers="LB">0.365</td>
-<td class="gt_row gt_right" headers="UB">3.21</td>
+<td class="gt_row gt_right" headers="estimate">1.2670</td>
+<td class="gt_row gt_right" headers="p_value">0.0481</td>
+<td class="gt_row gt_right" headers="LB">0.0109</td>
+<td class="gt_row gt_right" headers="UB">2.52</td>
 </tr>
 </tbody>
 </table>
@@ -836,14 +838,19 @@ Figure&nbsp;9.2: Means and 95% CIs for 20 independent sets of results, each of s
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="error_bars_files/figure-html/unnamed-chunk-7-1.png" class="img-fluid figure-img" style="width:90.0%"></p>
+<div id="fig-confint-interp" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-confint-interp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="error_bars_files/figure-html/fig-confint-interp-1.png" class="img-fluid figure-img" style="width:90.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-confint-interp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;9.3: Three sets of 20 numbers were drawn from populations A, B and C and compared using a 2 sample t-test. The null hypothesis that there is no difference between the means of these populations. We show here the estimated value of the difference between the means, and the 95% confidence intervals for ach of those estimates. Note that where the p-value for the test is less than 0.05, the confidence interval does not encompass zero, but where the p-value <em>is not</em> less than 0.05, the interval <em>does</em> encompass zero, meaning that zero is a plausible value for the difference between the population means.
+</figcaption>
 </figure>
 </div>
 </div>
 </div>
-<p>Note that where the confdence intervals straddle zero, meaning that zero i a plausible value for the respective difference, the corresponding p-value is greater than 0.05</p>
+<p>Note that where the confdence intervals straddle zero, meaning that zero is a plausible value for the respective difference, the corresponding p-value is greater than 0.05. The p-value just tells you whether the difference between sample means is significant. The confidence interval does that too, but also shows the magnitidue of the difference and how precisely it can be estimated.</p>
 
 
 </section>
