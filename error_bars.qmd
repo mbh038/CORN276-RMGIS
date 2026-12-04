@@ -117,7 +117,7 @@ alpha<-0.05
 mean.pop <- 40
 sd.pop <- 12
 n <- 10
-trials <- 20
+trials <- 100
 
 # uncomment to generate new data
 ys <- matrix(rnorm(n*trials,mean=mean.pop,sd=sd.pop),ncol=trials)

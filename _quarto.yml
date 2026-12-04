@@ -34,8 +34,6 @@ format:
     theme:
       - cosmo
       - brand
-  pdf:
-    documentclass: scrreprt
 
 execute: 
   message: false
