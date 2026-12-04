@@ -109,7 +109,7 @@ What do we mean by plausibly? Well, we could mean, say, that we are confident th
 
 ```{r}
 #| label: fig-confidence-interval
-#| fig-cap: "Means and 95% CIs for 20 independent sets of results, each of size *n* = 10, from a population with mean μ = 40 (marked by the dotted line). In the long run we expect 95% of such CIs to capture μ; here about 19 do so (large black dots) and 1 or 2 do not (red dot(s)). Successive CIs vary considerably, not only in position relative to μ, but also in length. The variation from CI to CI would be less for larger sets of results, for example n = 30 or more, but variation in position and in CI length would be even greater for smaller samples, for example n = 3."
+#| fig-cap: "Means and 95% CIs for many independent sets of results, each of size *n* = 10, from a population with mean μ = 40 (marked by the dotted line). In the long run we expect 95% of such CIs to capture μ; here about 19 do so (large black dots) and 1 or 2 do not (red dot(s)). Successive CIs vary considerably, not only in position relative to μ, but also in length. The variation from CI to CI would be less for larger sets of results, for example n = 30 or more, but variation in position and in CI length would be even greater for smaller samples, for example n = 3."
 
 # set.seed(876543212)
 alpha<-0.05
