@@ -25,7 +25,7 @@ Two of these outcomes, in bold, are correct, in that our decision matches a trut
 
 ```{r, echo = FALSE}
 #| label: fig-confusion-matrix
-#| fig-cap: "A confusion matric that shows the four possible outcomes of a study in a hypothesis testing framework. Two outcomes are correct and are coloured gree, but two are wrong and are coloured red."
+#| fig-cap: "A confusion matrix that shows the four possible outcomes of a study in a hypothesis testing framework. Two outcomes are correct and are coloured green, but two are wrong and are coloured red."
 #| 
 par(mar = c(1, 4, 4, 1), xpd = NA)   # leave room for labels outside the box
 
@@ -57,6 +57,6 @@ text(-0.1, c(1.5, 0.5), c("H0 rejected", "H0 not rejected"), srt = 90)
 
 ## The role of the significance level
 
-The significance level sets the Type I error rate - the probability that a null hypothesis will be refjected when it should not be. This rate can be reduced by reducing th significance level, say from 0.05 to 0.01. **But** that will have the consequence of raising the Type II error rate. That is, it will more likley that a real effect will be missed and and that a null hypothesis will fail to be rejected whenn, really, it should be.
+The significance level sets the Type I error rate - the probability that a null hypothesis will be rejected when it should not be. This rate can be reduced by reducing the significance level, say from 0.05 to 0.01. **But**, that will have the consequence of raising the Type II error rate. That is, it will make it more likely that a real effect will be missed and and that a null hypothesis will fail to be rejected when, really, it should be.
 
-The frquently used signifcance value of 0.05 is chosen as a compromise, such that neither the Type I nor the Type II error rates are too hiigh.
+The frquently used signifcance value of 0.05 is chosen as a compromise, such that neither the Type I nor the Type II error rates are too high.
