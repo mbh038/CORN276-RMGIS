@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>10&nbsp; error_types – CORN276-RMGIS</title>
+<title>10&nbsp; Error Types – CORN276-RMGIS</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -81,7 +81,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./test_finder.html">Additional help</a></li><li class="breadcrumb-item"><a href="./error_types_RM.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">error_types</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./test_finder.html">Additional help</a></li><li class="breadcrumb-item"><a href="./error_types_RM.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Error Types</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -189,7 +189,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./error_types_RM.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">error_types</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Error Types</span></span></a>
   </div>
 </li>
       </ul>
@@ -228,9 +228,9 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./test_finder.html">Additional help</a></li><li class="breadcrumb-item"><a href="./error_types_RM.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">error_types</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./test_finder.html">Additional help</a></li><li class="breadcrumb-item"><a href="./error_types_RM.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Error Types</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">error_types</span></h1>
+<h1 class="title"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Error Types</span></h1>
 </div>
 
 
@@ -248,16 +248,16 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>In science we are interested in the relationships between the various components of our world. We ask questions about these relationships, such as “Is enclosure enrichment associated with a change in the frequency of certain behaviours of animals in such enclosures?” or “Are elevated nitrogen levels in the catchment of rivers associated with changes in the size of algal blooms in adjacent coastal areas?” There is a truth out there, whereby the answer to questions like these is either Yes, there is an effect, or No, there is not. Our work as scientists is to carry out studies that attempt to reveal these truths. Often, we formulate hypotheses around these effects, such as”Yes, there is an association between the frequency of such and such a behaviour of this or that captive animal and the presence of enrichment in the enclose”, which are always partnered by a corresponding null hypothesis, which is usually the “nothing going on”, “no effect” version of our actual hypothesis, such as “There is no association between the frequency of this or that behaviour of this or that animal and the use of enrichment in their enclosure”</p>
-<p>Typically (but not always) we collect data and then use some kind of statistical test that tells us how likely it is that we would have got this data, or more extreme (ie a bigger effect) data if our null hypothesis were true. It couches the answer in the form aof a probability, the so-called p-value. If the p-value is small enough we reject the null hypothesis and if not, we fal to reject it.</p>
+<p>Typically (but not always) we collect data and then use some kind of statistical test that tells us how likely it is that we would have got this data, or more extreme (ie a bigger effect) data if our null hypothesis were true. It couches the answer in the form of a probability, the so-called p-value. If the p-value is small enough we reject the null hypothesis and if not, we fail to reject it.</p>
 <p>A crucial decision we have to make as researchers is to decide the <strong>significance level</strong> of our study, that is, the threshold for the p-value below we will reject the null hypothesis, and above which we will fail to reject it. A widely used value fo this is 0.05, but other values could be chosen.</p>
 <p>In this null hypothesis testing framework, there are four possible outcomes of our analysis</p>
 <ul>
-<li>the null hypothesis is true and we fail to reject it</li>
+<li><strong>the null hypothesis is true and we fail to reject</strong> it</li>
 <li>the null hypothesis is true and we <em>do</em> reject it</li>
 <li>the null hypothesis is false and we fail to reject it</li>
-<li>the null hypothesis is false and we <em>do</em> reject it</li>
+<li><strong>the null hypothesis is false and we <em>do</em> reject it</strong></li>
 </ul>
-<p>Two of these outcomes are correct, in that our decision matches a truth about the world, but two are wrong - we make a decision about the world that is incorrect. We summarise this in <a href="#fig-confusion-matrix" class="quarto-xref">Figure&nbsp;<span>10.1</span></a></p>
+<p>Two of these outcomes, in bold, are correct, in that our decision matches a truth about the world, but the other two are wrong - we make a decision about the world that is incorrect. We summarise this in <a href="#fig-confusion-matrix" class="quarto-xref">Figure&nbsp;<span>10.1</span></a></p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-confusion-matrix" class="quarto-float quarto-figure quarto-figure-center anchored">

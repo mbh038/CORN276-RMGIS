@@ -1,4 +1,4 @@
-# error_types
+# Error Types
 
 ```{r}
 #| include: false
@@ -9,18 +9,18 @@ source(here::here("_common.R"))
 
 In science we are interested in the relationships between the various components of our world. We ask questions about these relationships, such as "Is enclosure enrichment associated with a change in the frequency of certain behaviours of animals in such enclosures?" or "Are elevated nitrogen levels in the catchment of rivers associated with changes in the size of algal blooms in adjacent coastal areas?" There is a truth out there, whereby the answer to questions like these is either Yes, there is an effect, or No, there is not. Our work as scientists is to carry out studies that attempt to reveal these truths. Often, we formulate hypotheses around these effects, such as"Yes, there is an association between the frequency of such and such a behaviour of this or that captive animal and the presence of enrichment in the enclose", which are always partnered by a corresponding null hypothesis, which is usually the "nothing going on", "no effect" version of our actual hypothesis, such as "There is no association between the frequency of this or that behaviour of this or that animal and the use of enrichment in their enclosure"
 
-Typically (but not always) we collect data and then use some kind of statistical test that tells us how likely it is that we would have got this data, or more extreme (ie a bigger effect) data if our null hypothesis were true. It couches the answer in the form aof a probability, the so-called p-value. If the p-value is small enough we reject the null hypothesis and if not, we fal to reject it.
+Typically (but not always) we collect data and then use some kind of statistical test that tells us how likely it is that we would have got this data, or more extreme (ie a bigger effect) data if our null hypothesis were true. It couches the answer in the form of a probability, the so-called p-value. If the p-value is small enough we reject the null hypothesis and if not, we fail to reject it.
 
 A crucial decision we have to make as researchers is to decide the **significance level** of our study, that is, the threshold for the p-value below we will reject the null hypothesis, and above which we will fail to reject it. A widely used value fo this is 0.05, but other values could be chosen.
 
 In this null hypothesis testing framework, there are four possible outcomes of our analysis 
 
-* the null hypothesis is true and we fail to reject it 
+* __the null hypothesis is true and we fail to reject__ it 
 * the null hypothesis is true and we *do* reject it
 * the null hypothesis is false and we fail to reject it
-* the null hypothesis is false and we *do* reject it
+* __the null hypothesis is false and we *do* reject it__
 
-Two of these outcomes are correct, in that our decision matches a truth about the world, but two are wrong - we make a decision about the world that is incorrect. We summarise this in @fig-confusion-matrix
+Two of these outcomes, in bold, are correct, in that our decision matches a truth about the world, but the other two are wrong - we make a decision about the world that is incorrect. We summarise this in @fig-confusion-matrix
 
 
 ```{r, echo = FALSE}
