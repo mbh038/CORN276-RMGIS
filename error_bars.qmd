@@ -109,7 +109,7 @@ What do we mean by plausibly? Well, we could mean, say, that we are confident th
 
 ```{r}
 #| label: fig-confidence-interval
-#| fig-cap: "Means and 95% CIs for many independent sets of results, each of size *n* = 10, from a population with mean μ = 40 (marked by the dotted line). In the long run we expect 95% of such CIs to capture μ; here about 19 do so (large black dots) and 1 or 2 do not (red dot(s)). Successive CIs vary considerably, not only in position relative to μ, but also in length. The variation from CI to CI would be less for larger sets of results, for example n = 30 or more, but variation in position and in CI length would be even greater for smaller samples, for example n = 3."
+#| fig-cap: "Sample means and 95% CIs for many independent samples, each of size *n* = 10, all drawn from a population with mean μ = 40 (marked by the dotted line). Each sample mean is an estimate of the true population mean μ, and its confidence interval is the range within which we think that the true mean might plausibly lie. In the long run we expect 95% of such CIs to capture μ; here, after 100 trials, more than 90% do so (large black dots) and fewer than 10% do not (red dot(s)), which is consistent with the long-run expectation. Successive CIs vary considerably, not only in position relative to μ, but also in length. The variation from CI to CI would be less for larger sets of results, for example n = 30 or more, but variation in position and in CI length would be even greater for smaller samples, for example n = 3."
 
 # set.seed(876543212)
 alpha<-0.05
@@ -214,7 +214,7 @@ geom_errorbar(aes(ymin = LB, ymax = UB), width = 0.1, colour = "gray50") +
 geom_segment(aes(x = 0, y = 0, xend = 3.5, yend = 0), linewidth = 0.5, colour = "gray40") +
 coord_flip() +
 labs(x = "",
-     y = "Change in score") +
+     y = "Predicted difference in population means") +
 theme_cowplot() +
   theme(axis.line.y=element_blank()) +
    theme(axis.ticks.y=element_blank()) +

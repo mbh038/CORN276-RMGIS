@@ -1,0 +1,62 @@
+# error_types
+
+```{r}
+#| include: false
+source(here::here("_common.R"))
+```
+
+\vspace{-10mm}
+
+In science we are interested in the relationships between the various components of our world. We ask questions about these relationships, such as "Is enclosure enrichment associated with a change in the frequency of certain behaviours of animals in such enclosures?" or "Are elevated nitrogen levels in the catchment of rivers associated with changes in the size of algal blooms in adjacent coastal areas?" There is a truth out there, whereby the answer to questions like these is either Yes, there is an effect, or No, there is not. Our work as scientists is to carry out studies that attempt to reveal these truths. Often, we formulate hypotheses around these effects, such as"Yes, there is an association between the frequency of such and such a behaviour of this or that captive animal and the presence of enrichment in the enclose", which are always partnered by a corresponding null hypothesis, which is usually the "nothing going on", "no effect" version of our actual hypothesis, such as "There is no association between the frequency of this or that behaviour of this or that animal and the use of enrichment in their enclosure"
+
+Typically (but not always) we collect data and then use some kind of statistical test that tells us how likely it is that we would have got this data, or more extreme (ie a bigger effect) data if our null hypothesis were true. It couches the answer in the form aof a probability, the so-called p-value. If the p-value is small enough we reject the null hypothesis and if not, we fal to reject it.
+
+A crucial decision we have to make as researchers is to decide the **significance level** of our study, that is, the threshold for the p-value below we will reject the null hypothesis, and above which we will fail to reject it. A widely used value fo this is 0.05, but other values could be chosen.
+
+In this null hypothesis testing framework, there are four possible outcomes of our analysis 
+
+* the null hypothesis is true and we fail to reject it 
+* the null hypothesis is true and we *do* reject it
+* the null hypothesis is false and we fail to reject it
+* the null hypothesis is false and we *do* reject it
+
+Two of these outcomes are correct, in that our decision matches a truth about the world, but two are wrong - we make a decision about the world that is incorrect. We summarise this in @fig-confusion-matrix
+
+
+```{r, echo = FALSE}
+#| label: fig-confusion-matrix
+#| fig-cap: "A confusion matric that shows the four possible outcomes of a study in a hypothesis testing framework. Two outcomes are correct and are coloured gree, but two are wrong and are coloured red."
+#| 
+par(mar = c(1, 4, 4, 1), xpd = NA)   # leave room for labels outside the box
+
+plot(NULL, xlim = c(0, 2), ylim = c(0, 2), asp = 1,
+     axes = FALSE, xlab = "", ylab = "")
+
+# Four squares: (xleft, ybottom, xright, ytop)
+rect(xleft   = c(0, 1, 0, 1),
+     ybottom = c(1, 1, 0, 0),
+     xright  = c(1, 2, 1, 2),
+     ytop    = c(2, 2, 1, 1),
+     col = c("salmon", "lightgreen", "lightgreen", "salmon"))
+
+# Cell labels
+text(c(0.5, 1.5, 0.5, 1.5),
+     c(1.5, 1.5, 0.5, 0.5),
+     c("False Positive\n Type I error", "True Positive",
+       "True Negative", "False Negative\n Type II error"),
+     cex = 1.2)
+
+# Axis titles
+text(1, 2.25, "Reality", font = 2, cex = 1.3)
+text(-0.35, 1, "Test Decision", font = 2, cex = 1.3, srt = 90)
+
+# Optional: T / F labels for each column and row
+text(c(0.5, 1.5), 2.08, c("H0 is true", "H0 is false"))
+text(-0.1, c(1.5, 0.5), c("H0 rejected", "H0 not rejected"), srt = 90)
+```
+
+## The role of the significance level
+
+The significance level sets the Type I error rate - the probability that a null hypothesis will be refjected when it should not be. This rate can be reduced by reducing th significance level, say from 0.05 to 0.01. **But** that will have the consequence of raising the Type II error rate. That is, it will more likley that a real effect will be missed and and that a null hypothesis will fail to be rejected whenn, really, it should be.
+
+The frquently used signifcance value of 0.05 is chosen as a compromise, such that neither the Type I nor the Type II error rates are too hiigh.
