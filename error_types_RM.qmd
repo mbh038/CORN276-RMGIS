@@ -63,9 +63,9 @@ These occur when we reject the null hypothesis even though the null is true. The
 
 ## False negatives - Type II errors
 
-This is when there really is an effect, for example of a difference in behaviour frequencies or of genotype frequencies, or pollution concentrations, but our study does not detect it, so that we fail to reject the null hypothesis when, really, we should reject it. This happens more often when your study has low power due to factors such as a small sample size, a large variability in what is being studied and a small effect size. Any of those factors can make it more likely that a real difference or trend wil not be detected by your study.
+This is when there really is an effect, for example of a difference in behaviour frequencies or of genotype frequencies, or pollution concentrations, but our study does not detect it, so that we fail to reject the null hypothesis when, really, we should reject it. This happens more often when our study has low power due to factors such as a small sample size, a large variability in what is being studied and a small effect size. Any of those factors can make it more likely that a real difference or trend will not be detected by our study.
 
-In some settings, failure to detect an effect that really exists can have serious consequences. Consider if the 'effect' was presence of cancer cells, or cracks in the wings of aaeroplane. Failure to detect these could lead to fatal consequences.
+In some settings, failure to detect an effect that really exists can have serious consequences. Consider if the 'effect' was presence of cancer cells, or cracks in the wings of aaeroplane. Failure to detect these could lead to fatalities.
 
 ## The Type I error rate - the role of the significance level
 
@@ -73,5 +73,5 @@ The significance level sets the Type I error rate. Whatever the significance lev
 
 So, you can't win! If you decrease the Type I error rate, you increase the Type II error rate, and vice-versa.
 
-The frequently used signifcance value of 0.05 is chosen as a compromise, such that neither the Type I nor the Type II error rates are too high.
+The frequently used significance value of 0.05 is chosen as a compromise, such that neither the Type I nor the Type II error rates are too high.
 

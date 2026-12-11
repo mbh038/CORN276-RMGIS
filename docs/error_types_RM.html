@@ -221,7 +221,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#the-role-of-the-significance-level" id="toc-the-role-of-the-significance-level" class="nav-link active" data-scroll-target="#the-role-of-the-significance-level"><span class="header-section-number">10.1</span> The role of the significance level</a></li>
+  <li><a href="#false-positives---type-i-errors." id="toc-false-positives---type-i-errors." class="nav-link active" data-scroll-target="#false-positives---type-i-errors."><span class="header-section-number">10.1</span> False positives - Type I errors.</a></li>
+  <li><a href="#false-negatives---type-ii-errors" id="toc-false-negatives---type-ii-errors" class="nav-link" data-scroll-target="#false-negatives---type-ii-errors"><span class="header-section-number">10.2</span> False negatives - Type II errors</a></li>
+  <li><a href="#the-type-i-error-rate---the-role-of-the-significance-level" id="toc-the-type-i-error-rate---the-role-of-the-significance-level" class="nav-link" data-scroll-target="#the-type-i-error-rate---the-role-of-the-significance-level"><span class="header-section-number">10.3</span> The Type I error rate - the role of the significance level</a></li>
   </ul>
 </nav>
     </div>
@@ -272,10 +274,20 @@ Figure&nbsp;10.1: A confusion matrix that shows the four possible outcomes of a 
 </div>
 </div>
 </div>
-<section id="the-role-of-the-significance-level" class="level2" data-number="10.1">
-<h2 data-number="10.1" class="anchored" data-anchor-id="the-role-of-the-significance-level"><span class="header-section-number">10.1</span> The role of the significance level</h2>
-<p>The significance level sets the Type I error rate - the probability that a null hypothesis will be rejected when it should not be. This rate can be reduced by reducing the significance level, say from 0.05 to 0.01. <strong>But</strong>, that will have the consequence of raising the Type II error rate. That is, it will make it more likely that a real effect will be missed and and that a null hypothesis will fail to be rejected when, really, it should be.</p>
-<p>The frquently used signifcance value of 0.05 is chosen as a compromise, such that neither the Type I nor the Type II error rates are too high.</p>
+<section id="false-positives---type-i-errors." class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="false-positives---type-i-errors."><span class="header-section-number">10.1</span> False positives - Type I errors.</h2>
+<p>These occur when we reject the null hypothesis even though the null is true. They are ‘false alarms’. We think we have evidence for an effect, but that effect does not exist in the populations from which we have drawn our samples. This can happen when, by chance, our sample comprises a disproportionately high number of unusual individual observations - a run of high concentrations, for example, or tall penguins, or thin leaves, and so on. Populations are variable, and so, despite our best efforts to gather an unbiased sample, this can happen.</p>
+</section>
+<section id="false-negatives---type-ii-errors" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="false-negatives---type-ii-errors"><span class="header-section-number">10.2</span> False negatives - Type II errors</h2>
+<p>This is when there really is an effect, for example of a difference in behaviour frequencies or of genotype frequencies, or pollution concentrations, but our study does not detect it, so that we fail to reject the null hypothesis when, really, we should reject it. This happens more often when our study has low power due to factors such as a small sample size, a large variability in what is being studied and a small effect size. Any of those factors can make it more likely that a real difference or trend will not be detected by our study.</p>
+<p>In some settings, failure to detect an effect that really exists can have serious consequences. Consider if the ‘effect’ was presence of cancer cells, or cracks in the wings of aaeroplane. Failure to detect these could lead to fatalities.</p>
+</section>
+<section id="the-type-i-error-rate---the-role-of-the-significance-level" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="the-type-i-error-rate---the-role-of-the-significance-level"><span class="header-section-number">10.3</span> The Type I error rate - the role of the significance level</h2>
+<p>The significance level sets the Type I error rate. Whatever the significance level, that is the risk that a Type I error will occur. So, if you use the commonly used significance level of 0.05, that is the probability that your study will make a Type I error. Shock horror! Note, though, that this means that the rate can be reduced by reducing the significance level, say from 0.05 to 0.01. <strong>But</strong>, that will have the consequence of raising the Type II error rate. That is, it will make it more likely that a real effect will be missed and that a null hypothesis will fail to be rejected when, really, it should be.</p>
+<p>So, you can’t win! If you decrease the Type I error rate, you increase the Type II error rate, and vice-versa.</p>
+<p>The frequently used significance value of 0.05 is chosen as a compromise, such that neither the Type I nor the Type II error rates are too high.</p>
 
 
 </section>
