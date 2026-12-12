@@ -84,7 +84,7 @@ The terrific cartoonist [xkcd](https://xkcd.com) has something to say about this
 ```{r}
 #| label: fig-xkcd-signfificant
 #| fig-cap: "If you run multiple independent tests this increases the chance of getting a false positive by chance alone"
-knitr::include_graphics("figures","significant.png")
+knitr::include_graphics(here::here("figures","significant.png"))
 ```
 
 
