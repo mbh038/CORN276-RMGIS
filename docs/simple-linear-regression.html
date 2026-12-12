@@ -1546,11 +1546,11 @@ F-statistic:  156 on 1 and 48 DF,  p-value: &lt;2e-16</code></pre>
 <li>that the variance of the response is approximately constant across the range of the explanatory variable</li>
 <li>That the residuals are plausibly drawn from a normal distribution.</li>
 </ul>
-<p>We can see from the plot above that the first and the second criteria are satisfied. What about the third? This is best checked using a quantile-quantile plot as we did in <a href="#sec-check-assumptions" class="quarto-xref"><span>Section 6.2.4</span></a>, and this should be roughly linear. Let us suppose that this data also passed this test. This means we can now trust the output of the linear model created by R, to which we now turn:</p>
+<p>We can see from the plot above that the first and the second criteria are satisfied. What about the third? This is best checked using a quantile-quantile plot as we did in <a href="#sec-check-assumptions" class="quarto-xref"><span class="quarto-unresolved-ref">sec-check-assumptions</span></a>, and this should be roughly linear. Let us suppose that this data also passed this test. This means we can now trust the output of the linear model created by R, to which we now turn:</p>
 </section>
 <section id="sec-inspect" class="level3" data-number="6.3.3">
 <h3 data-number="6.3.3" class="anchored" data-anchor-id="sec-inspect"><span class="header-section-number">6.3.3</span> Inspect model</h3>
-<p>We now inspect the model as we did in <a href="#sec-interpret-anova" class="quarto-xref"><span>Section 6.2.5</span></a>.</p>
+<p>We now inspect the model as we did in <a href="#sec-interpret-anova" class="quarto-xref"><span class="quarto-unresolved-ref">sec-interpret-anova</span></a>.</p>
 <p><strong>ANOVA</strong></p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">anova</span>(pH_model)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -1614,7 +1614,7 @@ F-statistic:  200 on 1 and 79 DF,  p-value: &lt;2e-16</code></pre>
 </section>
 <section id="example-persistent-organic-pollutants-in-dolphin-blubber" class="level2" data-number="6.4">
 <h2 data-number="6.4" class="anchored" data-anchor-id="example-persistent-organic-pollutants-in-dolphin-blubber"><span class="header-section-number">6.4</span> Example: Persistent Organic Pollutants in Dolphin Blubber</h2>
-<p>A chemicals plant on the east coast of the USA is suspected of leaking POPs into coastal waters. These might be expected to dilute with distance from the coast but where they are present they would be likely to concentrate in apex predators such as dolphins. A study by Balmer and co-workers <span class="citation" data-cites="balmer2011">(<a href="references.html#ref-balmer2011" role="doc-biblioref">2011</a>)</span> measured the concentration of POPs in the blubber of bottlenose dophins as a function of the mean distance from the coast of their range of movement.</p>
+<p>A chemicals plant on the east coast of the USA is suspected of leaking POPs into coastal waters. These might be expected to dilute with distance from the coast but where they are present they would be likely to concentrate in apex predators such as dolphins. A study by Balmer and co-workers <span class="citation" data-cites="balmer2011">(<a href="#ref-balmer2011" role="doc-biblioref">2011</a>)</span> measured the concentration of POPs in the blubber of bottlenose dophins as a function of the mean distance from the coast of their range of movement.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="pfmxtwckhi" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
@@ -2166,7 +2166,7 @@ F-statistic: 57.7 on 1 and 24 DF,  p-value: 7.81e-08</code></pre>
 </ul>
 
 
-<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
 <div id="ref-balmer2011" class="csl-entry" role="listitem">
 Balmer, Brian C., Lori H. Schwacke, Randall S. Wells, R. Clay George, Jennifer Hoguet, John R. Kucklick, Suzanne M. Lane, et al. 2011. <span>“Relationship Between Persistent Organic Pollutants (POPs) and Ranging Patterns in Common Bottlenose Dolphins (Tursiops Truncatus) from Coastal Georgia, USA.”</span> <em>Science of The Total Environment</em> 409 (11): 2094–2101. <a href="https://doi.org/10.1016/j.scitotenv.2011.01.052">https://doi.org/10.1016/j.scitotenv.2011.01.052</a>.
 </div>

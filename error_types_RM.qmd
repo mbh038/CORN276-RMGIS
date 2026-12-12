@@ -20,7 +20,7 @@ In this null hypothesis testing framework, there are four possible outcomes of o
 * the null hypothesis is false and we fail to reject it
 * __the null hypothesis is false and we *do* reject it__
 
-Two of these outcomes, in bold, are correct, in that our decision matches a truth about the world, but the other two are wrong - we make a decision about the world that is incorrect. We summarise this in @fig-confusion-matrix
+Two of these outcomes, the ones in bold, are correct, in that our decision matches a truth about the world, but the other two are wrong - we make a decision about the world that is incorrect. We summarise this in @fig-confusion-matrix
 
 
 ```{r, echo = FALSE}
@@ -63,15 +63,29 @@ These occur when we reject the null hypothesis even though the null is true. The
 
 ## False negatives - Type II errors
 
-This is when there really is an effect, for example of a difference in behaviour frequencies or of genotype frequencies, or pollution concentrations, but our study does not detect it, so that we fail to reject the null hypothesis when, really, we should reject it. This happens more often when our study has low power due to factors such as a small sample size, a large variability in what is being studied and a small effect size. Any of those factors can make it more likely that a real difference or trend will not be detected by our study.
+This is when there really is an effect, for example of a difference in behaviour frequencies or of genotype frequencies, or pollution concentrations or whatever, but our study does not detect it, so that we fail to reject the null hypothesis when, really, we should reject it. This happens more often when our study has low power due to factors such as a small sample size, a large variability in what is being studied and a small effect size. Any of those factors can make it more likely that a real difference or trend will not be detected by our study.
 
-In some settings, failure to detect an effect that really exists can have serious consequences. Consider if the 'effect' was presence of cancer cells, or cracks in the wings of aaeroplane. Failure to detect these could lead to fatalities.
+In some settings, failure to detect an effect that really exists can have serious consequences. Consider if the 'effect' was presence of cancer cells, or cracks in the wings of aaeroplane. Failure to detect these could lead to fatalities. In such cases 
 
 ## The Type I error rate - the role of the significance level
 
-The significance level sets the Type I error rate. Whatever the significance level, that is the risk that a Type I error will occur. So, if you use the commonly used significance level of 0.05, that is the probability that your study will make a Type I error. Shock horror! Note, though, that this means that the rate can be reduced by reducing the significance level, say from 0.05 to 0.01. **But**, that will have the consequence of raising the Type II error rate. That is, it will make it more likely that a real effect will be missed and that a null hypothesis will fail to be rejected when, really, it should be.
+The significance level sets the Type I error rate. Whatever the significance level, that is the risk that a Type I error will occur. So, if you adopt the commonly used significance level of 0.05, that is the probability that your study will make a Type I error. Shock horror! But, think: It's not surprising, really, since by seting a significance level of, say, 5%, you are in fact saying that "If the probability of me getting this data if the null hypothesis were true is 5% or less, then I reject the null!" But, by definition, that means that 5% of the time, in the long run, that *will* happen. Getting such an error is nothing to do with your skill as a researcher, so relax, it could happen to anyone :) 
+
+Note, though, that this means that the rate can be reduced by reducing the significance level, say from 0.05 to 0.01. **But**, that would have the consequence of raising the Type II error rate. That is, it will make it more likely that a real effect will be missed and that a null hypothesis will fail to be rejected when, really, it should be.
 
 So, you can't win! If you decrease the Type I error rate, you increase the Type II error rate, and vice-versa.
 
 The frequently used significance value of 0.05 is chosen as a compromise, such that neither the Type I nor the Type II error rates are too high.
+
+## The problem of repeat testing.
+
+The terrific cartoonist [xkcd](https://xkcd.com) has something to say about this:
+
+```{r}
+#| label: fig-xkcd-signfificant
+#| fig-cap: "If you run multiple independent tests this increases the chance of getting a false positive by chance alone"
+knitr::include_graphics("figures","significant.png")
+```
+
+
 
