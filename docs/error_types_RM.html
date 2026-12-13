@@ -341,8 +341,8 @@ Figure&nbsp;10.2: If you run multiple independent tests this increases the chanc
 <p>If there is a 5% chance of getting a false negative, then the chance of getting the correct, True Negative result is 95%, or 0.95.</p>
 <p>Suppose you were puzzled by this result, and had fallen under the sway of someone shouting loudly (but maybe without evidence) that jelly beans <em>were</em> associated with acne. You decide to test each of the other 19 colours in turn. All give a p-value of greater than 0.05, but the green ones <em>do</em> give a p-value of less than 0.05.</p>
 <p>It would be wrong though to immediately claim that you had found evidence for an association between eating green jelly beans and geting acne.</p>
-<p>The reason is that each individual test has a 0.95 chance of correctly getting a null result. Since each test is independent of all the others, the chance that all 20 tests will correctly get the null result is <span class="math inline">\(0.95^{20} = 0.36\)</span>, memaning that the chance that at least one of the tests fill give a false positive is 0.64.</p>
-<p>Hence the result is unreliable. This issue cmes up whenever you carry out repeated tests. The chanve of every result being correct rapidly becomes small and the chance of at least one false positive rapidly becomes large.</p>
+<p>The reason is that each individual test has a 0.95 chance of correctly getting a null result. Since each test is independent of all the others, the chance that all 20 tests will correctly get the null result is <span class="math inline">\(0.95^{20} = 0.36\)</span>, meaning that the chance that at least one of the tests fill give a false positive is <span class="math inline">\(1 - 0.36 = 0.64\)</span>.</p>
+<p>Hence the result is unreliable. This issue comes up whenever you carry out repeated tests. The chance of every result being correct rapidly becomes small and the chance of at least one false positive rapidly becomes large.</p>
 <p>What to do? Two suggestions are:</p>
 <ul>
 <li>In this case, repeat the test with the green jelly beans. Do you get p &lt; 0.05 again?</li>

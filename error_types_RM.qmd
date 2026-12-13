@@ -100,9 +100,9 @@ Suppose you were puzzled by this result, and had fallen under the sway of someon
 
 It would be wrong though to immediately claim that you had found evidence for an association between eating green jelly beans and geting acne.
 
-The reason is that each individual test has a 0.95 chance of correctly getting a null result. Since each test is independent of all the others, the chance that all 20 tests will correctly get the null result is $0.95^{20} = 0.36$, memaning that the chance that at least one of the tests fill give a false positive is 0.64.
+The reason is that each individual test has a 0.95 chance of correctly getting a null result. Since each test is independent of all the others, the chance that all 20 tests will correctly get the null result is $0.95^{20} = 0.36$, meaning that the chance that at least one of the tests fill give a false positive is $1 - 0.36 = 0.64$.
 
-Hence the result is unreliable. This issue cmes up whenever you carry out repeated tests. The chanve of every result being correct rapidly becomes small and the chance of at least one false positive rapidly becomes large.
+Hence the result is unreliable. This issue comes up whenever you carry out repeated tests. The chance of every result being correct rapidly becomes small and the chance of at least one false positive rapidly becomes large.
 
 What to do? Two suggestions are:
 
