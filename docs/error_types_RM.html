@@ -69,6 +69,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -294,14 +323,25 @@ Figure&nbsp;10.1: A confusion matrix that shows the four possible outcomes of a 
 <section id="the-problem-of-repeat-testing." class="level2" data-number="10.4">
 <h2 data-number="10.4" class="anchored" data-anchor-id="the-problem-of-repeat-testing."><span class="header-section-number">10.4</span> The problem of repeat testing.</h2>
 <p>The terrific cartoonist <a href="https://xkcd.com">xkcd</a> has something to say about this:</p>
+<p>Suppose that jelly beans come in 20 colours. Suppose too that eating them has no effect on whether you get acne, whatever the colour. In that case, if you do a study to look for an association between eating, say, purple jelly beans and getting acne, then the correct outcome of that study would be to get a null result, which would you would recognise by it getting a p-value greater than your chosen significance level. Let us suppose that was 0.05. That result would be a True Negative. But, in choosing this approach, and in choosing a significance level of 0.05, you are accepting that there is a 5% chance that you might get a ‘significant’ result, ie a p-value of less than 0.05, even when the null is true</p>
+<p>If there is a 5% chance of getting a false negative, then the chance of getting the correct, True Negative result is 95%, or 0.95.</p>
+<p>Suppose you were puzzled by this result, and had fallen under the sway of someone shouting loudly (but maybe without evidence) that jelly beans <em>were</em> associated with acne. You decide to test each of the other 19 colours in turn. All give a p-value of greater than 0.05, but the green ones <em>do</em> give a p-value of less than 0.05.</p>
+<p>It would be wrong though to immediately claim that you had found evidence for an association between eating green jelly beans and geting acne.</p>
+<p>The reason is that each individual test has a 0.95 chance of correctly getting a null result. Since each test is independent of all the others, the chance that all 20 tests will correctly get the null result is <span class="math inline">\(0.95^{20} = 0.36\)</span>, memaning that the chance that at least one of the tests fill give a false positive is 0.64.</p>
+<p>Hence the result is unreliable. This issue cmes up whenever you carry out repeated tests. The chanve of every result being correct rapidly becomes small and the chance of at least one false positive rapidly becomes large.</p>
+<p>What to do? Two suggestions are:</p>
+<ul>
+<li>In this case, repeat the test with the green jelly beans. Do you get p &lt; 0.05 again?</li>
+<li>Adjust the significance level such that the study wide (ie over all 20 tests) error rate is 5%. There are various ways that this can be done. One that is easy to understand (but not to spell!) is the Bonferroni Correction, whereby the usual significance level is divided by the number of tests being carried out. In this case, 20 tests were done and so the correction would require that each test would have to give a p-value of less than 0.05 / 20 = 0.0025 before it were declared ‘significant’.</li>
+</ul>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-xkcd-signfificant" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-xkcd-significant" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-xkcd-signfificant-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="fig-xkcd-significant-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="figures/significant.png" class="img-fluid figure-img" style="width:90.0%">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-xkcd-signfificant-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-xkcd-significant-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;10.2: If you run multiple independent tests this increases the chance of getting a false positive by chance alone
 </figcaption>
 </figure>
